@@ -186,5 +186,915 @@
     "rejected": [
       "National_Days_map_5_July_2024.png"
     ]
+  },
+  "in-1": {
+    "status": "review",
+    "path": "images/in-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+    "author": "Yann; edited by Jim Carter",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Taj Mahal (Edited).jpeg",
+    "rejected": []
+  },
+  "in-2": {
+    "status": "review",
+    "path": "images/in-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Indiandishes.jpg",
+    "author": "kspoddar",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Indiandishes.jpg",
+    "rejected": []
+  },
+  "in-3": {
+    "status": "review",
+    "path": "images/in-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
+    "author": "\nTisha Mukherjee",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 11.jpg",
+    "rejected": []
+  },
+  "in-4": {
+    "status": "review",
+    "path": "images/in-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Holi_Celebration_Huranga.jpg",
+    "author": "Jitenderasingh",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Holi Celebration Huranga.jpg",
+    "rejected": []
+  },
+  "ae-1": {
+    "status": "review",
+    "path": "images/ae-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai_skyline_2015_(crop).jpg",
+    "author": "Tim.Reckmann",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Dubai skyline 2015 (crop).jpg",
+    "rejected": []
+  },
+  "ae-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ae-3": {
+    "status": "review",
+    "path": "images/ae-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:07._Camel_Profile,_near_Silverton,_NSW,_07.07.2007.jpg",
+    "author": "Jjron",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "07. Camel Profile, near Silverton, NSW, 07.07.2007.jpg",
+    "rejected": []
+  },
+  "ae-4": {
+    "status": "review",
+    "path": "images/ae-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "eg-1": {
+    "status": "review",
+    "path": "images/eg-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyramid_at_Jebel_Barkal.jpg",
+    "author": "Laurent de Walick",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Pyramid at Jebel Barkal.jpg",
+    "rejected": []
+  },
+  "eg-2": {
+    "status": "review",
+    "path": "images/eg-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Egyptian_food_Koshary.jpg",
+    "author": "Dina Said ",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Egyptian food Koshary.jpg",
+    "rejected": []
+  },
+  "eg-3": {
+    "status": "review",
+    "path": "images/eg-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus6.jpg",
+    "author": "Tim Muttoo",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Crocodylus niloticus6.jpg",
+    "rejected": []
+  },
+  "eg-4": {
+    "status": "review",
+    "path": "images/eg-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bg-easter-eggs.jpg",
+    "author": "Ikonact",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Bg-easter-eggs.jpg",
+    "rejected": []
+  },
+  "ke-1": {
+    "status": "review",
+    "path": "images/ke-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Damaliscus_topi.jpg",
+    "author": "\"Daniel Fafard (Dreamdan)\"",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Damaliscus topi.jpg",
+    "rejected": []
+  },
+  "ke-2": {
+    "status": "review",
+    "path": "images/ke-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ugali_and_cabbage.jpg",
+    "author": "Mark Skipper",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Ugali and cabbage.jpg",
+    "rejected": []
+  },
+  "ke-3": {
+    "status": "review",
+    "path": "images/ke-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Okonjima_Lioness.jpg",
+    "author": "Falense",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Okonjima Lioness.jpg",
+    "rejected": []
+  },
+  "ke-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "za-1": {
+    "status": "review",
+    "path": "images/za-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Over_Monument_Valley,_Navajo_Nation.jpg",
+    "author": "J Brew",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Over Monument Valley, Navajo Nation.jpg",
+    "rejected": []
+  },
+  "za-2": {
+    "status": "review",
+    "path": "images/za-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bobotie-01.jpg",
+    "author": "cherrylet",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Bobotie-01.jpg",
+    "rejected": []
+  },
+  "za-3": {
+    "status": "review",
+    "path": "images/za-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ping%C3%BCino_de_El_Cabo_(Spheniscus_demersus),_Playa_de_Boulders,_Simon%27s_Town,_Sud%C3%A1frica,_2018-07-23,_DD_11.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Pingüino de El Cabo (Spheniscus demersus), Playa de Boulders, Simon's Town, Sudáfrica, 2018-07-23, DD 11.jpg",
+    "rejected": []
+  },
+  "za-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "it-1": {
+    "status": "review",
+    "path": "images/it-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "author": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Colosseo 2020.jpg",
+    "rejected": []
+  },
+  "it-2": {
+    "status": "review",
+    "path": "images/it-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+    "author": "Valerio Capello at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Eq it-na pizza-margherita sep2005 sml.jpg",
+    "rejected": []
+  },
+  "it-3": {
+    "status": "review",
+    "path": "images/it-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
+    "author": "User:Mas3cf",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Eurasian wolf 2.jpg",
+    "rejected": []
+  },
+  "it-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "fr-1": {
+    "status": "review",
+    "path": "images/fr-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg",
+    "author": "Jorge Royan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Paris - The Eiffel Tower in spring - 2307.jpg",
+    "rejected": []
+  },
+  "fr-2": {
+    "status": "review",
+    "path": "images/fr-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Croissant.jpg",
+    "author": "JidGom",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Croissant.jpg",
+    "rejected": []
+  },
+  "fr-3": {
+    "status": "review",
+    "path": "images/fr-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg",
+    "author": "Lviatour",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Cervus elaphus Luc Viatour 6.jpg",
+    "rejected": []
+  },
+  "fr-4": {
+    "status": "review",
+    "path": "images/fr-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "gb-1": {
+    "status": "review",
+    "path": "images/gb-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg",
+    "author": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Elizabeth Tower and the north front of the Palace of Westminster, London.jpg",
+    "rejected": []
+  },
+  "gb-2": {
+    "status": "review",
+    "path": "images/gb-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_plate_with_peas.jpg",
+    "author": "Grendelkhan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Fish and chips plate with peas.jpg",
+    "rejected": []
+  },
+  "gb-3": {
+    "status": "review",
+    "path": "images/gb-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Meles_meles_anakuma_at_Inokashira_Park_Zoo.jpg",
+    "author": "Nzrst1jx",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Meles meles anakuma at Inokashira Park Zoo.jpg",
+    "rejected": []
+  },
+  "gb-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "de-1": {
+    "status": "review",
+    "path": "images/de-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg",
+    "author": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Brandenburger Tor morgens.jpg",
+    "rejected": []
+  },
+  "de-2": {
+    "status": "review",
+    "path": "images/de-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:P%C3%B8lse_med_potetmos.jpg",
+    "author": "Kjetil Ree",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Pølse med potetmos.jpg",
+    "rejected": []
+  },
+  "de-3": {
+    "status": "review",
+    "path": "images/de-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ausgewachsenes_Wildschwein_beim_Suhlen.JPG",
+    "author": "4028mdk09",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Ausgewachsenes_Wildschwein_beim_Suhlen.JPG",
+    "rejected": []
+  },
+  "de-4": {
+    "status": "review",
+    "path": "images/de-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:O%27zapft_is!_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is!_Munich_5_season,_the_Oktoberfest_has_begun_(9855483374).jpg",
+    "author": "Heribert Pohl --- Thanks for half  a million clicks! from Germering bei München, Bayern",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "O'zapft is! Münchens 5 Jahreszeit hat begonnen - O'zapft is! Munich 5 season, the Oktoberfest has begun (9855483374).jpg",
+    "rejected": []
+  },
+  "us-1": {
+    "status": "review",
+    "path": "images/us-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:USA-NYC-Statue_of_Liberty.jpg",
+    "author": "Ingfbruno",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "USA-NYC-Statue_of_Liberty.jpg",
+    "rejected": []
+  },
+  "us-2": {
+    "status": "review",
+    "path": "images/us-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg",
+    "author": "Hongreddotbrewhouse",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "RedDot Burger.jpg",
+    "rejected": []
+  },
+  "us-3": {
+    "status": "review",
+    "path": "images/us-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bald_Eagle_(Haliaeetus_leucocephalus)_Kachemak_Bay,_Alaska.jpg",
+    "author": "Andy  Morffew from Itchen Abbas, Hampshire, UK",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Bald Eagle (Haliaeetus leucocephalus) Kachemak Bay, Alaska.jpg",
+    "rejected": []
+  },
+  "us-4": {
+    "status": "review",
+    "path": "images/us-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "ca-1": {
+    "status": "review",
+    "path": "images/ca-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:CN_Tower_from_Puente_de_Luz,_Toronto,_Ontario,_2025-08-25_01.jpg",
+    "author": "Chris Woodrich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "CN Tower from Puente de Luz, Toronto, Ontario, 2025-08-25 01.jpg",
+    "rejected": []
+  },
+  "ca-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ca-3": {
+    "status": "review",
+    "path": "images/ca-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:B%C3%A4ver_n%C3%A4rbild.jpg",
+    "author": "Tjustorparn",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Bäver närbild.jpg",
+    "rejected": []
+  },
+  "ca-4": {
+    "status": "review",
+    "path": "images/ca-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:MoWestCanadaDay.JPG",
+    "author": "Martin C. Barry (Marty555)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "MoWestCanadaDay.JPG",
+    "rejected": []
+  },
+  "mx-1": {
+    "status": "review",
+    "path": "images/mx-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+    "author": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Chichen Itza 3.jpg",
+    "rejected": []
+  },
+  "mx-2": {
+    "status": "review",
+    "path": "images/mx-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tacos_2.jpg",
+    "author": "Popo le Chien",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Tacos 2.jpg",
+    "rejected": []
+  },
+  "mx-3": {
+    "status": "review",
+    "path": "images/mx-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Axolotl_Wild_Type.jpg",
+    "author": "Mariblubb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Axolotl Wild Type.jpg",
+    "rejected": []
+  },
+  "mx-4": {
+    "status": "review",
+    "path": "images/mx-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Calaveras_skulls.jpg",
+    "author": "Tomas Castelazo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Calaveras skulls.jpg",
+    "rejected": []
+  },
+  "pe-1": {
+    "status": "review",
+    "path": "images/pe-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:80_-_Machu_Picchu_-_Juin_2009_-_edit.jpg",
+    "author": "Martin St-Amant (S23678)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "80 - Machu Picchu - Juin 2009 - edit.jpg",
+    "rejected": []
+  },
+  "pe-2": {
+    "status": "review",
+    "path": "images/pe-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ceviche_del_Per%C3%BA.jpg",
+    "author": "No machine-readable author provided. Manuel González Olaechea assumed (based on copyright claims).",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Ceviche del Perú.jpg",
+    "rejected": []
+  },
+  "pe-3": {
+    "status": "review",
+    "path": "images/pe-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Corazon_Full.jpg",
+    "author": "Notnoisy",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Corazon_Full.jpg",
+    "rejected": []
+  },
+  "pe-4": {
+    "status": "review",
+    "path": "images/pe-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Inti_Raimi_20061029R1.jpg",
+    "author": "Goki",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Inti Raimi 20061029R1.jpg",
+    "rejected": []
+  },
+  "br-1": {
+    "status": "review",
+    "path": "images/br-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cristo_Redentor_-_Rio_de_Janeiro,_Brasil.jpg",
+    "author": "Nico Kaiser",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Cristo_Redentor_-_Rio_de_Janeiro,_Brasil.jpg",
+    "rejected": []
+  },
+  "br-2": {
+    "status": "review",
+    "path": "images/br-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Feijoada_%C3%A0_brasileira_1.jpg",
+    "author": "Melsj",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Feijoada à brasileira 1.jpg",
+    "rejected": []
+  },
+  "br-3": {
+    "status": "review",
+    "path": "images/br-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:On%C3%A7a-pintada-PE_Encontro_das_%C3%81guas-Thiagomarcelcampi(001).jpg",
+    "author": "Thiagomarcelcampi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Onça-pintada-PE Encontro das Águas-Thiagomarcelcampi(001).jpg",
+    "rejected": []
+  },
+  "br-4": {
+    "status": "review",
+    "path": "images/br-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Carnival_in_Rio_de_Janeiro.jpg",
+    "author": "Sergio Luiz",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Carnival in Rio de Janeiro.jpg",
+    "rejected": []
+  },
+  "ar-1": {
+    "status": "review",
+    "path": "images/ar-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg",
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Aerial Foz de Iguaçu 26 Nov 2005.jpg",
+    "rejected": []
+  },
+  "ar-2": {
+    "status": "review",
+    "path": "images/ar-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:DC_United_(50121721552).jpg",
+    "author": "All-Pro Reels from District of Columbia, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "DC United (50121721552).jpg",
+    "rejected": []
+  },
+  "ar-3": {
+    "status": "review",
+    "path": "images/ar-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Guanaco_at_SF_Zoo.jpg",
+    "author": "Sanjay Acharya",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Guanaco at SF Zoo.jpg",
+    "rejected": []
+  },
+  "ar-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "au-1": {
+    "status": "review",
+    "path": "images/au-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Sydney Opera House - Dec 2008.jpg",
+    "rejected": []
+  },
+  "au-2": {
+    "status": "review",
+    "path": "images/au-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Fydzhin_cross-section.jpg",
+    "author": "Georgian Recipes at Georgia About",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Fydzhin cross-section.jpg",
+    "rejected": []
+  },
+  "au-3": {
+    "status": "review",
+    "path": "images/au-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+    "author": "\nDiliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Koala climbing tree.jpg",
+    "rejected": []
+  },
+  "au-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "nz-1": {
+    "status": "review",
+    "path": "images/nz-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:00_1371_New_Zealand_-_Milford_Sound.jpg",
+    "author": "W. Bulach",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "00 1371 New Zealand - Milford Sound.jpg",
+    "rejected": []
+  },
+  "nz-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "nz-3": {
+    "status": "review",
+    "path": "images/nz-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiwi_holding_kiwi.jpg",
+    "author": "David Craig from Salem, Oregon, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Kiwi holding kiwi.jpg",
+    "rejected": []
+  },
+  "nz-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "id-1": {
+    "status": "review",
+    "path": "images/id-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pradaksina.jpg",
+    "author": "Heri nugroho",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Pradaksina.jpg",
+    "rejected": []
+  },
+  "id-2": {
+    "status": "review",
+    "path": "images/id-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Nasi_Goreng_Ikan_Asin.jpg",
+    "author": "Rizka Budiati from Leicester, United Kingdom",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Nasi Goreng Ikan Asin.jpg",
+    "rejected": []
+  },
+  "id-3": {
+    "status": "review",
+    "path": "images/id-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_Varanus_komodoensis_Ragunan_Zoo_2.JPG",
+    "author": "Midori",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Komodo dragon Varanus komodoensis Ragunan Zoo 2.JPG",
+    "rejected": []
+  },
+  "id-4": {
+    "status": "review",
+    "path": "images/id-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "mg-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mg-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mg-3": {
+    "status": "review",
+    "path": "images/mg-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemur_catta_001.jpg",
+    "author": "Alex Dunkel (Maky)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Lemur catta 001.jpg",
+    "rejected": []
+  },
+  "mg-4": {
+    "status": "review",
+    "path": "images/mg-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "es-1": {
+    "status": "review",
+    "path": "images/es-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:SF_maig_2026.jpg",
+    "author": "Canaan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "SF maig 2026.jpg",
+    "rejected": []
+  },
+  "es-2": {
+    "status": "review",
+    "path": "images/es-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg",
+    "author": "Jan Harenburg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "01 Paella Valenciana original.jpg",
+    "rejected": []
+  },
+  "es-3": {
+    "status": "review",
+    "path": "images/es-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Lince_ib%C3%A9rico_(Lynx_pardinus),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_07.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Lince ibérico (Lynx pardinus), Almuradiel, Ciudad Real, España, 2021-12-19, DD 07.jpg",
+    "rejected": []
+  },
+  "es-4": {
+    "status": "review",
+    "path": "images/es-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomatina_2006.jpg",
+    "author": "Graham McLellan from London, UK",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Tomatina 2006.jpg",
+    "rejected": []
+  },
+  "pt-1": {
+    "status": "review",
+    "path": "images/pt-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Belem_Tower_-_April_2019_(2).jpg",
+    "author": "Rehman Abubakr",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Belem Tower - April 2019 (2).jpg",
+    "rejected": []
+  },
+  "pt-2": {
+    "status": "review",
+    "path": "images/pt-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_Tsuen_Wan_%E5%BB%BA%E6%98%8E%E8%A1%97_Kin_Ming_Street_sign_Cheong_Wah_Building_Tasty_Bakery_09_Egg_tarts_a.jpg",
+    "author": "Homkinsming",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "HK Tsuen Wan 建明街 Kin Ming Street sign Cheong Wah Building Tasty Bakery 09 Egg tarts a.jpg",
+    "rejected": []
+  },
+  "pt-3": {
+    "status": "review",
+    "path": "images/pt-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Oriental_Stork_2_marugame_kagawa.jpg",
+    "author": "spaceaero2",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Oriental Stork 2 marugame kagawa.jpg",
+    "rejected": []
+  },
+  "pt-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "nl-1": {
+    "status": "review",
+    "path": "images/nl-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:KinderdijkMolens02.jpg",
+    "author": "Lucas Hirschegger",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "KinderdijkMolens02.jpg",
+    "rejected": []
+  },
+  "nl-2": {
+    "status": "review",
+    "path": "images/nl-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Stroopwafels_01.jpg",
+    "author": "Takeaway",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Stroopwafels 01.jpg",
+    "rejected": []
+  },
+  "nl-3": {
+    "status": "review",
+    "path": "images/nl-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Loeffler.jpg",
+    "author": "Creando",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Loeffler.jpg",
+    "rejected": []
+  },
+  "nl-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "be-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "be-2": {
+    "status": "review",
+    "path": "images/be-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Belgian_waffle_shop_at_Namba_station_2024.jpg",
+    "author": "Smiley.toerist",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Belgian waffle shop at Namba station 2024.jpg",
+    "rejected": []
+  },
+  "be-3": {
+    "status": "review",
+    "path": "images/be-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Fox_at_the_British_Wildlife_Centre,_Newchapel,_Surrey_-_geograph.org.uk_-_2221750.jpg",
+    "author": "Peter Trimming",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Fox at the British Wildlife Centre, Newchapel, Surrey - geograph.org.uk - 2221750.jpg",
+    "rejected": []
+  },
+  "be-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "at-1": {
+    "status": "review",
+    "path": "images/at-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Wien - Schloss Schönbrunn.JPG",
+    "rejected": []
+  },
+  "at-2": {
+    "status": "review",
+    "path": "images/at-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Allg%C3%A4uer_Schnitzel_mit_Kr%C3%A4uterr%C3%B6sti.jpg",
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Allgäuer Schnitzel mit Kräuterrösti.jpg",
+    "rejected": []
+  },
+  "at-3": {
+    "status": "review",
+    "path": "images/at-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bouquetin_en_Vanoise,_%C3%A9t%C3%A9_2023_03.jpg",
+    "author": "Ibex73",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Bouquetin en Vanoise, été 2023 03.jpg",
+    "rejected": []
+  },
+  "at-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cz-1": {
+    "status": "review",
+    "path": "images/cz-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_Covid.jpg",
+    "author": "Tadeáš Gregor",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Charles Bridge Covid.jpg",
+    "rejected": []
+  },
+  "cz-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cz-3": {
+    "status": "review",
+    "path": "images/cz-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Lynx_lynx_poing.jpg",
+    "author": "Bernard Landgraf (User:Baerni)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Lynx lynx poing.jpg",
+    "rejected": []
+  },
+  "cz-4": {
+    "status": "review",
+    "path": "images/cz-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Soviet_tanks_-_Hradcany_Square_Prague_-_via_Swiss_embassy_1968-08-21.png",
+    "author": "Published via Swiss embassy in Prague. No artist listed on archive website.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "Soviet tanks - Hradcany Square Prague - via Swiss embassy 1968-08-21.png",
+    "rejected": []
   }
 }
