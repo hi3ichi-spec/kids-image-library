@@ -1,0 +1,39 @@
+name: Collect photos
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: Number of cards to process
+        default: '20'
+      contact:
+        description: Contact URL (your GitHub profile URL)
+        required: true
+      retry:
+        description: Retry missing photos
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: photo-collection
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow
+      - env:
+          LIMIT: ${{ inputs.limit }}
+          CONTACT: ${{ inputs.contact }}
+          RETRY: ${{ inputs.retry }}
+        run: |
+          extra=()
+          if [ "$RETRY" = true ]; then extra+=(--retry); fi
+          python collect.py --limit "$LIMIT" --contact "$CONTACT" "${extra[@]}"
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add manifest.json images
+          git diff --cached --quiet || (git commit -m 'Collect photo candidates' && git push)
