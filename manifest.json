@@ -1,1 +1,184 @@
-{}
+{
+  "jp-1": {
+    "status": "review",
+    "path": "images/jp-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kodaki_fuji_frm_shojinko_refurb.jpg",
+    "author": "名古屋太郎, (edited by Hannes_24)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Kodaki fuji frm shojinko refurb.jpg",
+    "article": "富士山"
+  },
+  "jp-2": {
+    "status": "review",
+    "path": "images/jp-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Various_sushi,_beautiful_October_night_at_midnight.jpg",
+    "author": "Yumi Kimura",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Various sushi, beautiful October night at midnight.jpg",
+    "article": "寿司"
+  },
+  "jp-3": {
+    "status": "review",
+    "path": "images/jp-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Macaca_fuscata_fuscata1.jpg",
+    "author": "KENPEI",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Macaca fuscata fuscata1.jpg",
+    "article": "ニホンザル"
+  },
+  "jp-4": {
+    "status": "review",
+    "path": "images/jp-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Gion_Matsuri_2017-5.jpg",
+    "author": "江戸村のとくぞう",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Gion Matsuri 2017-5.jpg",
+    "article": "祇園祭"
+  },
+  "kr-1": {
+    "status": "missing",
+    "reason": "license or author not accepted"
+  },
+  "kr-2": {
+    "status": "review",
+    "path": "images/kr-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Gimchi.jpg",
+    "author": "Nagyman, a flickr user",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Gimchi.jpg",
+    "article": "キムチ"
+  },
+  "kr-3": {
+    "status": "review",
+    "path": "images/kr-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Adult_male_Royal_Bengal_tiger.jpg",
+    "author": "Seemaleena",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Adult male Royal Bengal tiger.jpg",
+    "article": "トラ"
+  },
+  "kr-4": {
+    "status": "review",
+    "path": "images/kr-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Korean_ancestor_veneration-Jesa-01.jpg",
+    "author": "by Joseph Steinberg (Baltimoron in Korea) at Flickr",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Korean ancestor veneration-Jesa-01.jpg",
+    "article": "秋夕"
+  },
+  "cn-1": {
+    "status": "review",
+    "path": "images/cn-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Badaling_China_Great-Wall-of-China-06.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Badaling China Great-Wall-of-China-06.jpg",
+    "article": "万里の長城"
+  },
+  "cn-2": {
+    "status": "review",
+    "path": "images/cn-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Vit-quay-bac-kinh-by-vit-quay-to-thi.jpg",
+    "author": "Vitquaytothi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Vit-quay-bac-kinh-by-vit-quay-to-thi.jpg",
+    "article": "北京ダック"
+  },
+  "cn-3": {
+    "status": "missing",
+    "reason": "license or author not accepted"
+  },
+  "cn-4": {
+    "status": "review",
+    "path": "images/cn-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Nouvel_an_chinois_2015_Paris_13_autel.jpg",
+    "author": "Myrabella",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Nouvel an chinois 2015 Paris 13 autel.jpg",
+    "article": "春節"
+  },
+  "th-1": {
+    "status": "missing",
+    "reason": "license or author not accepted"
+  },
+  "th-2": {
+    "status": "review",
+    "path": "images/th-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tom_yam_kung_1.jpg",
+    "author": "Vee Satayamas",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Tom yam kung 1.jpg",
+    "article": "トムヤムクン"
+  },
+  "th-3": {
+    "status": "review",
+    "path": "images/th-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg",
+    "author": "Yathin S Krishnappa",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Elephas maximus (Bandipur).jpg",
+    "article": "アジアゾウ"
+  },
+  "th-4": {
+    "status": "review",
+    "path": "images/th-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Songkran_in_Wat_Kungthapao_03.jpg",
+    "author": " ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Songkran in Wat Kungthapao 03.jpg",
+    "article": "ソンクラーン"
+  },
+  "sg-1": {
+    "status": "review",
+    "path": "images/sg-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_Merlion_BCT.jpg",
+    "author": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Singapore Merlion BCT.jpg",
+    "article": "マーライオン"
+  },
+  "sg-2": {
+    "status": "review",
+    "path": "images/sg-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_rice,_at_Shiseido_Parlour_(2017-05-30).jpg",
+    "author": "Lombroso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Chicken rice, at Shiseido Parlour (2017-05-30).jpg",
+    "article": "チキンライス"
+  },
+  "sg-3": {
+    "status": "review",
+    "path": "images/sg-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:LutraCanadensis_fullres.jpg",
+    "author": "Dmitry Azovtsev",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "LutraCanadensis fullres.jpg",
+    "article": "カワウソ"
+  },
+  "sg-4": {
+    "status": "review",
+    "path": "images/sg-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Days_map_5_July_2024.png",
+    "author": "El-beheri",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "National_Days_map_5_July_2024.png",
+    "article": "国家の日"
+  }
+}
