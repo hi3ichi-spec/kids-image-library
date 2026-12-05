@@ -1114,5 +1114,830 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "title": "Soviet tanks - Hradcany Square Prague - via Swiss embassy 1968-08-21.png",
     "rejected": []
+  },
+  "gr-1": {
+    "status": "review",
+    "path": "images/gr-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+    "author": "Steve Swayne",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "The Parthenon in Athens.jpg",
+    "rejected": []
+  },
+  "gr-2": {
+    "status": "review",
+    "path": "images/gr-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mousakas.jpg",
+    "author": "Fotograf: Dieter Mueller (dino1948) Kamera: de:Nikon 885",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Mousakas.jpg",
+    "rejected": []
+  },
+  "gr-3": {
+    "status": "review",
+    "path": "images/gr-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Monachus_monachus_DSC_0274.jpg",
+    "author": "Marinko Babić",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Monachus monachus DSC 0274.jpg",
+    "rejected": []
+  },
+  "gr-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tr-1": {
+    "status": "review",
+    "path": "images/tr-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+    "author": "Arild Vågen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Hagia Sophia Mars 2013.jpg",
+    "rejected": []
+  },
+  "tr-2": {
+    "status": "review",
+    "path": "images/tr-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Lula_kebab_2.jpg",
+    "author": "Lesya Dolyk",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Lula kebab 2.jpg",
+    "rejected": []
+  },
+  "tr-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tr-4": {
+    "status": "review",
+    "path": "images/tr-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Festa_della_repubblica_2005_con_frecce_tricolori.jpg",
+    "author": "Anthony Majanlahti from Rome, Italy",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Festa della repubblica 2005 con frecce tricolori.jpg",
+    "rejected": []
+  },
+  "vn-1": {
+    "status": "review",
+    "path": "images/vn-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Halong_Bay_in_Vietnam.jpg",
+    "author": "Thomas Hirsch / User:Ravn",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Halong Bay in Vietnam.jpg",
+    "rejected": []
+  },
+  "vn-2": {
+    "status": "review",
+    "path": "images/vn-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:M%C3%B3n_%C4%83n_%C4%90%C3%B4ng_H%C3%A0,_T%E1%BA%BFt_2022_(ph%E1%BB%9F_L%C3%BD_Qu%E1%BB%91c_s%C6%B0_%E1%BB%9F_c%C3%B4ng_vi%C3%AAn_C%E1%BB%8D_D%E1%BA%A7u)_(2).jpg",
+    "author": "Phương Huy",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Món ăn Đông Hà, Tết 2022 (phở Lý Quốc sư ở công viên Cọ Dầu) (2).jpg",
+    "rejected": []
+  },
+  "vn-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "vn-4": {
+    "status": "review",
+    "path": "images/vn-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cung_tat_nien.jpg",
+    "author": "Lưu Ly at Vietnamese Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Cung tat nien.jpg",
+    "rejected": []
+  },
+  "ph-1": {
+    "status": "review",
+    "path": "images/ph-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Chocolate_Hills_overview.JPG",
+    "author": "P199",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Chocolate Hills overview.JPG",
+    "rejected": []
+  },
+  "ph-2": {
+    "status": "review",
+    "path": "images/ph-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Lomo_en_adobo-2009.jpg",
+    "author": "Tamorlan",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Lomo en adobo-2009.jpg",
+    "rejected": []
+  },
+  "ph-3": {
+    "status": "review",
+    "path": "images/ph-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tarsier_Hugs_Mossy_Branch.jpg",
+    "author": "Kok Leng Yeo",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Tarsier Hugs Mossy Branch.jpg",
+    "rejected": []
+  },
+  "ph-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "my-1": {
+    "status": "review",
+    "path": "images/my-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_-_panoramio_(18).jpg",
+    "author": "AwOiSoAk KaOsIoWa",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Kuala Lumpur - panoramio (18).jpg",
+    "rejected": []
+  },
+  "my-2": {
+    "status": "review",
+    "path": "images/my-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Nasi_Lemak_dengan_Chili_Nasi_Lemak_dan_Sotong_Pedas,_di_Penang_Summer_Restaurant.jpg",
+    "author": "Meandkancil2020",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Nasi Lemak dengan Chili Nasi Lemak dan Sotong Pedas, di Penang Summer Restaurant.jpg",
+    "rejected": []
+  },
+  "my-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "my-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tw-1": {
+    "status": "review",
+    "path": "images/tw-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Taipei_101_from_Xiangshan_20250731.jpg",
+    "author": "User:Sinsyuan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Taipei 101 from Xiangshan 20250731.jpg",
+    "rejected": []
+  },
+  "tw-2": {
+    "status": "review",
+    "path": "images/tw-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Xiao_Long_Bao_at_Nanxiang_Mantou_Dian_1.jpg",
+    "author": "Eason Lai from 上海",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Xiao Long Bao at Nanxiang Mantou Dian 1.jpg",
+    "rejected": []
+  },
+  "tw-3": {
+    "status": "review",
+    "path": "images/tw-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ursus_thibetanus_3_(Wroclaw_zoo).JPG",
+    "author": "Guérin Nicolas (messages)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Ursus thibetanus 3 (Wroclaw zoo).JPG",
+    "rejected": []
+  },
+  "tw-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mn-1": {
+    "status": "review",
+    "path": "images/mn-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mongolia_(35427009881).jpg",
+    "author": "Christopher Michel from San Francisco, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Mongolia (35427009881).jpg",
+    "rejected": []
+  },
+  "mn-2": {
+    "status": "review",
+    "path": "images/mn-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:%E3%83%9C%E3%83%BC%E3%82%BA.jpg",
+    "author": "ノボホショコロトソ",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "ボーズ.jpg",
+    "rejected": []
+  },
+  "mn-3": {
+    "status": "review",
+    "path": "images/mn-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:2011_Trampeltier_1528.JPG",
+    "author": "J. Patrick Fischer",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "2011 Trampeltier 1528.JPG",
+    "rejected": []
+  },
+  "mn-4": {
+    "status": "review",
+    "path": "images/mn-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Naadam_Festival_2024_Opening_Ceremony.jpg",
+    "author": "Chongkian",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Naadam Festival 2024 Opening Ceremony.jpg",
+    "rejected": []
+  },
+  "np-1": {
+    "status": "review",
+    "path": "images/np-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg",
+    "author": "Mount_Everest_as_seen_from_Drukair2.jpg: shrimpo1967\nderivative work: Papa Lima Whiskey 2 (talk)",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Mount Everest as seen from Drukair2 PLW edit.jpg",
+    "rejected": []
+  },
+  "np-2": {
+    "status": "review",
+    "path": "images/np-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Peach_flowers.jpg",
+    "author": "by Fir0002",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Peach flowers.jpg",
+    "rejected": []
+  },
+  "np-3": {
+    "status": "review",
+    "path": "images/np-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:RedPanda_SingalilaNationalPark_DFrame.jpg",
+    "author": "Ajit Hota",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "RedPanda SingalilaNationalPark DFrame.jpg",
+    "rejected": []
+  },
+  "np-4": {
+    "status": "review",
+    "path": "images/np-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Jamara.jpg",
+    "author": "Anishyamamait",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Jamara.jpg",
+    "rejected": []
+  },
+  "ma-1": {
+    "status": "review",
+    "path": "images/ma-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
+    "author": "Milamber's portfolio",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Sunshine on mosque Hassan II in Casablanca, Morocco - Flickr - Milamber's portfolio.jpg",
+    "rejected": []
+  },
+  "ma-2": {
+    "status": "review",
+    "path": "images/ma-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tajine_marocain.jpg",
+    "author": "Bawdeep2010",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Tajine marocain.jpg",
+    "rejected": []
+  },
+  "ma-3": {
+    "status": "review",
+    "path": "images/ma-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_father.jpg",
+    "author": "Karyn Sig",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Portrait of a father.jpg",
+    "rejected": []
+  },
+  "ma-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sn-1": {
+    "status": "review",
+    "path": "images/sn-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:C%C3%B4tes_de_l%27%C3%AEle_de_Gor%C3%A9e_au_S%C3%A9n%C3%A9gal_11.jpg",
+    "author": "Fawaz.tairou",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Côtes de l'île de Gorée au Sénégal 11.jpg",
+    "rejected": []
+  },
+  "sn-2": {
+    "status": "review",
+    "path": "images/sn-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Thie_Bou_Djeun.jpg",
+    "author": "Mayalabeil75",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Thie_Bou_Djeun.jpg",
+    "rejected": []
+  },
+  "sn-3": {
+    "status": "review",
+    "path": "images/sn-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pelikan_Walvis_Bay.jpg",
+    "author": "Rui Ornelas from Lisboa, Portugal",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Pelikan Walvis Bay.jpg",
+    "rejected": []
+  },
+  "sn-4": {
+    "status": "review",
+    "path": "images/sn-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "gh-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gh-2": {
+    "status": "review",
+    "path": "images/gh-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Jollof_(Jollof-_Rice).jpg",
+    "author": "DromoTetteh",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Jollof (Jollof- Rice).jpg",
+    "rejected": []
+  },
+  "gh-3": {
+    "status": "review",
+    "path": "images/gh-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Patas_Monkey_Jr.jpg",
+    "author": "alex roberts from San Francisco, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Patas Monkey Jr.jpg",
+    "rejected": []
+  },
+  "gh-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "et-1": {
+    "status": "review",
+    "path": "images/et-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis_01.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Bete Giyorgis 01.jpg",
+    "rejected": []
+  },
+  "et-2": {
+    "status": "review",
+    "path": "images/et-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Injera_from_ivory_teff.jpg",
+    "author": "Edsel Little",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Injera from ivory teff.jpg",
+    "rejected": []
+  },
+  "et-3": {
+    "status": "review",
+    "path": "images/et-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Southern_gelada_(Theropithecus_gelada_obscurus)_male.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Southern gelada (Theropithecus gelada obscurus) male.jpg",
+    "rejected": []
+  },
+  "et-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "co-1": {
+    "status": "review",
+    "path": "images/co-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:BOG_Museo_del_Oro.JPG",
+    "author": "Felipe Restrepo Acosta",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "BOG Museo del Oro.JPG",
+    "rejected": []
+  },
+  "co-2": {
+    "status": "review",
+    "path": "images/co-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Arepitas_Food_Macro.jpg",
+    "author": "Steven Depolo from Grand Rapids, MI, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Arepitas Food Macro.jpg",
+    "rejected": []
+  },
+  "co-3": {
+    "status": "review",
+    "path": "images/co-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Spectacled_Bear_-_Houston_Zoo.jpg",
+    "author": "en:User:Cburnett",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Spectacled Bear - Houston Zoo.jpg",
+    "rejected": []
+  },
+  "co-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cl-1": {
+    "status": "review",
+    "path": "images/cl-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki.jpg",
+    "author": "Rivi",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Ahu Tongariki.jpg",
+    "rejected": []
+  },
+  "cl-2": {
+    "status": "review",
+    "path": "images/cl-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Empanadas_argentinas_de_jam%C3%B3n_y_queso_con_or%C3%A9gano_y_tomate,_pinceladas_con_huevo_batido.jpg",
+    "author": "Horacio Cambeiro",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Empanadas argentinas de jamón y queso con orégano y tomate, pinceladas con huevo batido.jpg",
+    "rejected": []
+  },
+  "cl-3": {
+    "status": "review",
+    "path": "images/cl-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:204_-_Canyon_de_Colca_-_Condor_des_Andes_-_Juin_2010.JPG",
+    "author": "Martin St-Amant (S23678)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "204 - Canyon de Colca - Condor des Andes - Juin 2010.JPG",
+    "rejected": []
+  },
+  "cl-4": {
+    "status": "review",
+    "path": "images/cl-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "pa-1": {
+    "status": "review",
+    "path": "images/pa-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Panama_Canal_Gatun_Locks.jpg",
+    "author": "User:Stan Shebs",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Panama Canal Gatun Locks.jpg",
+    "rejected": []
+  },
+  "pa-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "pa-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "pa-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "fj-1": {
+    "status": "review",
+    "path": "images/fj-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg",
+    "author": "Toby Hudson",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Coral Outcrop Flynn Reef.jpg",
+    "rejected": []
+  },
+  "fj-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "fj-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "fj-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "is-1": {
+    "status": "review",
+    "path": "images/is-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Geysir-22-Great_Geysir-2018-gje.jpg",
+    "author": "Gerd Eichmann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Geysir-22-Great Geysir-2018-gje.jpg",
+    "rejected": []
+  },
+  "is-2": {
+    "status": "review",
+    "path": "images/is-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyr.is_me%C3%B0_vanillu.jpg",
+    "author": "Schnee (talk)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Skyr.is með vanillu.jpg",
+    "rejected": []
+  },
+  "is-3": {
+    "status": "review",
+    "path": "images/is-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Puffin (Fratercula arctica).jpg",
+    "rejected": []
+  },
+  "is-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "no-1": {
+    "status": "review",
+    "path": "images/no-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sognefjord,_Norway.jpg",
+    "author": "en:User:Worldtraveller,",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Sognefjord, Norway.jpg",
+    "rejected": []
+  },
+  "no-2": {
+    "status": "review",
+    "path": "images/no-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Salmon_(breeding_color).jpg",
+    "author": "No machine-readable author provided. Vineyard assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Salmon_(breeding_color).jpg",
+    "rejected": []
+  },
+  "no-3": {
+    "status": "review",
+    "path": "images/no-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Elk-telemark.jpg",
+    "author": "Badzil",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Elk-telemark.jpg",
+    "rejected": []
+  },
+  "no-4": {
+    "status": "review",
+    "path": "images/no-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:PermaLiv_Hovdetoppen_17._mai_17-05-20.jpg",
+    "author": "Øyvind Holmstad",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "PermaLiv Hovdetoppen 17. mai 17-05-20.jpg",
+    "rejected": []
+  },
+  "af-1": {
+    "status": "review",
+    "path": "images/af-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Buddha_of_Bamiyan.jpg",
+    "author": "James Gordon",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "Buddha of Bamiyan.jpg",
+    "rejected": []
+  },
+  "af-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "af-3": {
+    "status": "review",
+    "path": "images/af-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Uncia_uncia.jpg",
+    "author": "Bernard Landgraf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Uncia uncia.jpg",
+    "rejected": []
+  },
+  "af-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "al-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "al-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "al-3": {
+    "status": "review",
+    "path": "images/al-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Lynx_lynx_poing.jpg",
+    "author": "Bernard Landgraf (User:Baerni)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Lynx lynx poing.jpg",
+    "rejected": []
+  },
+  "al-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "dz-1": {
+    "status": "review",
+    "path": "images/dz-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tassili_Desert_Algeria.jpg",
+    "author": "magharebia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Tassili Desert Algeria.jpg",
+    "rejected": []
+  },
+  "dz-2": {
+    "status": "review",
+    "path": "images/dz-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Moroccan_cuscus,_from_Casablanca,_September_2018.jpg",
+    "author": "Lmmima",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Moroccan cuscus, from Casablanca, September 2018.jpg",
+    "rejected": []
+  },
+  "dz-3": {
+    "status": "review",
+    "path": "images/dz-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Peek.jpg",
+    "author": "Anass ERRIHANI",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Fennec Fox Peek.jpg",
+    "rejected": []
+  },
+  "dz-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ad-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ad-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ad-3": {
+    "status": "review",
+    "path": "images/ad-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:064_Wild_Chamois_Parc_r%C3%A9gional_Chasseral_Photo_by_Giles_Laurent.jpg",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "064 Wild Chamois Parc régional Chasseral Photo by Giles Laurent.jpg",
+    "rejected": []
+  },
+  "ad-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ao-1": {
+    "status": "review",
+    "path": "images/ao-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalandula_Falls_C.jpg",
+    "author": "Zorglub",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Kalandula Falls C.jpg",
+    "rejected": []
+  },
+  "ao-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ao-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ao-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ag-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ag-2": {
+    "status": "review",
+    "path": "images/ag-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Dingle-Skyline-2012.JPG",
+    "author": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Dingle-Skyline-2012.JPG",
+    "rejected": []
+  },
+  "ag-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ag-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "am-1": {
+    "status": "review",
+    "path": "images/am-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Geghard,_Armenia,_2016-10-02,_DD_63.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Monasterio de Geghard, Armenia, 2016-10-02, DD 63.jpg",
+    "rejected": []
+  },
+  "am-2": {
+    "status": "review",
+    "path": "images/am-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:LAVASH_-_%D4%BC%D4%B1%D5%8E%D4%B1%D5%87.JPG",
+    "author": "Narek75",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "LAVASH_-_ԼԱՎԱՇ.JPG",
+    "rejected": []
+  },
+  "am-3": {
+    "status": "review",
+    "path": "images/am-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ovis_gmelinii_gmelinii_110641513.jpg",
+    "author": "Mohammad Amin Ghaffari",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "Ovis gmelinii gmelinii 110641513.jpg",
+    "rejected": []
+  },
+  "am-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
   }
 }
