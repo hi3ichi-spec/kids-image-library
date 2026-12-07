@@ -2984,7 +2984,7 @@
     "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "sg-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sg-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Gardens_By_The_Bay_--_2019_--_4725.jpg",
     "author": "Dietmar Rabich",
@@ -3000,7 +3000,7 @@
     "rejected": []
   },
   "ke-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ke-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Lake-Nakuru-Baboon-Hill-View.JPG",
     "author": "Bjørn Christian Tørrissen",
@@ -3016,7 +3016,7 @@
     "rejected": []
   },
   "fr-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/fr-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:00_0572_Mont_Saint_Michel_abbey.jpg",
     "author": "W. Bulach",
@@ -3027,7 +3027,7 @@
     "rejected": []
   },
   "us-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/us-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Hopi_Point_with_rainbow_2013.jpg",
     "author": "Tuxyso",
@@ -3038,7 +3038,7 @@
     "rejected": []
   },
   "ca-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ca-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Niagara_watervallen_canada.jpg",
     "author": "Quistnix",
@@ -3049,7 +3049,7 @@
     "rejected": []
   },
   "id-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/id-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mount_Bromo_at_sunrise,_showing_its_volcanoes_and_Mount_Semeru_(background).jpg",
     "author": "Thomas Hirsch (= user Ravn)",
@@ -3060,7 +3060,7 @@
     "rejected": []
   },
   "mg-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mg-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha.jpg",
     "author": "My father (who approves of its use)",
@@ -3071,7 +3071,7 @@
     "rejected": []
   },
   "gr-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gr-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Meteora_Agios_Triadas_IMG_7632.jpg",
     "author": "Dido3",
@@ -3082,7 +3082,7 @@
     "rejected": []
   },
   "tr-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/tr-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Cappadocia_March_2006.jpg",
     "author": "Brocken Inaglory",
@@ -3093,7 +3093,7 @@
     "rejected": []
   },
   "my-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/my-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mulu_Pinnacles.jpg",
     "author": "Nur Nafis Naim",
@@ -3109,7 +3109,7 @@
     "rejected": []
   },
   "cl-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/cl-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:FCAB_Clyde_GL22C_Prat_-_Cumbre_pass.jpg",
     "author": "Kabelleger / David Gubler (http://www.bahnbilder.ch)",
@@ -3120,7 +3120,7 @@
     "rejected": []
   },
   "is-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/is-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Jokulsarlon_Panorama.jpg",
     "author": "Ira Goldstein",
@@ -3131,7 +3131,7 @@
     "rejected": []
   },
   "no-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/no-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Preikestolen_topdown.jpg",
     "author": "Clementp.fr",
@@ -3142,7 +3142,7 @@
     "rejected": []
   },
   "ad-4-v21": {
-    "status": "review",
+    "status": "missing",
     "path": "images/ad-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:LocMap_of_WHMadriu_Valley_AND.png",
     "author": "Crop/edit: Uploader\nOriginal: See template below.",
@@ -3150,7 +3150,9 @@
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "LocMap of WHMadriu Valley AND.png",
     "sha256": "43543bb44cd27d03d7765da57194791ad8cfecd2caae7d6bbaf1df54c5b731c9",
-    "rejected": []
+    "rejected": [
+      "LocMap of WHMadriu Valley AND.png"
+    ]
   },
   "az-4-v21": {
     "status": "missing",
@@ -3158,7 +3160,7 @@
     "rejected": []
   },
   "bh-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/bh-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tree_of_Life,_Bahrain_-_%E0%B4%9C%E0%B5%80%E0%B4%B5%E0%B4%A8%E0%B5%8D%E0%B4%B1%E0%B5%86_%E0%B4%AE%E0%B4%B0%E0%B4%82,_%E0%B4%AC%E0%B4%B9%E0%B5%8D%E0%B4%B1%E0%B5%88%E0%B5%BB_01.JPG",
     "author": "കാക്കര",
@@ -3254,7 +3256,7 @@
     "rejected": []
   },
   "hr-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/hr-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg",
     "author": "Robert F. Tobler",
@@ -3262,7 +3264,9 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg",
     "sha256": "1f9bccfe910b132ecd925125d8089cf3dfeccc970c79cc5d25e6a82b3be39914",
-    "rejected": []
+    "rejected": [
+      "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg"
+    ]
   },
   "hr-4": {
     "status": "missing",
@@ -3270,7 +3274,7 @@
     "rejected": []
   },
   "cu-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/cu-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:StatueTsunenagaHasekura01.jpg",
     "author": "Aiko99ann",
@@ -3286,7 +3290,7 @@
     "rejected": []
   },
   "cu-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/cu-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Bee_hummingbird_(Mellisuga_helenae)_adult_male_in_flight.jpg",
     "author": "Charles J. Sharp",
@@ -3307,7 +3311,7 @@
     "rejected": []
   },
   "cy-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/cy-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Grilled_Halloumi.jpg",
     "author": "Hmioannou",
@@ -3318,7 +3322,7 @@
     "rejected": []
   },
   "cy-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/cy-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Cyprus_mouflon_(Ovis_gmelini_ophion).jpg",
     "author": "Charles J. Sharp",
@@ -3334,7 +3338,7 @@
     "rejected": []
   },
   "dk-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/dk-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kronborg_April_2026_06.jpg",
     "author": "ArildV",
@@ -3345,7 +3349,7 @@
     "rejected": []
   },
   "dk-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/dk-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sm%C3%B8rrebr%C3%B8d_in_Copenhagen_01.jpg",
     "author": "Kritzolina",
@@ -3356,7 +3360,7 @@
     "rejected": []
   },
   "dk-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/dk-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Two_seals_in_the_water.jpg",
     "author": "Lucc77",
@@ -3402,7 +3406,7 @@
     "rejected": []
   },
   "dm-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/dm-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Amazona_imperialis_-Roseau_-Dominica_-aviary-6a-3c.jpg",
     "author": "Amazona_imperialis_-Roseau_-Dominica_-aviary-6a.jpg: Andrew Szymanski\nderivative work: Snowmanradio (talk)",
@@ -3438,7 +3442,7 @@
     "rejected": []
   },
   "ec-1": {
-    "status": "review",
+    "status": "missing",
     "path": "images/ec-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Lib%C3%A9lula_(Tramea_sp),_isla_Lobos,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-25,_DD_61.jpg",
     "author": "Diego Delso",
@@ -3446,7 +3450,9 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Libélula (Tramea sp), isla Lobos, islas Galápagos, Ecuador, 2015-07-25, DD 61.jpg",
     "sha256": "09bfa9921ccb4210f28cdc9ac431f2ade12073167d8b994d42ae94b39d6ae999",
-    "rejected": []
+    "rejected": [
+      "Libélula (Tramea sp), isla Lobos, islas Galápagos, Ecuador, 2015-07-25, DD 61.jpg"
+    ]
   },
   "ec-2": {
     "status": "missing",
@@ -3454,7 +3460,7 @@
     "rejected": []
   },
   "ec-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ec-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Chathamensis.jpg",
     "author": "mtkopone",
@@ -3470,7 +3476,7 @@
     "rejected": []
   },
   "sv-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sv-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Joya_de_Cer%C3%A9n,_domestic_complex.jpg",
     "author": "Виктор Пинчук",
@@ -3481,7 +3487,7 @@
     "rejected": []
   },
   "sv-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sv-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Pupusas_from_Grand_Central_Market_in_downtown_Los_Angeles,_October_2026.jpg",
     "author": "Superraptor123",
@@ -3492,7 +3498,7 @@
     "rejected": []
   },
   "sv-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sv-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:081_Ocelot_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
     "author": "Giles Laurent",
@@ -3538,7 +3544,7 @@
     "rejected": []
   },
   "er-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/er-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Israel._Nubian_ibex_(15625972648).jpg",
     "author": "Greg Schechter from San Francisco, USA",
@@ -3549,7 +3555,7 @@
     "rejected": []
   },
   "er-4-v21": {
-    "status": "review",
+    "status": "missing",
     "path": "images/er-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Peace_talks_with_the_Lebanese_delegation_continues_at_the_Northern_Border_of_Ras_el_Nakura_(FL63593723).jpg",
     "author": "IPPA photographer",
@@ -3557,10 +3563,12 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "title": "Peace talks with the Lebanese delegation continues at the Northern Border of Ras el Nakura (FL63593723).jpg",
     "sha256": "9e7e77490b0f4be4a99c26e116a01066d7cb00c829b3ad8f793d9c29b051cdc6",
-    "rejected": []
+    "rejected": [
+      "Peace talks with the Lebanese delegation continues at the Northern Border of Ras el Nakura (FL63593723).jpg"
+    ]
   },
   "ee-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ee-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tallinn_Town_Hall_Square,_2013.jpg",
     "author": "Julie Anne Workman",
@@ -3576,14 +3584,16 @@
     "rejected": []
   },
   "ee-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/cz-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Lynx_lynx_poing.jpg",
     "author": "Bernard Landgraf (User:Baerni)",
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Lynx lynx poing.jpg",
-    "rejected": [],
+    "rejected": [
+      "Lynx lynx poing.jpg"
+    ],
     "sha256": "f6a3ff6bb1606abe7e7c3a36018bf18b9ef37ddd6adb1ec909518b4a55227487"
   },
   "ee-4": {
@@ -3602,7 +3612,7 @@
     "rejected": []
   },
   "sz-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sz-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:White_rhinoceros_africa.jpg",
     "author": "Payamfarahani",
@@ -3618,7 +3628,7 @@
     "rejected": []
   },
   "fi-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/fi-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Suomenlinna.jpg",
     "author": "Michal Pise, Michal.Pise",
@@ -3629,7 +3639,7 @@
     "rejected": []
   },
   "fi-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/fi-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Karjalanpiirakka.png",
     "author": "Tiia Monto",
@@ -3645,7 +3655,7 @@
     "rejected": []
   },
   "fi-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/fi-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Santa_Claus_Village_(5306867729).jpg",
     "author": "Timo Newton-Syms from Helsinki, Finland and Chalfont St Giles, Bucks, UK",
@@ -3666,7 +3676,7 @@
     "rejected": []
   },
   "ga-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ga-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mandrill_at_san_francisco_zoo.jpg",
     "author": "((brian)) from Sebastopol, CA, USA",
@@ -3692,7 +3702,7 @@
     "rejected": []
   },
   "gm-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/gm-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg",
     "author": "Bernard DUPONT from FRANCE",
@@ -3700,10 +3710,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Hippo (Hippopotamus amphibius) (16485955207).jpg",
     "sha256": "8f4d63bbd089415c4fe967918d56b25cadfe42daca57c75db211e1175de9ddc3",
-    "rejected": []
+    "rejected": [
+      "Hippo (Hippopotamus amphibius) (16485955207).jpg"
+    ]
   },
   "gm-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gm-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Gambia_abuko_001.jpg",
     "author": "Atamari",
@@ -3719,7 +3731,7 @@
     "rejected": []
   },
   "ge-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ge-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Khachapuri_in_Guangzhou.jpg",
     "author": "Allervous",
