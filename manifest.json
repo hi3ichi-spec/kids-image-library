@@ -1939,5 +1939,809 @@
     "status": "missing",
     "reason": "no suitable candidate",
     "rejected": []
+  },
+  "az-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "az-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "az-3": {
+    "status": "review",
+    "path": "images/az-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Caspian_seal_03.jpg",
+    "author": "Aboutaleb Nadri",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "Caspian seal 03.jpg",
+    "rejected": []
+  },
+  "az-4": {
+    "status": "review",
+    "path": "images/az-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Azerbaijan_Nowruz_collage.jpg",
+    "author": "Abutalub",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Azerbaijan Nowruz collage.jpg",
+    "rejected": []
+  },
+  "bs-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bs-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bs-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bs-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bh-1": {
+    "status": "review",
+    "path": "images/bh-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_7.jpg",
+    "author": "Peter from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Bahrain Fort 7.jpg",
+    "rejected": []
+  },
+  "bh-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bh-3": {
+    "status": "review",
+    "path": "images/bh-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg",
+    "author": "Julien Willem",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Dugong Marsa Alam.jpg",
+    "rejected": []
+  },
+  "bh-4": {
+    "status": "review",
+    "path": "images/bh-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "bd-1": {
+    "status": "review",
+    "path": "images/bd-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun_in_Sunderbans.jpg",
+    "author": "bri vos",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Sun in Sunderbans.jpg",
+    "rejected": []
+  },
+  "bd-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bd-3": {
+    "status": "review",
+    "path": "images/bd-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
+    "author": "\nTisha Mukherjee",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 11.jpg",
+    "rejected": []
+  },
+  "bd-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bb-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bb-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bb-3": {
+    "status": "missing",
+    "reason": "'query'"
+  },
+  "bb-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "by-1": {
+    "status": "review",
+    "path": "images/by-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mir_Castle_2018.jpg",
+    "author": "Sergey Sebelev",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Mir Castle 2018.jpg",
+    "rejected": []
+  },
+  "by-2": {
+    "status": "review",
+    "path": "images/by-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Potato_pancakes.jpg",
+    "author": "Photo made by Daniel Spils and uploaded to flickr.com",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Potato pancakes.jpg",
+    "rejected": []
+  },
+  "by-3": {
+    "status": "review",
+    "path": "images/by-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Bia%C5%82owieza.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "European bison (Bison bonasus) male Białowieza.jpg",
+    "rejected": []
+  },
+  "by-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bz-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bz-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bz-3": {
+    "status": "review",
+    "path": "images/bz-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Baird%27s_tapir_mother_with_baby_(92151).jpg",
+    "author": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Baird's tapir mother with baby (92151).jpg",
+    "rejected": []
+  },
+  "bz-4": {
+    "status": "review",
+    "path": "images/bz-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Garifuna_settlement_day_in_Hopkins_School.jpg",
+    "author": "Pitxiquin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Garifuna settlement day in Hopkins School.jpg",
+    "rejected": []
+  },
+  "bj-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bj-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bj-3": {
+    "status": "review",
+    "path": "images/bj-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Okonjima_Lioness.jpg",
+    "author": "Falense",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Okonjima Lioness.jpg",
+    "rejected": []
+  },
+  "bj-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bt-1": {
+    "status": "review",
+    "path": "images/bt-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "author": "Original:  Nina R from Africa\n\nDerivative work:  UnpetitproleX",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Paro Taktsang, Bhutan (edited).jpg",
+    "rejected": []
+  },
+  "bt-2": {
+    "status": "review",
+    "path": "images/bt-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhutanese_hemadatsi.jpg",
+    "author": "Bhutanese_hemadatsi_and_rice.JPG: ShashiBellamkonda\nderivative work: Thejinan (talk)",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Bhutanese hemadatsi.jpg",
+    "rejected": []
+  },
+  "bt-3": {
+    "status": "review",
+    "path": "images/bt-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Budorcas_taxicolor01.jpg",
+    "author": "No machine-readable author provided. JoJan assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Budorcas taxicolor01.jpg",
+    "rejected": []
+  },
+  "bt-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bo-1": {
+    "status": "review",
+    "path": "images/bo-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_-_panoramio_(10).jpg",
+    "author": "Pavel Špindler",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Salar de Uyuni - panoramio (10).jpg",
+    "rejected": []
+  },
+  "bo-2": {
+    "status": "review",
+    "path": "images/bo-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Salte%C3%B1as_de_Bolivia.jpg",
+    "author": "EEJCC",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Salteñas de Bolivia.jpg",
+    "rejected": []
+  },
+  "bo-3": {
+    "status": "review",
+    "path": "images/bo-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Vicunacrop.jpg",
+    "author": "Alexandre Buisse (Nattfodd)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Vicunacrop.jpg",
+    "rejected": []
+  },
+  "bo-4": {
+    "status": "review",
+    "path": "images/bo-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:DiabladaFerroviariadeOruroBolivia.jpg",
+    "author": "Pame82s",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "DiabladaFerroviariadeOruroBolivia.jpg",
+    "rejected": []
+  },
+  "ba-1": {
+    "status": "review",
+    "path": "images/ba-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mostar_Old_Town_Panorama_2007.jpg",
+    "author": "\nRamirez",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Mostar Old Town Panorama 2007.jpg",
+    "rejected": []
+  },
+  "ba-2": {
+    "status": "review",
+    "path": "images/ba-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cevapcici_Bosnia_(10675837796).jpg",
+    "author": "amanderson2",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Cevapcici Bosnia (10675837796).jpg",
+    "rejected": []
+  },
+  "ba-3": {
+    "status": "review",
+    "path": "images/ba-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg",
+    "author": "Robert F. Tobler",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg",
+    "rejected": []
+  },
+  "ba-4": {
+    "status": "review",
+    "path": "images/ba-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sarajevo_Film_Festival_(Collage).png",
+    "author": "KoljaHub, MirkoS18, Marie Usha, Palapa",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Sarajevo Film Festival (Collage).png",
+    "rejected": []
+  },
+  "bw-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bw-2": {
+    "status": "review",
+    "path": "images/bw-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Seswaa_avec_bogobe.jpg",
+    "author": "Kalanga",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Seswaa avec bogobe.jpg",
+    "rejected": []
+  },
+  "bw-3": {
+    "status": "review",
+    "path": "images/bw-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jpg",
+    "rejected": []
+  },
+  "bw-4": {
+    "status": "review",
+    "path": "images/bw-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "bn-1": {
+    "status": "review",
+    "path": "images/bn-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sultan_Omar_Ali_Saifuddien_Mosque;_2002.jpg",
+    "author": "Daniel Weiss",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Sultan Omar Ali Saifuddien Mosque; 2002.jpg",
+    "rejected": []
+  },
+  "bn-2": {
+    "status": "review",
+    "path": "images/bn-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ambuyat_in_Bandar_Seri_Begawan_Brunei.jpg",
+    "author": "e_chaya",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Ambuyat in Bandar Seri Begawan Brunei.jpg",
+    "rejected": []
+  },
+  "bn-3": {
+    "status": "review",
+    "path": "images/bn-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Proboscis_Monkey_in_Borneo.jpg",
+    "author": "David Dennis",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Proboscis Monkey in Borneo.jpg",
+    "rejected": []
+  },
+  "bn-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bg-1": {
+    "status": "review",
+    "path": "images/bg-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Rila_Monastery,_August_2013.jpg",
+    "author": "Raggatt2000",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Rila Monastery, August 2013.jpg",
+    "rejected": []
+  },
+  "bg-2": {
+    "status": "review",
+    "path": "images/bg-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BA%D1%83%D1%81%D0%BD%D0%B0_%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B0_%D0%B1%D0%B0%D0%BD%D0%B8%D1%86%D0%B0.JPG",
+    "author": "Sheku80",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Вкусна домашна баница.JPG",
+    "rejected": []
+  },
+  "bg-3": {
+    "status": "review",
+    "path": "images/bg-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg",
+    "author": "Robert F. Tobler",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg",
+    "rejected": []
+  },
+  "bg-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bf-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bf-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bf-3": {
+    "status": "review",
+    "path": "images/bf-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg",
+    "author": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Hippo (Hippopotamus amphibius) (16485955207).jpg",
+    "rejected": []
+  },
+  "bf-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bi-1": {
+    "status": "review",
+    "path": "images/bi-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Tanganyika.jpg",
+    "author": "Orrling",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Lake Tanganyika.jpg",
+    "rejected": []
+  },
+  "bi-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bi-3": {
+    "status": "review",
+    "path": "images/bi-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg",
+    "author": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Hippo (Hippopotamus amphibius) (16485955207).jpg",
+    "rejected": []
+  },
+  "bi-4": {
+    "status": "review",
+    "path": "images/bi-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "cv-1": {
+    "status": "review",
+    "path": "images/cv-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cidade_Velha-Bord_de_mer_(2).jpg",
+    "author": "Ji-Elle",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Cidade Velha-Bord de mer (2).jpg",
+    "rejected": []
+  },
+  "cv-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cv-3": {
+    "status": "review",
+    "path": "images/cv-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle.jpg",
+    "author": "ukanda",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Loggerhead sea turtle.jpg",
+    "rejected": []
+  },
+  "cv-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kh-1": {
+    "status": "review",
+    "path": "images/kh-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg",
+    "author": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Angkor Wat.jpg",
+    "rejected": []
+  },
+  "kh-2": {
+    "status": "review",
+    "path": "images/kh-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Fish_amok_amok_trei_Khmer_Cambodian_food.jpg",
+    "author": "MoonsMoon",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "Fish amok amok trei Khmer Cambodian food.jpg",
+    "rejected": []
+  },
+  "kh-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kh-4": {
+    "status": "review",
+    "path": "images/kh-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Water_festival_in_Phnom_Penh_16.jpg",
+    "author": "Codas",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Water festival in Phnom Penh 16.jpg",
+    "rejected": []
+  },
+  "cm-1": {
+    "status": "review",
+    "path": "images/cm-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Char_des_Dieux_-_Fako_Mountain_-_Mount_Cameroon_National_Park_-_R%C3%A9gion_du_Sud-ouest.jpg",
+    "author": "Eric Joel MAMA NKE",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Le Char des Dieux - Fako Mountain - Mount Cameroon National Park - Région du Sud-ouest.jpg",
+    "rejected": []
+  },
+  "cm-2": {
+    "status": "review",
+    "path": "images/cm-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ndol%C3%A9_camerounais.JPG",
+    "author": "PRA",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Ndolé camerounais.JPG",
+    "rejected": []
+  },
+  "cm-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cm-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cf-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cf-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cf-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cf-4": {
+    "status": "review",
+    "path": "images/cf-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Festa_della_repubblica_2005_con_frecce_tricolori.jpg",
+    "author": "Anthony Majanlahti from Rome, Italy",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Festa della repubblica 2005 con frecce tricolori.jpg",
+    "rejected": []
+  },
+  "td-1": {
+    "status": "review",
+    "path": "images/td-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ounianga_Serir.jpg",
+    "author": "Jacques Taberlet",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Ounianga Serir.jpg",
+    "rejected": []
+  },
+  "td-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "td-3": {
+    "status": "review",
+    "path": "images/td-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Giraffa_camelopardalis_camelopardalis_(Al_Ain_Zoo,_UAE),_crop_%26_flip.jpg",
+    "author": "Doug Belshaw",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Giraffa_camelopardalis_camelopardalis_(Al_Ain_Zoo,_UAE),_crop_&_flip.jpg",
+    "rejected": []
+  },
+  "td-4": {
+    "status": "review",
+    "path": "images/td-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "km-1": {
+    "status": "review",
+    "path": "images/km-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Karthala_volcano-Comoros.jpg",
+    "author": "alKomor.com",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Karthala volcano-Comoros.jpg",
+    "rejected": []
+  },
+  "km-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "km-3": {
+    "status": "review",
+    "path": "images/km-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Latimeria_Chalumnae_-_Coelacanth_-_NHMW.jpg",
+    "author": "Alberto Fernandez Fernandez",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Latimeria Chalumnae - Coelacanth - NHMW.jpg",
+    "rejected": []
+  },
+  "km-4": {
+    "status": "review",
+    "path": "images/km-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "cg-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cg-2": {
+    "status": "review",
+    "path": "images/cg-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Saka-saka_-_pounded_and_cooked_cassava_leaves.jpg",
+    "author": "T.K. Naliaka",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Saka-saka_-_pounded_and_cooked_cassava_leaves.jpg",
+    "rejected": []
+  },
+  "cg-3": {
+    "status": "review",
+    "path": "images/cg-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Lowland_Gorilla_(8973697544).jpg",
+    "author": "Rennett Stowe from USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Lowland Gorilla (8973697544).jpg",
+    "rejected": []
+  },
+  "cg-4": {
+    "status": "review",
+    "path": "images/cg-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "cd-1": {
+    "status": "review",
+    "path": "images/cd-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Virunga_01.jpg",
+    "author": "Ad Meskens",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Virunga 01.jpg",
+    "rejected": []
+  },
+  "cd-2": {
+    "status": "review",
+    "path": "images/cd-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Fufu_1.jpg",
+    "author": "HarunaSylvester",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Fufu 1.jpg",
+    "rejected": []
+  },
+  "cd-3": {
+    "status": "review",
+    "path": "images/cd-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Okapia_johnstoni_-Marwell_Wildlife,_Hampshire,_England-8a.jpg",
+    "author": "Charles Miller",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Okapia johnstoni -Marwell Wildlife, Hampshire, England-8a.jpg",
+    "rejected": []
+  },
+  "cd-4": {
+    "status": "review",
+    "path": "images/cd-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
+  },
+  "cr-1": {
+    "status": "review",
+    "path": "images/cr-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p)_(cropped).jpg",
+    "author": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Arenal volcano (70785p) (cropped).jpg",
+    "rejected": []
+  },
+  "cr-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cr-3": {
+    "status": "review",
+    "path": "images/cr-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Red-eyed_tree_froglet_(03337).jpg",
+    "author": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Red-eyed tree froglet (03337).jpg",
+    "rejected": []
+  },
+  "cr-4": {
+    "status": "review",
+    "path": "images/cr-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "author": "S Pakhrin from DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": []
   }
 }
