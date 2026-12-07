@@ -1136,7 +1136,7 @@
     "rejected": []
   },
   "gr-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gr-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Monachus_monachus_DSC_0274.jpg",
     "author": "Marinko Babić",
@@ -1241,7 +1241,7 @@
     "rejected": []
   },
   "ph-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ph-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tarsier_Hugs_Mossy_Branch.jpg",
     "author": "Kok Leng Yeo",
@@ -1306,7 +1306,7 @@
     "rejected": []
   },
   "tw-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/tw-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ursus_thibetanus_3_(Wroclaw_zoo).JPG",
     "author": "Guérin Nicolas (messages)",
@@ -1341,7 +1341,7 @@
     "rejected": []
   },
   "mn-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mn-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:2011_Trampeltier_1528.JPG",
     "author": "J. Patrick Fischer",
@@ -1381,7 +1381,7 @@
     "rejected": []
   },
   "np-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/np-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:RedPanda_SingalilaNationalPark_DFrame.jpg",
     "author": "Ajit Hota",
@@ -1421,7 +1421,7 @@
     "rejected": []
   },
   "ma-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ma-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_father.jpg",
     "author": "Karyn Sig",
@@ -1456,7 +1456,7 @@
     "rejected": []
   },
   "sn-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sn-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Pelikan_Walvis_Bay.jpg",
     "author": "Rui Ornelas from Lisboa, Portugal",
@@ -1491,7 +1491,7 @@
     "rejected": []
   },
   "gh-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gh-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Patas_Monkey_Jr.jpg",
     "author": "alex roberts from San Francisco, USA",
@@ -1526,7 +1526,7 @@
     "rejected": []
   },
   "et-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/et-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Southern_gelada_(Theropithecus_gelada_obscurus)_male.jpg",
     "author": "Charles J. Sharp",
@@ -1561,7 +1561,7 @@
     "rejected": []
   },
   "co-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/co-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Spectacled_Bear_-_Houston_Zoo.jpg",
     "author": "en:User:Cburnett",
@@ -1596,7 +1596,7 @@
     "rejected": []
   },
   "cl-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/cl-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:204_-_Canyon_de_Colca_-_Condor_des_Andes_-_Juin_2010.JPG",
     "author": "Martin St-Amant (S23678)",
@@ -1686,7 +1686,7 @@
     "rejected": []
   },
   "is-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/is-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
     "author": "Charles J. Sharp",
@@ -1721,7 +1721,7 @@
     "rejected": []
   },
   "no-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/no-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Elk-telemark.jpg",
     "author": "Badzil",
@@ -1756,7 +1756,7 @@
     "rejected": []
   },
   "af-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/af-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Uncia_uncia.jpg",
     "author": "Bernard Landgraf",
@@ -1781,14 +1781,16 @@
     "rejected": []
   },
   "al-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/al-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Lynx_lynx_poing.jpg",
     "author": "Bernard Landgraf (User:Baerni)",
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Lynx lynx poing.jpg",
-    "rejected": []
+    "rejected": [
+      "Lynx lynx poing.jpg"
+    ]
   },
   "al-4": {
     "status": "missing",
@@ -1816,7 +1818,7 @@
     "rejected": []
   },
   "dz-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/dz-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Peek.jpg",
     "author": "Anass ERRIHANI",
@@ -1841,7 +1843,7 @@
     "rejected": []
   },
   "ad-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ad-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:064_Wild_Chamois_Parc_r%C3%A9gional_Chasseral_Photo_by_Giles_Laurent.jpg",
     "author": "Giles Laurent",
@@ -1926,7 +1928,7 @@
     "rejected": []
   },
   "am-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/am-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ovis_gmelinii_gmelinii_110641513.jpg",
     "author": "Mohammad Amin Ghaffari",
@@ -1951,7 +1953,7 @@
     "rejected": []
   },
   "az-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/az-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Caspian_seal_03.jpg",
     "author": "Aboutaleb Nadri",
@@ -2006,7 +2008,7 @@
     "rejected": []
   },
   "bh-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/bh-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg",
     "author": "Julien Willem",
@@ -2041,14 +2043,16 @@
     "rejected": []
   },
   "bd-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/bd-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
     "author": "\nTisha Mukherjee",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 11.jpg",
-    "rejected": []
+    "rejected": [
+      "Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 11.jpg"
+    ]
   },
   "bd-4": {
     "status": "missing",
@@ -2095,7 +2099,7 @@
     "rejected": []
   },
   "by-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/by-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Bia%C5%82owieza.jpg",
     "author": "Charles J. Sharp",
@@ -2120,7 +2124,7 @@
     "rejected": []
   },
   "bz-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/bz-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Baird%27s_tapir_mother_with_baby_(92151).jpg",
     "author": "Rhododendrites",
@@ -2150,14 +2154,16 @@
     "rejected": []
   },
   "bj-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/bj-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Okonjima_Lioness.jpg",
     "author": "Falense",
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Okonjima Lioness.jpg",
-    "rejected": []
+    "rejected": [
+      "Okonjima Lioness.jpg"
+    ]
   },
   "bj-4": {
     "status": "missing",
@@ -2185,7 +2191,7 @@
     "rejected": []
   },
   "bt-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/bt-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Budorcas_taxicolor01.jpg",
     "author": "No machine-readable author provided. JoJan assumed (based on copyright claims).",
@@ -2220,7 +2226,7 @@
     "rejected": []
   },
   "bo-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/bo-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Vicunacrop.jpg",
     "author": "Alexandre Buisse (Nattfodd)",
@@ -2260,14 +2266,16 @@
     "rejected": []
   },
   "ba-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/ba-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg",
     "author": "Robert F. Tobler",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg",
-    "rejected": []
+    "rejected": [
+      "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg"
+    ]
   },
   "ba-4": {
     "status": "review",
@@ -2295,7 +2303,7 @@
     "rejected": []
   },
   "bw-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/bw-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
     "author": "Giles Laurent",
@@ -2335,7 +2343,7 @@
     "rejected": []
   },
   "bn-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/bn-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Proboscis_Monkey_in_Borneo.jpg",
     "author": "David Dennis",
@@ -2370,14 +2378,16 @@
     "rejected": []
   },
   "bg-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/bg-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg",
     "author": "Robert F. Tobler",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg",
-    "rejected": []
+    "rejected": [
+      "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg"
+    ]
   },
   "bg-4": {
     "status": "missing",
@@ -2395,14 +2405,16 @@
     "rejected": []
   },
   "bf-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/bf-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg",
     "author": "Bernard DUPONT from FRANCE",
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Hippo (Hippopotamus amphibius) (16485955207).jpg",
-    "rejected": []
+    "rejected": [
+      "Hippo (Hippopotamus amphibius) (16485955207).jpg"
+    ]
   },
   "bf-4": {
     "status": "missing",
@@ -2425,14 +2437,16 @@
     "rejected": []
   },
   "bi-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/bi-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg",
     "author": "Bernard DUPONT from FRANCE",
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Hippo (Hippopotamus amphibius) (16485955207).jpg",
-    "rejected": []
+    "rejected": [
+      "Hippo (Hippopotamus amphibius) (16485955207).jpg"
+    ]
   },
   "bi-4": {
     "status": "review",
@@ -2460,7 +2474,7 @@
     "rejected": []
   },
   "cv-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/cv-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle.jpg",
     "author": "ukanda",
@@ -2580,7 +2594,7 @@
     "rejected": []
   },
   "td-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/td-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Giraffa_camelopardalis_camelopardalis_(Al_Ain_Zoo,_UAE),_crop_%26_flip.jpg",
     "author": "Doug Belshaw",
@@ -2615,7 +2629,7 @@
     "rejected": []
   },
   "km-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/km-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Latimeria_Chalumnae_-_Coelacanth_-_NHMW.jpg",
     "author": "Alberto Fernandez Fernandez",
@@ -2650,7 +2664,7 @@
     "rejected": []
   },
   "cg-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/cg-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Lowland_Gorilla_(8973697544).jpg",
     "author": "Rennett Stowe from USA",
@@ -2690,7 +2704,7 @@
     "rejected": []
   },
   "cd-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/cd-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Okapia_johnstoni_-Marwell_Wildlife,_Hampshire,_England-8a.jpg",
     "author": "Charles Miller",
@@ -2725,7 +2739,7 @@
     "rejected": []
   },
   "cr-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/cr-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Red-eyed_tree_froglet_(03337).jpg",
     "author": "Rhododendrites",
