@@ -7,7 +7,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Kodaki fuji frm shojinko refurb.jpg",
-    "article": "富士山"
+    "article": "富士山",
+    "sha256": "2078389feff8c13721e7aeea0279ddf87d1427503ed11b0008ff762d6293c284"
   },
   "jp-2": {
     "status": "approved",
@@ -17,7 +18,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Various sushi, beautiful October night at midnight.jpg",
-    "article": "寿司"
+    "article": "寿司",
+    "sha256": "2a4a06a89538c341b22b1b7ca5dcaa60e9f29c40f1fe8e08fd699c0023936585"
   },
   "jp-3": {
     "status": "approved",
@@ -27,7 +29,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Macaca fuscata fuscata1.jpg",
-    "article": "ニホンザル"
+    "article": "ニホンザル",
+    "sha256": "5f8e12855289ad786f4d518af54f425748df204ae7e450b344e962f4c0d75588"
   },
   "jp-4": {
     "status": "approved",
@@ -37,7 +40,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Gion Matsuri 2017-5.jpg",
-    "article": "祇園祭"
+    "article": "祇園祭",
+    "sha256": "5394d9b81457061bbea183a11f1ad8da92c2653bf67e325b72b0f25d9298e460"
   },
   "kr-1": {
     "status": "missing",
@@ -51,7 +55,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Gimchi.jpg",
-    "article": "キムチ"
+    "article": "キムチ",
+    "sha256": "857408d73a2c936dd9ce09781d01000dad3f38cd00a381742afbf500ff2f50f0"
   },
   "kr-3": {
     "status": "approved",
@@ -61,7 +66,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Adult male Royal Bengal tiger.jpg",
-    "article": "トラ"
+    "article": "トラ",
+    "sha256": "01c8559c8e6b51d9c24c3aeaf65cd754ea44056f78c9e73b359b5ae50536a6d2"
   },
   "kr-4": {
     "status": "approved",
@@ -71,7 +77,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Korean ancestor veneration-Jesa-01.jpg",
-    "article": "秋夕"
+    "article": "秋夕",
+    "sha256": "c6611e17bc2eb55c9b3c02ed901af94ecda922bd3b96d71e861863a9b9d48a80"
   },
   "cn-1": {
     "status": "approved",
@@ -81,7 +88,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Badaling China Great-Wall-of-China-06.jpg",
-    "article": "万里の長城"
+    "article": "万里の長城",
+    "sha256": "6935f995ccdcec8027b48ff8726d33fc6a3939e2ac02ab6528857533f6cdc17e"
   },
   "cn-2": {
     "status": "approved",
@@ -91,7 +99,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Vit-quay-bac-kinh-by-vit-quay-to-thi.jpg",
-    "article": "北京ダック"
+    "article": "北京ダック",
+    "sha256": "49f63d9fe74e40b84b8afd045ab21b26faeae6139d4cc3d2eb0ad7eef6a6746a"
   },
   "cn-3": {
     "status": "missing",
@@ -105,7 +114,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Nouvel an chinois 2015 Paris 13 autel.jpg",
-    "article": "春節"
+    "article": "春節",
+    "sha256": "2ce7aa55586a7a921dce1e77bd42b0ca3ed9ada86da9173e6a2c5939c65a8e58"
   },
   "th-1": {
     "status": "missing",
@@ -119,7 +129,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Tom yam kung 1.jpg",
-    "article": "トムヤムクン"
+    "article": "トムヤムクン",
+    "sha256": "f0f938244478d82190bc08a7cfb5297f1c1cf459f51cc878c87b51b1317e1ef2"
   },
   "th-3": {
     "status": "approved",
@@ -129,7 +140,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Elephas maximus (Bandipur).jpg",
-    "article": "アジアゾウ"
+    "article": "アジアゾウ",
+    "sha256": "da85404d081cda28eaa95fb5a2013899782fdf7514364a30680595723eac937c"
   },
   "th-4": {
     "status": "missing",
@@ -142,7 +154,8 @@
     "article": "ソンクラーン",
     "rejected": [
       "Songkran in Wat Kungthapao 03.jpg"
-    ]
+    ],
+    "sha256": "2c048ff1e508171f2221ac60f62001caf26d649cb00210bc9cadb39160a8d194"
   },
   "sg-1": {
     "status": "approved",
@@ -152,7 +165,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Singapore Merlion BCT.jpg",
-    "article": "マーライオン"
+    "article": "マーライオン",
+    "sha256": "507949ad962d1c5d1b057b4fa49d98eede245cd1e682533b5e207475f4fbaa69"
   },
   "sg-2": {
     "status": "approved",
@@ -162,7 +176,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Chicken rice, at Shiseido Parlour (2017-05-30).jpg",
-    "article": "チキンライス"
+    "article": "チキンライス",
+    "sha256": "f45cf3e9d55d7fb8521ddf000326ef13ec835d310529de9a1a8a6a0b8c9e9654"
   },
   "sg-3": {
     "status": "approved",
@@ -172,7 +187,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "LutraCanadensis fullres.jpg",
-    "article": "カワウソ"
+    "article": "カワウソ",
+    "sha256": "6b7b7bd1423be573a4d0e37330ddd3cab6a7138598cdda6447c073729276d189"
   },
   "sg-4": {
     "status": "missing",
@@ -185,7 +201,8 @@
     "article": "国家の日",
     "rejected": [
       "National_Days_map_5_July_2024.png"
-    ]
+    ],
+    "sha256": "f7b8f7cc56c1009fc7ea24b89786d0d437666c81976e497c18a5ff7141ff0aed"
   },
   "in-1": {
     "status": "approved",
@@ -195,7 +212,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Taj Mahal (Edited).jpeg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "6b1379450e35aabdc9bd01c3aa28c3e6ff7bbf3bfb44e1201c382bec9acaf9e7"
   },
   "in-2": {
     "status": "approved",
@@ -205,7 +223,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Indiandishes.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "976a340a2ee84bccdcee159b0a39cb22ca9f87ff5c9e72bdd033ddd76a98152f"
   },
   "in-3": {
     "status": "approved",
@@ -215,7 +234,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 11.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "1726624b93a20ae3b520e24a1ed79390927fc5f7501224507bbf811ef7a359c0"
   },
   "in-4": {
     "status": "missing",
@@ -227,7 +247,8 @@
     "title": "Holi Celebration Huranga.jpg",
     "rejected": [
       "Holi Celebration Huranga.jpg"
-    ]
+    ],
+    "sha256": "135cb3789e6459cb4a945b0057742c49e3c6c170d1e8722b7ea636151160ad77"
   },
   "ae-1": {
     "status": "approved",
@@ -237,7 +258,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Dubai skyline 2015 (crop).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "7bd376cf5f4a57c47881a56ffdd0fbb93885dc99b2345d1c6a3dee4e254e1688"
   },
   "ae-2": {
     "status": "missing",
@@ -252,7 +274,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "07. Camel Profile, near Silverton, NSW, 07.07.2007.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "9a2c065e93eea9af56e0e3ec5c9e7ae179fe5f07913c0cd521faa4c714e4b7dd"
   },
   "ae-4": {
     "status": "missing",
@@ -264,7 +287,8 @@
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
     "rejected": [
       "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg"
-    ]
+    ],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "eg-1": {
     "status": "approved",
@@ -274,7 +298,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Pyramid at Jebel Barkal.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "3bdc379356d33fef738641fe0c7355292b9d26db4757b47cce9c87b792360003"
   },
   "eg-2": {
     "status": "approved",
@@ -284,7 +309,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Egyptian food Koshary.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "bbf45f8007f285c95f43d5819f8f906c688f7ff1f08907784fb5bad22800cfbd"
   },
   "eg-3": {
     "status": "approved",
@@ -294,7 +320,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Crocodylus niloticus6.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "d030adfa593ae8df067b3124a2ed09135c5e3adb7f4f3bbba2d74e03ca3804d4"
   },
   "eg-4": {
     "status": "approved",
@@ -304,7 +331,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Bg-easter-eggs.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "585e0f9685da9e6cbde5247aa706b1963add4ada297a63c7c0ce2052d5857c2c"
   },
   "ke-1": {
     "status": "approved",
@@ -314,7 +342,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Damaliscus topi.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "756a8644a252b7d9c0b175bf025374290efdb914b29b209954a6f0ed88a7aee7"
   },
   "ke-2": {
     "status": "approved",
@@ -324,7 +353,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Ugali and cabbage.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "ee066227f440468af3bf3030ce5a8d338cb71ef52cd83877ebdcd7d9cda2276c"
   },
   "ke-3": {
     "status": "approved",
@@ -334,7 +364,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Okonjima Lioness.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "2f3e5df5ef63d657e4da57926c6813d9b992fcbfbc2457a66973e40bb3c43a89"
   },
   "ke-4": {
     "status": "missing",
@@ -349,7 +380,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Over Monument Valley, Navajo Nation.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "198d5c0dcaa10596bbf309f444b6396d053030aa75081deb07a0cdd6804810bc"
   },
   "za-2": {
     "status": "approved",
@@ -359,7 +391,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Bobotie-01.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "4a98cfc3dcdc2cda58e4d48690d27d0b98fed9724490ae90ba72b88f0acf49b3"
   },
   "za-3": {
     "status": "approved",
@@ -369,7 +402,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Pingüino de El Cabo (Spheniscus demersus), Playa de Boulders, Simon's Town, Sudáfrica, 2018-07-23, DD 11.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "573d3ea17392408eb77674301cde5111e841a9b788df0b4e5542c9cff4a737f1"
   },
   "za-4": {
     "status": "missing",
@@ -384,7 +418,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Colosseo 2020.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "fb2248231ee3004943e622e9f75da5f41f0af62a5ba644de487dd494b9732f79"
   },
   "it-2": {
     "status": "approved",
@@ -394,7 +429,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Eq it-na pizza-margherita sep2005 sml.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "f0ed5e351e6f173dbe57c5f3bbc8f0d490224d063f0b4b4338285de2424e3b1f"
   },
   "it-3": {
     "status": "approved",
@@ -404,7 +440,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Eurasian wolf 2.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "699bb348f973a6efd22a188883a6421cdabd45fe19c10e89115d2d1b5902785b"
   },
   "it-4": {
     "status": "missing",
@@ -419,7 +456,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Paris - The Eiffel Tower in spring - 2307.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "ee7439925b2684c3301fcd0d816d2a2ea351a9b3a8fe5a2a55d2c79e3565618e"
   },
   "fr-2": {
     "status": "approved",
@@ -429,7 +467,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Croissant.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "c4affa5dd3b84a1a27138a982afbe27c6399808bcf4ce67a1c715793242f17fa"
   },
   "fr-3": {
     "status": "approved",
@@ -439,7 +478,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Cervus elaphus Luc Viatour 6.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "559bb8a022bba977c9835a284dd9c0f43378989a573c3898cc5fa85761f751f0"
   },
   "fr-4": {
     "status": "approved",
@@ -449,7 +489,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "gb-1": {
     "status": "approved",
@@ -459,7 +500,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Elizabeth Tower and the north front of the Palace of Westminster, London.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "df2472f786f92b486cc67ccd848167670e9a9b824407509fd5ae24884e3bc7cc"
   },
   "gb-2": {
     "status": "approved",
@@ -469,7 +511,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Fish and chips plate with peas.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "26c9111f3ef2e2984dfe9fa59b103688a674044951ba83cdf2668bcf2aa5efaa"
   },
   "gb-3": {
     "status": "approved",
@@ -479,7 +522,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Meles meles anakuma at Inokashira Park Zoo.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "dd78ae92cf46af3564cbf20c67aeb4a1346bb4f65b73ccaa62688c3220e8b318"
   },
   "gb-4": {
     "status": "missing",
@@ -494,7 +538,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Brandenburger Tor morgens.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "4c18fb8cea7177d91d371b57f7d6f9942eb97f0d345ce57cdc8374c9566e0d05"
   },
   "de-2": {
     "status": "approved",
@@ -504,7 +549,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Pølse med potetmos.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "cc9a8b4092ac4c0621c51c52090cddcc5a409667b23ab578966f47d11cc24dd4"
   },
   "de-3": {
     "status": "approved",
@@ -514,7 +560,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Ausgewachsenes_Wildschwein_beim_Suhlen.JPG",
-    "rejected": []
+    "rejected": [],
+    "sha256": "dfddeb7a6817a54ee8305cb655e3550fec06defa64875c20dbb863e0fdb93a52"
   },
   "de-4": {
     "status": "approved",
@@ -524,7 +571,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "O'zapft is! Münchens 5 Jahreszeit hat begonnen - O'zapft is! Munich 5 season, the Oktoberfest has begun (9855483374).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "5690b46462f45c567a110c8b279b1e683eef6afd33f73d9694de2743db7b193c"
   },
   "us-1": {
     "status": "approved",
@@ -534,7 +582,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "USA-NYC-Statue_of_Liberty.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "f0dcaa51636f8740b935d64a905495dfaebbab25b4388ddd4bd60c09758bae0a"
   },
   "us-2": {
     "status": "approved",
@@ -544,7 +593,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "RedDot Burger.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "58cd019689170cb50eb160123d468ae7e454bb9d5bbd6d2f0099221732e3d04e"
   },
   "us-3": {
     "status": "approved",
@@ -554,7 +604,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Bald Eagle (Haliaeetus leucocephalus) Kachemak Bay, Alaska.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "d8dfd1e926e3add092a6fd87e0839b20ec18c566b410c2f382b0ccc21039b4ca"
   },
   "us-4": {
     "status": "missing",
@@ -566,7 +617,8 @@
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
     "rejected": [
       "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg"
-    ]
+    ],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "ca-1": {
     "status": "approved",
@@ -576,7 +628,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "CN Tower from Puente de Luz, Toronto, Ontario, 2025-08-25 01.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "a223c3a49e3d6bf81e07e5fb7ee9a3417ac9dc27aebaf0849d65ee0372b43962"
   },
   "ca-2": {
     "status": "missing",
@@ -591,7 +644,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Bäver närbild.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "9b6db5a19920e9ac090d4083642e807a8e09b26fdcb877c0aa93c814f72663fd"
   },
   "ca-4": {
     "status": "approved",
@@ -601,7 +655,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "MoWestCanadaDay.JPG",
-    "rejected": []
+    "rejected": [],
+    "sha256": "300e306c9089362af3868130896758d6296a91399d003ed5e33432d1f7f47ef6"
   },
   "mx-1": {
     "status": "approved",
@@ -611,7 +666,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Chichen Itza 3.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "a9b116af1d8478062303027e0c60d0f611a2f3f54bd4c06f5651120e615a3fdb"
   },
   "mx-2": {
     "status": "approved",
@@ -621,7 +677,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Tacos 2.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "33dbe2481336d8e276f30c4c5aab62311ee1bcafb39d150957fd91b45bf84700"
   },
   "mx-3": {
     "status": "approved",
@@ -631,7 +688,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Axolotl Wild Type.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "ff57b5a4cf7c58ec204703b5e06c768b6afe0730e168c7e92d8d50aade36198e"
   },
   "mx-4": {
     "status": "approved",
@@ -641,7 +699,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Calaveras skulls.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "67aeec8cd31c6506ac99b84c96da7ef27e8a932ad174b5132725cd04c7588eee"
   },
   "pe-1": {
     "status": "approved",
@@ -651,7 +710,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "80 - Machu Picchu - Juin 2009 - edit.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "d04dbeef71208ec22f5d4b3e5ce1143286d18e477f0751efa684911f39442a5a"
   },
   "pe-2": {
     "status": "approved",
@@ -661,7 +721,8 @@
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "title": "Ceviche del Perú.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "ceebf96eeb21e115aa9444d4d9d30dce2923abff3eea43e955a93701885962e4"
   },
   "pe-3": {
     "status": "approved",
@@ -671,7 +732,8 @@
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "title": "Corazon_Full.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "dad86217ed3a3edb1fe4bf05c50e725fe6606fc7c02b47cfaaf9ea2a9c3a25d6"
   },
   "pe-4": {
     "status": "missing",
@@ -683,7 +745,8 @@
     "title": "Inti Raimi 20061029R1.jpg",
     "rejected": [
       "Inti Raimi 20061029R1.jpg"
-    ]
+    ],
+    "sha256": "ca5838757b9ba29d7461656ff8bab095a15921cd6e488edc05bdd5cecb1fd390"
   },
   "br-1": {
     "status": "approved",
@@ -693,7 +756,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Cristo_Redentor_-_Rio_de_Janeiro,_Brasil.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "3a5d3c5f6733aa429b9ebcc3755ec833bdbf6692be99a75aefa7f45cd40dc6ad"
   },
   "br-2": {
     "status": "approved",
@@ -703,7 +767,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Feijoada à brasileira 1.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "59ad4a9b4452d65696a8ec1a43d8417768926d6fa6679db9f8ca59a66f6c5338"
   },
   "br-3": {
     "status": "approved",
@@ -713,7 +778,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Onça-pintada-PE Encontro das Águas-Thiagomarcelcampi(001).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "9610ddf98bffa102e881c7f7b5d6cef9ea71c5d2694564dc1b29c55d28c911bb"
   },
   "br-4": {
     "status": "approved",
@@ -723,7 +789,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Carnival in Rio de Janeiro.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "c095aff949a083338b0ad66dae189146f17f90fbae2ca59570ceee828dd7fdfe"
   },
   "ar-1": {
     "status": "approved",
@@ -733,7 +800,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Aerial Foz de Iguaçu 26 Nov 2005.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "3e2d6e3ae167eb023e043b583b314edb2a75bf79fe7cc347f88d81db227265c4"
   },
   "ar-2": {
     "status": "missing",
@@ -745,7 +813,8 @@
     "title": "DC United (50121721552).jpg",
     "rejected": [
       "DC United (50121721552).jpg"
-    ]
+    ],
+    "sha256": "d63c779fe2ef84b277c132b1bdc23a56a7134b6541e27854d8b5c16d56e93cb5"
   },
   "ar-3": {
     "status": "approved",
@@ -755,7 +824,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Guanaco at SF Zoo.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "1a93cbb08393246041628977f129cc92f5ec165aaa86584acc8a708c15642969"
   },
   "ar-4": {
     "status": "missing",
@@ -770,7 +840,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Sydney Opera House - Dec 2008.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "6e3df570c9dd0f65b6aad0033231e1068d5a1bd9143491d74df83aaa7916e3ed"
   },
   "au-2": {
     "status": "approved",
@@ -780,7 +851,8 @@
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "title": "Fydzhin cross-section.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "f1c82436ab405ac3bc93af35f072df9374378340d4302db8b784d324b51113bb"
   },
   "au-3": {
     "status": "approved",
@@ -790,7 +862,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Koala climbing tree.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "37891b7771e7300c92e3435cca91dc3689ddb7b5a743a2392fbf7b57fc183f99"
   },
   "au-4": {
     "status": "missing",
@@ -805,7 +878,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "00 1371 New Zealand - Milford Sound.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "9cc3e8d8dc74f5ccc8772a10e2500089dba456bf72dbd40ca586cf07e04683ba"
   },
   "nz-2": {
     "status": "missing",
@@ -820,7 +894,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Kiwi holding kiwi.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "8a074eb0720e4a6b62951beb11716a5dba25eb5bed3769787e5af1bf53313231"
   },
   "nz-4": {
     "status": "missing",
@@ -835,7 +910,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Pradaksina.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "e0c6e2eaabdc4d97d78905e8b2e6cbd63e6d2a97a7917c8b86e4e412d56351d9"
   },
   "id-2": {
     "status": "approved",
@@ -845,7 +921,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Nasi Goreng Ikan Asin.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "d8c39fba7943172857f040960432e44be25239bb07419ea32cd767c7c7655a48"
   },
   "id-3": {
     "status": "approved",
@@ -855,7 +932,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Komodo dragon Varanus komodoensis Ragunan Zoo 2.JPG",
-    "rejected": []
+    "rejected": [],
+    "sha256": "87d29b85d85a79c235105f350d067ac89fc86abe7eb5f87481664e619642c2ee"
   },
   "id-4": {
     "status": "missing",
@@ -867,7 +945,8 @@
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
     "rejected": [
       "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg"
-    ]
+    ],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "mg-1": {
     "status": "missing",
@@ -887,7 +966,8 @@
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "title": "Lemur catta 001.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "553e9bb44c96ebfd861cc9ad380520819d1578d7766485d5727372ae561c415a"
   },
   "mg-4": {
     "status": "missing",
@@ -899,7 +979,8 @@
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
     "rejected": [
       "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg"
-    ]
+    ],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "es-1": {
     "status": "approved",
@@ -909,7 +990,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "SF maig 2026.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "4e11be667f6322e9214e79d0864e17312a8b93b244218ead366bb701738faa55"
   },
   "es-2": {
     "status": "approved",
@@ -919,7 +1001,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "01 Paella Valenciana original.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "ec966eac1a4c6cd9cc495ff18e3a19eb15def5a8967e1b6b3fff5b0572dd1584"
   },
   "es-3": {
     "status": "approved",
@@ -929,7 +1012,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Lince ibérico (Lynx pardinus), Almuradiel, Ciudad Real, España, 2021-12-19, DD 07.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "3cac6c9ac1dbfb88b25434320748758664dc2721eea3d468d7494572d6407220"
   },
   "es-4": {
     "status": "approved",
@@ -939,7 +1023,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Tomatina 2006.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "b8ca097f9762e107cbd20137c7f4914fdf230bad6f3da1855a21ff7c4bce511d"
   },
   "pt-1": {
     "status": "approved",
@@ -949,7 +1034,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Belem Tower - April 2019 (2).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "e365067f9b20cd6fdd64a0c86e4be739dddd999ebab748dacfaad13db081f0ed"
   },
   "pt-2": {
     "status": "approved",
@@ -959,7 +1045,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "HK Tsuen Wan 建明街 Kin Ming Street sign Cheong Wah Building Tasty Bakery 09 Egg tarts a.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "293b6d0bfd512c451116508f8c7fd7e9829783f9d9a86c5b268e1885017e3bc6"
   },
   "pt-3": {
     "status": "approved",
@@ -969,7 +1056,8 @@
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "title": "Oriental Stork 2 marugame kagawa.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "3ca271145d1937dc9e4112d2860dfbe983d41c3760e612ce2fc61491b3a4bbf9"
   },
   "pt-4": {
     "status": "missing",
@@ -984,7 +1072,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "KinderdijkMolens02.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "7526fc418a128e29b62a2b2bc05528594b2baaa1dfe8d45cd87226a1d30beb31"
   },
   "nl-2": {
     "status": "approved",
@@ -994,7 +1083,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Stroopwafels 01.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "5d9f6cefad98b0b0641f0b8384c9958e17ce5971e01e80bec8972257fc9ee86b"
   },
   "nl-3": {
     "status": "approved",
@@ -1004,7 +1094,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Loeffler.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "fa9388d13dc8186dbff9d3d42d2d28291247b1c087933b06bfb1a3c170a1ac24"
   },
   "nl-4": {
     "status": "missing",
@@ -1026,7 +1117,8 @@
     "title": "Belgian waffle shop at Namba station 2024.jpg",
     "rejected": [
       "Belgian waffle shop at Namba station 2024.jpg"
-    ]
+    ],
+    "sha256": "8c0fd81f47747ca7a3e7b102fbb50bf8317d55e15d58399865e79f05a7e41035"
   },
   "be-3": {
     "status": "approved",
@@ -1036,7 +1128,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Fox at the British Wildlife Centre, Newchapel, Surrey - geograph.org.uk - 2221750.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "2a78b09d532402010000580a2eaceec3befdade6dc2dbee3ac71fd70c4bbceaf"
   },
   "be-4": {
     "status": "missing",
@@ -1051,7 +1144,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Wien - Schloss Schönbrunn.JPG",
-    "rejected": []
+    "rejected": [],
+    "sha256": "f38030d3126a173dc337c9a7177af566798a924f5ee2331d5b5d596ba50a0fa0"
   },
   "at-2": {
     "status": "approved",
@@ -1061,7 +1155,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Allgäuer Schnitzel mit Kräuterrösti.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "32e1e54ca0f63f199024a933d299c79abc5eb46445539820128974ba1a40f877"
   },
   "at-3": {
     "status": "approved",
@@ -1071,7 +1166,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Bouquetin en Vanoise, été 2023 03.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "be1848cdc8db7e1652b3c1dc04c66a32dbd0dd2b7e2783047637d1d0a66d4d6f"
   },
   "at-4": {
     "status": "missing",
@@ -1088,7 +1184,8 @@
     "title": "Charles Bridge Covid.jpg",
     "rejected": [
       "Charles Bridge Covid.jpg"
-    ]
+    ],
+    "sha256": "f708962d46521ffd3c48a6ce9b29aaf32ff3f3ea12545e6d08f5a052eed6942f"
   },
   "cz-2": {
     "status": "missing",
@@ -1103,7 +1200,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Lynx lynx poing.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "f6a3ff6bb1606abe7e7c3a36018bf18b9ef37ddd6adb1ec909518b4a55227487"
   },
   "cz-4": {
     "status": "approved",
@@ -1113,7 +1211,8 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "title": "Soviet tanks - Hradcany Square Prague - via Swiss embassy 1968-08-21.png",
-    "rejected": []
+    "rejected": [],
+    "sha256": "b5102e688871c92915a8110c01552e36357b340097305f9e47205cb77a98c120"
   },
   "gr-1": {
     "status": "approved",
@@ -1123,7 +1222,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "The Parthenon in Athens.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "3db729224026ed605cc39fb03e10cd67ac9b08faaaafe4e141866cd5deb4f59f"
   },
   "gr-2": {
     "status": "approved",
@@ -1133,7 +1233,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Mousakas.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "606c46a1c66d59141ece015f9350253a69688bf0a4000f37a055053420b6a9fb"
   },
   "gr-3": {
     "status": "approved",
@@ -1143,7 +1244,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Monachus monachus DSC 0274.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "ebbb1ed8c06c3d362c430ada819b646c34b904e79480b947c21df12e478e72d3"
   },
   "gr-4": {
     "status": "missing",
@@ -1158,7 +1260,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Hagia Sophia Mars 2013.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "5ab0f808548306032e6a4f36477ab05257766f0eabd480d250e0c1974c2a5a4d"
   },
   "tr-2": {
     "status": "approved",
@@ -1168,7 +1271,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Lula kebab 2.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "9c1a5194f75dcd05ae8b93da141dc5e4f48d4193a88acd337dd8873e9097eb81"
   },
   "tr-3": {
     "status": "missing",
@@ -1183,7 +1287,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Festa della repubblica 2005 con frecce tricolori.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "db233ff11422ceade3361007b6ec7a7d0d6b8bbb6f907df2645ca4f82e539ca5"
   },
   "vn-1": {
     "status": "approved",
@@ -1193,7 +1298,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Halong Bay in Vietnam.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "c0a394eb45335c18900601eaef245a633ae0c41b640e644c7308112c78ec1ffe"
   },
   "vn-2": {
     "status": "approved",
@@ -1203,7 +1309,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Món ăn Đông Hà, Tết 2022 (phở Lý Quốc sư ở công viên Cọ Dầu) (2).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "7326c25fd2a17ba33a6e5a87d36ace0646b35e5bac3c8570c6161ed782357d36"
   },
   "vn-3": {
     "status": "missing",
@@ -1218,7 +1325,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Cung tat nien.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "a7cf8f45e835823cf1c989cea219665185f94bcba8af8b9d4dca7762dd0484a2"
   },
   "ph-1": {
     "status": "approved",
@@ -1228,7 +1336,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Chocolate Hills overview.JPG",
-    "rejected": []
+    "rejected": [],
+    "sha256": "d22dd9eb2a984e1265b1f3427fede0959ea98aeeea410e47c333e2bc8b579be9"
   },
   "ph-2": {
     "status": "approved",
@@ -1238,7 +1347,8 @@
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "title": "Lomo en adobo-2009.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "aa239428a4f11b05ee401cabd0cf0d41d99501d76aa46d363cd63d253b9df475"
   },
   "ph-3": {
     "status": "approved",
@@ -1248,7 +1358,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Tarsier Hugs Mossy Branch.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "3f04e55cf183d826e711cde9bdfa3afe42535f5c7c429e65057a12cf559432c0"
   },
   "ph-4": {
     "status": "missing",
@@ -1263,7 +1374,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Kuala Lumpur - panoramio (18).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "08043c439376a2d72413753088a0978203adfd4ac97e0c431427806965ab6afb"
   },
   "my-2": {
     "status": "approved",
@@ -1273,7 +1385,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Nasi Lemak dengan Chili Nasi Lemak dan Sotong Pedas, di Penang Summer Restaurant.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "2c3438608d7cfd1b5197e9fc095c4480eb48c52135f4af4a2cd1d704bec1b1e3"
   },
   "my-3": {
     "status": "missing",
@@ -1293,7 +1406,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Taipei 101 from Xiangshan 20250731.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "934d7f87cc11d25240d4f11db8dd139da8d963269fd48d9515de997ae55bd9c9"
   },
   "tw-2": {
     "status": "approved",
@@ -1303,7 +1417,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Xiao Long Bao at Nanxiang Mantou Dian 1.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "ec165f45852bd8e35fa143eb0bab73a5c0619e9b96277d05d5bca7c3770773c7"
   },
   "tw-3": {
     "status": "approved",
@@ -1313,7 +1428,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Ursus thibetanus 3 (Wroclaw zoo).JPG",
-    "rejected": []
+    "rejected": [],
+    "sha256": "a292fd110bf9c644187b56842de18f89e3151b74dde2f618a80f81f691c750ea"
   },
   "tw-4": {
     "status": "missing",
@@ -1328,7 +1444,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Mongolia (35427009881).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "0aad5c9fbcbc9aef7cebeaf6f266dbdc65abb0533f08c3608cacce8cb404545c"
   },
   "mn-2": {
     "status": "approved",
@@ -1338,7 +1455,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "ボーズ.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "ee5217c3e68ebdb5222fa17761ecd228b35d837bf6c3bc2ad4cf5b2b7767c651"
   },
   "mn-3": {
     "status": "approved",
@@ -1348,7 +1466,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "2011 Trampeltier 1528.JPG",
-    "rejected": []
+    "rejected": [],
+    "sha256": "8cf69b26d8edeb8e207d0678c7e98b545a10bd6e671b6e2dbd2b3b4052cf3093"
   },
   "mn-4": {
     "status": "approved",
@@ -1358,7 +1477,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Naadam Festival 2024 Opening Ceremony.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "246dbdd10852bdc5ad6c843f998b0d6f1fcda64911a57d7f1a22463e6defc670"
   },
   "np-1": {
     "status": "approved",
@@ -1368,7 +1488,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Mount Everest as seen from Drukair2 PLW edit.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "859db889b56067223d414df8c857aab8d378ea7761a6a2fd2c760fbbbc66571f"
   },
   "np-2": {
     "status": "approved",
@@ -1378,7 +1499,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Peach flowers.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "50b3dba23b1aaf552ee2f4a3d4663f367d64c7be825f7ac94f485c7e7efd523f"
   },
   "np-3": {
     "status": "approved",
@@ -1388,7 +1510,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "RedPanda SingalilaNationalPark DFrame.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "a9a778e2718cb5a807d622ea9990d41ec82ed40c66d8ab92997551b027367aba"
   },
   "np-4": {
     "status": "approved",
@@ -1398,7 +1521,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Jamara.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "bb5b63641d4a9f7bb613be55083d4022eaaf969b1bb822fb869b0b4cab91ed1c"
   },
   "ma-1": {
     "status": "approved",
@@ -1408,7 +1532,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Sunshine on mosque Hassan II in Casablanca, Morocco - Flickr - Milamber's portfolio.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "75d3196cede6fbce33d2ae080a4141a45bf6c39965fac8d878ed768db7a3f7d4"
   },
   "ma-2": {
     "status": "approved",
@@ -1418,7 +1543,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Tajine marocain.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "73742530e5eaf9fa713dd3c5f457237962e9e94ba71fc5f02b81fc944caf8818"
   },
   "ma-3": {
     "status": "approved",
@@ -1428,7 +1554,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Portrait of a father.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "c3505431418f5c1b7b3e4a3921682511c89f226bbe114c6640da664749bddfaf"
   },
   "ma-4": {
     "status": "missing",
@@ -1443,7 +1570,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Côtes de l'île de Gorée au Sénégal 11.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "6e398b9375d09660252f8be7d88622fb22abb589f401517ea5d80e6f4767a31e"
   },
   "sn-2": {
     "status": "approved",
@@ -1453,7 +1581,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Thie_Bou_Djeun.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "e7214a14da5d841d176195317134508e6872033bd7b5bc030bef6a1af4644bdb"
   },
   "sn-3": {
     "status": "approved",
@@ -1463,7 +1592,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Pelikan Walvis Bay.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "e4196413625d00119114bdcec139130827dab61afe3b9f24c66066b6fc9a5b09"
   },
   "sn-4": {
     "status": "review",
@@ -1473,7 +1603,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "gh-1": {
     "status": "missing",
@@ -1488,7 +1619,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Jollof (Jollof- Rice).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "739a375688eb2b163c93af4370b75f001db1fb2b85071b648199c2feeb6d09c1"
   },
   "gh-3": {
     "status": "approved",
@@ -1498,7 +1630,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Patas Monkey Jr.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "41dfa065c37860ca0d250625a84448e7fe919f06bd5da44191a6dcd8c6713e8d"
   },
   "gh-4": {
     "status": "missing",
@@ -1513,7 +1646,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Bete Giyorgis 01.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "d1e646ca93c4a535f2c511a325a864ce4d4d5a7c7e1c1d2f8d0ceedc140f4f60"
   },
   "et-2": {
     "status": "approved",
@@ -1523,7 +1657,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Injera from ivory teff.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "eb6e50a104272840b1a5c3183a651f1bc88dd882867a11f91c12fe3ac1da1004"
   },
   "et-3": {
     "status": "approved",
@@ -1533,7 +1668,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Southern gelada (Theropithecus gelada obscurus) male.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "0be62701e61ebbfc864f1daa80f174dfce7417e4731465d0aaa62358bdcd85b5"
   },
   "et-4": {
     "status": "missing",
@@ -1548,7 +1684,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "BOG Museo del Oro.JPG",
-    "rejected": []
+    "rejected": [],
+    "sha256": "7e4c857b75803242bd832a1bce15392ecf5a650cad89c7253376692ee3afc6a5"
   },
   "co-2": {
     "status": "approved",
@@ -1558,7 +1695,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Arepitas Food Macro.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "1f3fc7dc93dd712f782eda176f2c5e7234e15d96250e12e5eca7165ff68ad15b"
   },
   "co-3": {
     "status": "approved",
@@ -1568,7 +1706,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Spectacled Bear - Houston Zoo.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "09280852660129e82696e391a48337c46eecb511318d8bae417fd7f03434c697"
   },
   "co-4": {
     "status": "missing",
@@ -1583,7 +1722,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Ahu Tongariki.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "0b79651f3395b9d4d93fb88dcee427a8637463576e6f13bb1d796d7aa69da4a1"
   },
   "cl-2": {
     "status": "approved",
@@ -1593,7 +1733,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Empanadas argentinas de jamón y queso con orégano y tomate, pinceladas con huevo batido.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "4e3dce5e0acf87ec175a594479023f74b274ea143aad20bab8315539d07a3175"
   },
   "cl-3": {
     "status": "approved",
@@ -1603,7 +1744,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "204 - Canyon de Colca - Condor des Andes - Juin 2010.JPG",
-    "rejected": []
+    "rejected": [],
+    "sha256": "d616561b1a6bc7e8dfb4ac115a2169fa87f47f8cb980792e786568b3b1f9df0a"
   },
   "cl-4": {
     "status": "review",
@@ -1613,7 +1755,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "pa-1": {
     "status": "approved",
@@ -1623,7 +1766,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Panama Canal Gatun Locks.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "217ee693272cb780edd5e85f01d6f6a509f8deae839cc6890bbe96cf568aa91e"
   },
   "pa-2": {
     "status": "missing",
@@ -1648,7 +1792,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Coral Outcrop Flynn Reef.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "7a0434d965f40d5080d751d1c5c7a3d3b4b2abc37c96129d989ae56ff87a50d5"
   },
   "fj-2": {
     "status": "missing",
@@ -1673,7 +1818,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Geysir-22-Great Geysir-2018-gje.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "dc0a24ffa3d6de7318fd630dfa9312b253798f2592ad95af81c20d0a643213a5"
   },
   "is-2": {
     "status": "approved",
@@ -1683,7 +1829,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Skyr.is með vanillu.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "8d56dd462db58caf73831a0a49371c7926fce13277fce756787ea81c861ab0fa"
   },
   "is-3": {
     "status": "approved",
@@ -1693,7 +1840,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Puffin (Fratercula arctica).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "ad176385eda7fb59a86bf4e6fdbaea01b14370b778365650e5be99512ded8ee2"
   },
   "is-4": {
     "status": "missing",
@@ -1708,7 +1856,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Sognefjord, Norway.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "3a9ab550ecdc25ee38106f5f66ddef2e58bc27ba2f56120c8dc75131c37d29dc"
   },
   "no-2": {
     "status": "approved",
@@ -1718,7 +1867,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Salmon_(breeding_color).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "64ff65a1322f827736792672ee5a31a729043bc1d6eb36d2439dc51c3c8fe680"
   },
   "no-3": {
     "status": "approved",
@@ -1728,7 +1878,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Elk-telemark.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "50bc469efd5de7e25efe819e65f6224cd3f0ccfdb386eea9f514c9f91727f04d"
   },
   "no-4": {
     "status": "review",
@@ -1738,7 +1889,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "PermaLiv Hovdetoppen 17. mai 17-05-20.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "fa6655d8d8e50a863715bfb7faac057dac9712f24d95e600178ff0c895fa2e79"
   },
   "af-1": {
     "status": "approved",
@@ -1748,7 +1900,8 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "title": "Buddha of Bamiyan.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "dc1a578919a7cf48e1db1360954093e6b0185588606e770ad13712cefe7c19bd"
   },
   "af-2": {
     "status": "missing",
@@ -1763,7 +1916,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Uncia uncia.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "65e072d083cd13333ef714e30d8d8a1697da8b5081425d7b675e3a6f848a5908"
   },
   "af-4": {
     "status": "missing",
@@ -1790,7 +1944,8 @@
     "title": "Lynx lynx poing.jpg",
     "rejected": [
       "Lynx lynx poing.jpg"
-    ]
+    ],
+    "sha256": "f6a3ff6bb1606abe7e7c3a36018bf18b9ef37ddd6adb1ec909518b4a55227487"
   },
   "al-4": {
     "status": "missing",
@@ -1805,7 +1960,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Tassili Desert Algeria.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "7c4ac4bea758c841705feddc09d238a5a6c7ff85a03372439aeed897c3f6edbb"
   },
   "dz-2": {
     "status": "approved",
@@ -1815,7 +1971,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Moroccan cuscus, from Casablanca, September 2018.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "8401856bff61c36efe1a2a46c9cb20b4720a1ba1e36d08722fea541f8eceee88"
   },
   "dz-3": {
     "status": "approved",
@@ -1825,7 +1982,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Fennec Fox Peek.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "771de4ee0110e2a73660b2c923550596c250b83c6079cc73735463cb55aa05bc"
   },
   "dz-4": {
     "status": "missing",
@@ -1850,7 +2008,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "064 Wild Chamois Parc régional Chasseral Photo by Giles Laurent.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "36c6478b562fe9573ea20795bcb1f21fc73f17e39ffc9a1883ae8890af72f75e"
   },
   "ad-4": {
     "status": "missing",
@@ -1865,7 +2024,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Kalandula Falls C.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "4fb45f5b16c248923511ad15717ee8a225074e21d13abdb885dca54eb70a02eb"
   },
   "ao-2": {
     "status": "missing",
@@ -1895,7 +2055,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Dingle-Skyline-2012.JPG",
-    "rejected": []
+    "rejected": [],
+    "sha256": "c3e63f8532897f3c7dfdecb43aa7e5380edaed49bbfc2eb15d7e828f5c429049"
   },
   "ag-3": {
     "status": "missing",
@@ -1915,7 +2076,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Monasterio de Geghard, Armenia, 2016-10-02, DD 63.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "4f37b7dc22941d9fc99f11a41d935066513b7464af4a36784a63f22ef50ca3ca"
   },
   "am-2": {
     "status": "approved",
@@ -1925,7 +2087,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "LAVASH_-_ԼԱՎԱՇ.JPG",
-    "rejected": []
+    "rejected": [],
+    "sha256": "c93ccc5ced22455f195ef87477327b5e7f37e228e378bbd8914987c933673d75"
   },
   "am-3": {
     "status": "approved",
@@ -1935,7 +2098,8 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "title": "Ovis gmelinii gmelinii 110641513.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "066c966ff8ef0b32938327f227c0a2b75822c0a46bf8285c558c47bcc7869e67"
   },
   "am-4": {
     "status": "missing",
@@ -1960,7 +2124,8 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "title": "Caspian seal 03.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "0ea9157fd148de62cc5dea02c8f183009d0e803edfd5a121c79bf53949a2348f"
   },
   "az-4": {
     "status": "review",
@@ -1970,7 +2135,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Azerbaijan Nowruz collage.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "1ea240bd6d621ba36ba4cb2ec4fa279859c20c663b16d768819a48d6d74d0fa6"
   },
   "bs-1": {
     "status": "missing",
@@ -2000,7 +2166,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Bahrain Fort 7.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "da182f06d4ff8144292180f18fc11d166f0c8951760f62263fbc4125f4c1326a"
   },
   "bh-2": {
     "status": "missing",
@@ -2015,7 +2182,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Dugong Marsa Alam.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "ecb813009f915c9310c3b7b7688598d9b84aa47a88fded2564d26c54bb0e1a0b"
   },
   "bh-4": {
     "status": "review",
@@ -2025,7 +2193,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "bd-1": {
     "status": "approved",
@@ -2035,7 +2204,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Sun in Sunderbans.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "4c1dd60580ee8d700ae28d2db436c9b33068064ac443429dc363c01aa08917fb"
   },
   "bd-2": {
     "status": "missing",
@@ -2052,7 +2222,8 @@
     "title": "Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 11.jpg",
     "rejected": [
       "Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 11.jpg"
-    ]
+    ],
+    "sha256": "1726624b93a20ae3b520e24a1ed79390927fc5f7501224507bbf811ef7a359c0"
   },
   "bd-4": {
     "status": "missing",
@@ -2086,7 +2257,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Mir Castle 2018.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "6a2d7ff0596e6dc8f1a8a780def87363150e242eaa74eb465504e07e03b1bb01"
   },
   "by-2": {
     "status": "approved",
@@ -2096,7 +2268,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Potato pancakes.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "b79935e195a83148b55e78c033365919cbca5ddec8b58c4d93ec51039dbaa8d4"
   },
   "by-3": {
     "status": "approved",
@@ -2106,7 +2279,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "European bison (Bison bonasus) male Białowieza.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "2ef9524cc51e420cf2ec83fe704df6e0490aa5b9d115021066c3771f5f0126a5"
   },
   "by-4": {
     "status": "missing",
@@ -2131,7 +2305,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Baird's tapir mother with baby (92151).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "632d34e82694b4e59dfce01f6fd290220bec6f1fcc017533d781ab5db48583e1"
   },
   "bz-4": {
     "status": "approved",
@@ -2141,7 +2316,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Garifuna settlement day in Hopkins School.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "3f32267fc16621e17f921e6a8ea7177bbcd3305407970f27ec9879b6f3ac61e3"
   },
   "bj-1": {
     "status": "missing",
@@ -2163,7 +2339,8 @@
     "title": "Okonjima Lioness.jpg",
     "rejected": [
       "Okonjima Lioness.jpg"
-    ]
+    ],
+    "sha256": "2f3e5df5ef63d657e4da57926c6813d9b992fcbfbc2457a66973e40bb3c43a89"
   },
   "bj-4": {
     "status": "missing",
@@ -2178,7 +2355,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Paro Taktsang, Bhutan (edited).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "fc778bed7de8b5c4eee3955880da918d523fc456f25eb7871d1e3e76994225bf"
   },
   "bt-2": {
     "status": "approved",
@@ -2188,7 +2366,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Bhutanese hemadatsi.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "4791fc459e05e1345c94dc6d7a0d4559636bca0136c60ce849f4b061b7b63789"
   },
   "bt-3": {
     "status": "approved",
@@ -2198,7 +2377,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Budorcas taxicolor01.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "e242b78c296e16f4e73928760a2cb3db15a1094b2f82ebfc1119d6d35aeb05d8"
   },
   "bt-4": {
     "status": "missing",
@@ -2213,7 +2393,8 @@
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "title": "Salar de Uyuni - panoramio (10).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "c1baf0d11f49ab918291614aa36915b782384c8a6e001533cce07858426aad39"
   },
   "bo-2": {
     "status": "approved",
@@ -2223,7 +2404,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Salteñas de Bolivia.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "dcbb52afe41a06b951e258d2b66d6f0bd856022bc76414f3ae20f9431ff4d47b"
   },
   "bo-3": {
     "status": "approved",
@@ -2233,7 +2415,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Vicunacrop.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "aafd954b5ad744f3d3fe1c143563cf93a91f8845a4266c59fdd90847c0ba82e0"
   },
   "bo-4": {
     "status": "approved",
@@ -2243,7 +2426,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "DiabladaFerroviariadeOruroBolivia.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "1107f9494101b8949f738aec281bfa0ca5dcd4f4f658ce33e97512cf7d54f356"
   },
   "ba-1": {
     "status": "approved",
@@ -2253,7 +2437,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Mostar Old Town Panorama 2007.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "a20e20c5dd119fb06da3870c12caf2ab2dee3e7ce459cd2c1543b03e7a6ec199"
   },
   "ba-2": {
     "status": "approved",
@@ -2263,7 +2448,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Cevapcici Bosnia (10675837796).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "62f7356d6c0865a6c264e3e01652f83e915b436b5e1ad53c2d0cb89a990962dc"
   },
   "ba-3": {
     "status": "missing",
@@ -2275,7 +2461,8 @@
     "title": "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg",
     "rejected": [
       "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg"
-    ]
+    ],
+    "sha256": "1f9bccfe910b132ecd925125d8089cf3dfeccc970c79cc5d25e6a82b3be39914"
   },
   "ba-4": {
     "status": "review",
@@ -2285,7 +2472,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Sarajevo Film Festival (Collage).png",
-    "rejected": []
+    "rejected": [],
+    "sha256": "4b67ceac3fe976ddd3613eac8362582c9d71e67255e809a4537fd3bcd336cfe4"
   },
   "bw-1": {
     "status": "missing",
@@ -2300,7 +2488,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Seswaa avec bogobe.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "94855b0455dc3a08855d71adbc1134e8fbe48be78d7553037ee5d3d498aafe6c"
   },
   "bw-3": {
     "status": "approved",
@@ -2310,7 +2499,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "2a2d7787fde52e9feff3e6a8a2a432ddce25e85cf83e34d771edb621f16591d4"
   },
   "bw-4": {
     "status": "review",
@@ -2320,7 +2510,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "bn-1": {
     "status": "approved",
@@ -2330,7 +2521,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Sultan Omar Ali Saifuddien Mosque; 2002.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "94df894a7091132932b9e0f1616006d9217af5267648ced0c608f926227e0c0b"
   },
   "bn-2": {
     "status": "approved",
@@ -2340,7 +2532,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Ambuyat in Bandar Seri Begawan Brunei.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "8dc8a3653e3e4c79b5314834bef984383010f35fc88d3b99162575b5757f465c"
   },
   "bn-3": {
     "status": "approved",
@@ -2350,7 +2543,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Proboscis Monkey in Borneo.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "2f38ae6cd627e352bb04b4a9e4ee849382402ecf9439773751e4e31229f82b8a"
   },
   "bn-4": {
     "status": "missing",
@@ -2365,7 +2559,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Rila Monastery, August 2013.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "f4cc701ed67c52a35ae4b883f7c26b7d3f9240de5d9edc4639bb6a23bff5a715"
   },
   "bg-2": {
     "status": "approved",
@@ -2375,7 +2570,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Вкусна домашна баница.JPG",
-    "rejected": []
+    "rejected": [],
+    "sha256": "dad03b71a386b92856e08800785309179de680a0961c4f1f7bbec35bdd2d237e"
   },
   "bg-3": {
     "status": "missing",
@@ -2387,7 +2583,8 @@
     "title": "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg",
     "rejected": [
       "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg"
-    ]
+    ],
+    "sha256": "1f9bccfe910b132ecd925125d8089cf3dfeccc970c79cc5d25e6a82b3be39914"
   },
   "bg-4": {
     "status": "missing",
@@ -2414,7 +2611,8 @@
     "title": "Hippo (Hippopotamus amphibius) (16485955207).jpg",
     "rejected": [
       "Hippo (Hippopotamus amphibius) (16485955207).jpg"
-    ]
+    ],
+    "sha256": "8f4d63bbd089415c4fe967918d56b25cadfe42daca57c75db211e1175de9ddc3"
   },
   "bf-4": {
     "status": "missing",
@@ -2429,7 +2627,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Lake Tanganyika.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "96ad94bb06baa996b6d91f14bddd4355915049b7eb46df55ae515c4b72caa84e"
   },
   "bi-2": {
     "status": "missing",
@@ -2446,7 +2645,8 @@
     "title": "Hippo (Hippopotamus amphibius) (16485955207).jpg",
     "rejected": [
       "Hippo (Hippopotamus amphibius) (16485955207).jpg"
-    ]
+    ],
+    "sha256": "8f4d63bbd089415c4fe967918d56b25cadfe42daca57c75db211e1175de9ddc3"
   },
   "bi-4": {
     "status": "review",
@@ -2456,7 +2656,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "cv-1": {
     "status": "approved",
@@ -2466,7 +2667,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Cidade Velha-Bord de mer (2).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "75d64e5a22dc92df21262172f8c18bc42a02ef0c12b6e926352ab851dac88813"
   },
   "cv-2": {
     "status": "missing",
@@ -2481,7 +2683,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Loggerhead sea turtle.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "fd6486ec5de6ee1dd721c434c35af2484aff60e4890e15295568dca5f34a5cbc"
   },
   "cv-4": {
     "status": "missing",
@@ -2496,7 +2699,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Angkor Wat.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "fa10643ffddb7e664dad3ee5be5ea48465fd91f002c5c211e27d55f39c10648f"
   },
   "kh-2": {
     "status": "approved",
@@ -2506,7 +2710,8 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "title": "Fish amok amok trei Khmer Cambodian food.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "535903fd693603fe4bf2481431e3075e7ca13792a9e3e2003fb00e38d258b064"
   },
   "kh-3": {
     "status": "missing",
@@ -2521,7 +2726,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Water festival in Phnom Penh 16.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "55a90b91eb21e1a4c6524a6b07c92c51fd29c4cc9d3f5a52a94a4bb0cd3502c4"
   },
   "cm-1": {
     "status": "approved",
@@ -2531,7 +2737,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Le Char des Dieux - Fako Mountain - Mount Cameroon National Park - Région du Sud-ouest.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "7e621fddeccad9d860558b7c26b99abaf052e2bf09908e297aa04eb8ede0002c"
   },
   "cm-2": {
     "status": "approved",
@@ -2541,7 +2748,8 @@
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "title": "Ndolé camerounais.JPG",
-    "rejected": []
+    "rejected": [],
+    "sha256": "4de3a86006570e45041bc49775e708291e5607c394197106a46c0ef0d0c6870d"
   },
   "cm-3": {
     "status": "missing",
@@ -2576,7 +2784,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Festa della repubblica 2005 con frecce tricolori.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "db233ff11422ceade3361007b6ec7a7d0d6b8bbb6f907df2645ca4f82e539ca5"
   },
   "td-1": {
     "status": "approved",
@@ -2586,7 +2795,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Ounianga Serir.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "d9077d33122e9c782048c58e18b27be1f55196a0aaaded66cff456457bf5b198"
   },
   "td-2": {
     "status": "missing",
@@ -2601,7 +2811,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Giraffa_camelopardalis_camelopardalis_(Al_Ain_Zoo,_UAE),_crop_&_flip.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "4edc9118f5786e8013e2ae6f3dab9919d2ee5f05c919b1ea38baf01855b94861"
   },
   "td-4": {
     "status": "review",
@@ -2611,7 +2822,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "km-1": {
     "status": "approved",
@@ -2621,7 +2833,8 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Karthala volcano-Comoros.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "7e524be132ca333816d0b871564b784fa161423aae0be0de0c7bc4558b42c525"
   },
   "km-2": {
     "status": "missing",
@@ -2636,7 +2849,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Latimeria Chalumnae - Coelacanth - NHMW.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "c017369244077eb44cd74d9387eb24acfba6702d373882c9f16a3c70da2338d4"
   },
   "km-4": {
     "status": "review",
@@ -2646,7 +2860,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "cg-1": {
     "status": "missing",
@@ -2661,7 +2876,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Saka-saka_-_pounded_and_cooked_cassava_leaves.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "454dedf8f52f734373e359078e56be10cf4d65faa990655686b2489d67a5cd5f"
   },
   "cg-3": {
     "status": "approved",
@@ -2671,7 +2887,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Lowland Gorilla (8973697544).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "36b6a8e8277a2e330263b2a5abdead561b8a88ebefd8318d69607883e0169864"
   },
   "cg-4": {
     "status": "review",
@@ -2681,7 +2898,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "cd-1": {
     "status": "approved",
@@ -2691,7 +2909,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Virunga 01.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "43e254bfe618a015d0574f21277460af871c83e3091a801576e40411e4f0c819"
   },
   "cd-2": {
     "status": "approved",
@@ -2701,7 +2920,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Fufu 1.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "20b052550ef077bfd80f81e19401a8209ec14e36cd170119cbde145aa6135280"
   },
   "cd-3": {
     "status": "approved",
@@ -2711,7 +2931,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Okapia johnstoni -Marwell Wildlife, Hampshire, England-8a.jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "c0fcf34a9dc3ec63b7861362b2b261356b56adc2c97e00b68091b2c239aeeebd"
   },
   "cd-4": {
     "status": "review",
@@ -2721,7 +2942,8 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
   },
   "cr-1": {
     "status": "approved",
@@ -2731,7 +2953,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Arenal volcano (70785p) (cropped).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "f6aee218b6421498475e78fc5c222c6e86dc442c630c84b3617c71c3864607f6"
   },
   "cr-2": {
     "status": "missing",
@@ -2746,7 +2969,8 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Red-eyed tree froglet (03337).jpg",
-    "rejected": []
+    "rejected": [],
+    "sha256": "94f4431d9c7d0606b1a3b19b21aa48c93ebba9c7dd220dd07624c9bdd24cb1e5"
   },
   "cr-4": {
     "status": "review",
@@ -2756,6 +2980,753 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "4th_of_July_Independence_Day_Parade_2014_DC_(14466486678).jpg",
+    "rejected": [],
+    "sha256": "67ec665ccf2329aea7c75d0b3f6d81a5411d36ef815c976585106a664a1067e2"
+  },
+  "sg-4-v21": {
+    "status": "review",
+    "path": "images/sg-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Gardens_By_The_Bay_--_2019_--_4725.jpg",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Singapore (SG), Gardens By The Bay -- 2019 -- 4725.jpg",
+    "sha256": "330edfba8acbc8373c722aa83e18976b7a5a88b64105217179480078397e62a5",
+    "rejected": []
+  },
+  "ae-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ke-4-v21": {
+    "status": "review",
+    "path": "images/ke-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake-Nakuru-Baboon-Hill-View.JPG",
+    "author": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Lake-Nakuru-Baboon-Hill-View.JPG",
+    "sha256": "edf607982726770cbff7744903fe11b3a8cb18612e08ba85f3527875c561649c",
+    "rejected": []
+  },
+  "za-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "fr-4-v21": {
+    "status": "review",
+    "path": "images/fr-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:00_0572_Mont_Saint_Michel_abbey.jpg",
+    "author": "W. Bulach",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "00 0572 Mont Saint Michel abbey.jpg",
+    "sha256": "57bb2b43ec56d5f5ba54c60f0ccaae48125fc4f1f69adddf062dd5b69c09a18b",
+    "rejected": []
+  },
+  "us-4-v21": {
+    "status": "review",
+    "path": "images/us-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Hopi_Point_with_rainbow_2013.jpg",
+    "author": "Tuxyso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Grand Canyon Hopi Point with rainbow 2013.jpg",
+    "sha256": "49cd9b6a9b45ee279641fc8ef7f55424f4e759493ff52406e97ed431322b6ddd",
+    "rejected": []
+  },
+  "ca-4-v21": {
+    "status": "review",
+    "path": "images/ca-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Niagara_watervallen_canada.jpg",
+    "author": "Quistnix",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Niagara watervallen canada.jpg",
+    "sha256": "028a1686d613f605e9ca8f7fa3ed6361732d3a96ceb5124a8f1479bd29799b83",
+    "rejected": []
+  },
+  "id-4-v21": {
+    "status": "review",
+    "path": "images/id-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Bromo_at_sunrise,_showing_its_volcanoes_and_Mount_Semeru_(background).jpg",
+    "author": "Thomas Hirsch (= user Ravn)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Mount Bromo at sunrise, showing its volcanoes and Mount Semeru (background).jpg",
+    "sha256": "5aeed3140426eb3330f09c85e028948a313c8eecce7df1c08b475c67dc5c522d",
+    "rejected": []
+  },
+  "mg-4-v21": {
+    "status": "review",
+    "path": "images/mg-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha.jpg",
+    "author": "My father (who approves of its use)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Tsingy de Bemaraha.jpg",
+    "sha256": "c3befee1d8dfa2914bb0ed20b9bbda1842ef9a6266ff964a25579be7b2cdb4ce",
+    "rejected": []
+  },
+  "gr-4-v21": {
+    "status": "review",
+    "path": "images/gr-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Meteora_Agios_Triadas_IMG_7632.jpg",
+    "author": "Dido3",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Meteora Agios Triadas IMG 7632.jpg",
+    "sha256": "e127ca591443d81672965fce1130fc0a3f98764a64c9d53fa203ffbb54d02bee",
+    "rejected": []
+  },
+  "tr-4-v21": {
+    "status": "review",
+    "path": "images/tr-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cappadocia_March_2006.jpg",
+    "author": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Cappadocia March 2006.jpg",
+    "sha256": "110bff5a11d427a348a56abfd9ea91f3c5f64b3a3ba6713e3eef6bcf2fd72c19",
+    "rejected": []
+  },
+  "my-4-v21": {
+    "status": "review",
+    "path": "images/my-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mulu_Pinnacles.jpg",
+    "author": "Nur Nafis Naim",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Mulu Pinnacles.jpg",
+    "sha256": "f16cf31ccddd727c43d8299ea5a7239fcb99bbcd33d7f0435f81779f32a24bf3",
+    "rejected": []
+  },
+  "sn-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cl-4-v21": {
+    "status": "review",
+    "path": "images/cl-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:FCAB_Clyde_GL22C_Prat_-_Cumbre_pass.jpg",
+    "author": "Kabelleger / David Gubler (http://www.bahnbilder.ch)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "FCAB Clyde GL22C Prat - Cumbre pass.jpg",
+    "sha256": "fc81b9322f5373a9cf9f1f61ea72650f3c39538cd89238ee7fefd285d442ee03",
+    "rejected": []
+  },
+  "is-4-v21": {
+    "status": "review",
+    "path": "images/is-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Jokulsarlon_Panorama.jpg",
+    "author": "Ira Goldstein",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Jokulsarlon Panorama.jpg",
+    "sha256": "70ac0823613e729075fd9a8f244a1512454c004d091bd1d22b5e12ee8cb69e44",
+    "rejected": []
+  },
+  "no-4-v21": {
+    "status": "review",
+    "path": "images/no-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Preikestolen_topdown.jpg",
+    "author": "Clementp.fr",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Preikestolen topdown.jpg",
+    "sha256": "690f211afcdf4ccb8798f5482bfdacae2c460728c0181f46e49642d6f4ffa6ba",
+    "rejected": []
+  },
+  "ad-4-v21": {
+    "status": "review",
+    "path": "images/ad-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:LocMap_of_WHMadriu_Valley_AND.png",
+    "author": "Crop/edit: Uploader\nOriginal: See template below.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "LocMap of WHMadriu Valley AND.png",
+    "sha256": "43543bb44cd27d03d7765da57194791ad8cfecd2caae7d6bbaf1df54c5b731c9",
+    "rejected": []
+  },
+  "az-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bh-4-v21": {
+    "status": "review",
+    "path": "images/bh-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tree_of_Life,_Bahrain_-_%E0%B4%9C%E0%B5%80%E0%B4%B5%E0%B4%A8%E0%B5%8D%E0%B4%B1%E0%B5%86_%E0%B4%AE%E0%B4%B0%E0%B4%82,_%E0%B4%AC%E0%B4%B9%E0%B5%8D%E0%B4%B1%E0%B5%88%E0%B5%BB_01.JPG",
+    "author": "കാക്കര",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Tree of Life, Bahrain - ജീവന്റെ മരം, ബഹ്റൈൻ 01.JPG",
+    "sha256": "c3f16ea580ddabb358b2ddeb11934f911088dae25887f85da28a311e1e231121",
+    "rejected": []
+  },
+  "ba-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bw-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bn-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bf-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "bi-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cf-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "td-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "km-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cg-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cd-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cr-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ci-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ci-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ci-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ci-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "hr-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "hr-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "hr-3": {
+    "status": "review",
+    "path": "images/hr-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg",
+    "author": "Robert F. Tobler",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg",
+    "sha256": "1f9bccfe910b132ecd925125d8089cf3dfeccc970c79cc5d25e6a82b3be39914",
+    "rejected": []
+  },
+  "hr-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cu-1": {
+    "status": "review",
+    "path": "images/cu-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:StatueTsunenagaHasekura01.jpg",
+    "author": "Aiko99ann",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "StatueTsunenagaHasekura01.jpg",
+    "sha256": "60651b3a823e07eb14d1c55470102f026b3a4093e6246d0696cc6cdde00c7043",
+    "rejected": []
+  },
+  "cu-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cu-3": {
+    "status": "review",
+    "path": "images/cu-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bee_hummingbird_(Mellisuga_helenae)_adult_male_in_flight.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Bee hummingbird (Mellisuga helenae) adult male in flight.jpg",
+    "sha256": "686f26a9914ff295b730e422cd1122256949a552446b3444720cf3fde767abcf",
+    "rejected": []
+  },
+  "cu-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cy-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "cy-2": {
+    "status": "review",
+    "path": "images/cy-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Grilled_Halloumi.jpg",
+    "author": "Hmioannou",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Grilled Halloumi.jpg",
+    "sha256": "e4ca7d80045f9601438fab6f61b75ce33a47ae5b30db38e27c1bed5ee56335ec",
+    "rejected": []
+  },
+  "cy-3": {
+    "status": "review",
+    "path": "images/cy-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cyprus_mouflon_(Ovis_gmelini_ophion).jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Cyprus mouflon (Ovis gmelini ophion).jpg",
+    "sha256": "80369c26d3c1ea4ffd138fa86f51d51b43713c7925c975e2ff028fbdc81a7e02",
+    "rejected": []
+  },
+  "cy-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "dk-1": {
+    "status": "review",
+    "path": "images/dk-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kronborg_April_2026_06.jpg",
+    "author": "ArildV",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Kronborg April 2026 06.jpg",
+    "sha256": "9a5d791a3ea30e375201ac6068e6db3b22ed58fc78ebd6986583eaff5c60c64f",
+    "rejected": []
+  },
+  "dk-2": {
+    "status": "review",
+    "path": "images/dk-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sm%C3%B8rrebr%C3%B8d_in_Copenhagen_01.jpg",
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Smørrebrød in Copenhagen 01.jpg",
+    "sha256": "600b98ed1baaad50ba51fa1a1b0e744665f209996595001f8666f8d3b0aed8e1",
+    "rejected": []
+  },
+  "dk-3": {
+    "status": "review",
+    "path": "images/dk-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_seals_in_the_water.jpg",
+    "author": "Lucc77",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Two seals in the water.jpg",
+    "sha256": "bf8fcde3a4a894d45c3d7c6474ad8dbe4cbfeb900404dc106d9dd02dd01c1f6a",
+    "rejected": []
+  },
+  "dk-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "dj-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "dj-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "dj-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "dj-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "dm-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "dm-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "dm-3": {
+    "status": "review",
+    "path": "images/dm-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazona_imperialis_-Roseau_-Dominica_-aviary-6a-3c.jpg",
+    "author": "Amazona_imperialis_-Roseau_-Dominica_-aviary-6a.jpg: Andrew Szymanski\nderivative work: Snowmanradio (talk)",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Amazona imperialis -Roseau -Dominica -aviary-6a-3c.jpg",
+    "sha256": "0dccdba904689e6c7d517b9f918028bab5783339f8c4f4897adc9cea8b2d9f8c",
+    "rejected": []
+  },
+  "dm-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "do-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "do-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "do-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "do-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ec-1": {
+    "status": "review",
+    "path": "images/ec-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Lib%C3%A9lula_(Tramea_sp),_isla_Lobos,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-25,_DD_61.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Libélula (Tramea sp), isla Lobos, islas Galápagos, Ecuador, 2015-07-25, DD 61.jpg",
+    "sha256": "09bfa9921ccb4210f28cdc9ac431f2ade12073167d8b994d42ae94b39d6ae999",
+    "rejected": []
+  },
+  "ec-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ec-3": {
+    "status": "review",
+    "path": "images/ec-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Chathamensis.jpg",
+    "author": "mtkopone",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Chathamensis.jpg",
+    "sha256": "8f9f5c7f7822fab30508df5be370a98881bd57f86722b256b6762d3027a81af7",
+    "rejected": []
+  },
+  "ec-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sv-1": {
+    "status": "review",
+    "path": "images/sv-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Joya_de_Cer%C3%A9n,_domestic_complex.jpg",
+    "author": "Виктор Пинчук",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Joya de Cerén, domestic complex.jpg",
+    "sha256": "f085265df5fca22f3218a6be621e8954d0b8bc55f2d09306f7387b19cc2c339b",
+    "rejected": []
+  },
+  "sv-2": {
+    "status": "review",
+    "path": "images/sv-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pupusas_from_Grand_Central_Market_in_downtown_Los_Angeles,_October_2026.jpg",
+    "author": "Superraptor123",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Pupusas from Grand Central Market in downtown Los Angeles, October 2026.jpg",
+    "sha256": "34b7d7d610cdc6c6a6e19fef42e91aa76d5e3ad182ac3de98a0422153279904e",
+    "rejected": []
+  },
+  "sv-3": {
+    "status": "review",
+    "path": "images/sv-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:081_Ocelot_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "081 Ocelot in Encontro das Águas State Park Photo by Giles Laurent.jpg",
+    "sha256": "42c8f0d414b24d46e7e32ee9ad277b0f2b41bcf292b505da65924dca5c458d27",
+    "rejected": []
+  },
+  "sv-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gq-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gq-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gq-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gq-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "er-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "er-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "er-3": {
+    "status": "review",
+    "path": "images/er-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Israel._Nubian_ibex_(15625972648).jpg",
+    "author": "Greg Schechter from San Francisco, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Israel. Nubian ibex (15625972648).jpg",
+    "sha256": "763d580596e666bc3a9693a53d7f73f269480c1258d5f61122d8207560f0575e",
+    "rejected": []
+  },
+  "er-4-v21": {
+    "status": "review",
+    "path": "images/er-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Peace_talks_with_the_Lebanese_delegation_continues_at_the_Northern_Border_of_Ras_el_Nakura_(FL63593723).jpg",
+    "author": "IPPA photographer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "Peace talks with the Lebanese delegation continues at the Northern Border of Ras el Nakura (FL63593723).jpg",
+    "sha256": "9e7e77490b0f4be4a99c26e116a01066d7cb00c829b3ad8f793d9c29b051cdc6",
+    "rejected": []
+  },
+  "ee-1": {
+    "status": "review",
+    "path": "images/ee-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tallinn_Town_Hall_Square,_2013.jpg",
+    "author": "Julie Anne Workman",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Tallinn Town Hall Square, 2013.jpg",
+    "sha256": "936d3901d60e9d12f8ef128142674cd40b4ddd1c182163640fddfb0c6ed47383",
+    "rejected": []
+  },
+  "ee-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ee-3": {
+    "status": "review",
+    "path": "images/cz-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Lynx_lynx_poing.jpg",
+    "author": "Bernard Landgraf (User:Baerni)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Lynx lynx poing.jpg",
+    "rejected": [],
+    "sha256": "f6a3ff6bb1606abe7e7c3a36018bf18b9ef37ddd6adb1ec909518b4a55227487"
+  },
+  "ee-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sz-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sz-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sz-3": {
+    "status": "review",
+    "path": "images/sz-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:White_rhinoceros_africa.jpg",
+    "author": "Payamfarahani",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "White rhinoceros africa.jpg",
+    "sha256": "83fab39adaf41a5b7d54d29b574f9030439986d371058034c58a47666062fbea",
+    "rejected": []
+  },
+  "sz-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "fi-1": {
+    "status": "review",
+    "path": "images/fi-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Suomenlinna.jpg",
+    "author": "Michal Pise, Michal.Pise",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Suomenlinna.jpg",
+    "sha256": "87be5bfe8c63ae1aa08e43cacf82259cef295d5d0fd6dd2dda6ce779375079d3",
+    "rejected": []
+  },
+  "fi-2": {
+    "status": "review",
+    "path": "images/fi-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Karjalanpiirakka.png",
+    "author": "Tiia Monto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Karjalanpiirakka.png",
+    "sha256": "070170590a007d9acbde31f07da28ca9f7717b715dc396a8831bd53fda75ad15",
+    "rejected": []
+  },
+  "fi-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "fi-4-v21": {
+    "status": "review",
+    "path": "images/fi-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Santa_Claus_Village_(5306867729).jpg",
+    "author": "Timo Newton-Syms from Helsinki, Finland and Chalfont St Giles, Bucks, UK",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Santa Claus Village (5306867729).jpg",
+    "sha256": "3858270e6352a6f49d930f90606f71586a12a094364be226e7e76be46c7ddd67",
+    "rejected": []
+  },
+  "ga-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ga-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ga-3": {
+    "status": "review",
+    "path": "images/ga-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandrill_at_san_francisco_zoo.jpg",
+    "author": "((brian)) from Sebastopol, CA, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Mandrill at san francisco zoo.jpg",
+    "sha256": "86cb26bcc0e2377b8aede40f2686dea2b6654a7ef28ced4422c17f96470f1a92",
+    "rejected": []
+  },
+  "ga-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gm-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gm-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gm-3": {
+    "status": "review",
+    "path": "images/gm-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg",
+    "author": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Hippo (Hippopotamus amphibius) (16485955207).jpg",
+    "sha256": "8f4d63bbd089415c4fe967918d56b25cadfe42daca57c75db211e1175de9ddc3",
+    "rejected": []
+  },
+  "gm-4-v21": {
+    "status": "review",
+    "path": "images/gm-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_abuko_001.jpg",
+    "author": "Atamari",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Gambia abuko 001.jpg",
+    "sha256": "1d60145260099d947e319dff2e70ee7eb2c0c67ff293d5b8f3827ee3ade86fdb",
+    "rejected": []
+  },
+  "ge-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ge-2": {
+    "status": "review",
+    "path": "images/ge-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Khachapuri_in_Guangzhou.jpg",
+    "author": "Allervous",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Khachapuri in Guangzhou.jpg",
+    "sha256": "90f644775277fc456bdc2715697dfa63fd527af713ce25b92643f1f2914e46fe",
     "rejected": []
   }
 }
