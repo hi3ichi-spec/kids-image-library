@@ -5,14 +5,14 @@ import requests
 from PIL import Image
 P=pathlib.Path('.'); M=P/'manifest.json'; m=json.loads(M.read_text()); targets=json.loads((P/'targets.json').read_text()); (P/'images').mkdir(exist_ok=True)
 a=argparse.ArgumentParser(); a.add_argument('--limit',type=int,default=20); a.add_argument('--retry',action='store_true'); a.add_argument('--contact',required=True); args=a.parse_args()
-s=requests.Session(); s.headers['User-Agent']='KidsPhotoLibrary/1.2 ('+args.contact+')'
+s=requests.Session(); s.headers['User-Agent']='KidsPhotoLibrary/1.4 ('+args.contact+')'
 def api(host,**kw):
  r=s.get('https://'+host+'/w/api.php',params=dict(format='json',formatversion=2,**kw),timeout=35); r.raise_for_status(); return r.json()
 def clean(x): return html.unescape(re.sub('<[^>]+>','',x or ''))
 def norm(x):
  return unicodedata.normalize('NFC',unquote(x or '').replace('_',' ')).removeprefix('File:').strip().casefold()
 def candidates(t):
- title=t['name']; country=t.get('country_en',t['country']); query=t.get('search_en'); names=[]
+ title=t['name']; country=t.get('country_en',t['country']); country='' if country in ('世界','World','global') else country; query=t.get('search_en'); names=[]
  # Festivals and explicit corrections must not use generic article images.
  if not query and t['category']!='festival':
   try:
@@ -27,7 +27,7 @@ def candidates(t):
  for n in names:
   if isinstance(n,str): yield n
  q=query or title
- for term in dict.fromkeys([q+' '+country if country.casefold() not in q.casefold() else q, title+' '+t['country']]):
+ for term in dict.fromkeys([q+' '+country if country and country.casefold() not in q.casefold() else q, title+' '+t['country'] if country else title]):
   result=api('commons.wikimedia.org',action='query',list='search',srnamespace=6,srsearch=term,srlimit=15)
   for hit in result['query']['search']: yield hit['title'].removeprefix('File:')
 
