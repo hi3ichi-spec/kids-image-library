@@ -4509,7 +4509,7 @@
     "rejected": []
   },
   "ly-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/dz-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Peek.jpg",
     "author": "Anass ERRIHANI",
@@ -4520,7 +4520,7 @@
     "sha256": "771de4ee0110e2a73660b2c923550596c250b83c6079cc73735463cb55aa05bc"
   },
   "ly-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ly-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ghadames_Old_city_from_the_air.jpg",
     "author": "Mohamed alazrak",
@@ -4531,7 +4531,7 @@
     "rejected": []
   },
   "li-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/li-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Schlossvaduz.jpg",
     "author": "Michael Gredenberg",
@@ -4547,7 +4547,7 @@
     "rejected": []
   },
   "li-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ad-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:064_Wild_Chamois_Parc_r%C3%A9gional_Chasseral_Photo_by_Giles_Laurent.jpg",
     "author": "Giles Laurent",
@@ -4558,7 +4558,7 @@
     "sha256": "36c6478b562fe9573ea20795bcb1f21fc73f17e39ffc9a1883ae8890af72f75e"
   },
   "li-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/li-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Schloss_Gutenberg_tront_%C3%BCber_Balzers_FL_(2018).jpg",
     "author": "JoachimKohler-HB",
@@ -4574,7 +4574,7 @@
     "rejected": []
   },
   "lt-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/lt-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Cepelinai-FortoDvaras,Vilnius.jpg",
     "author": "ayustety",
@@ -4585,14 +4585,16 @@
     "rejected": []
   },
   "lt-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/pt-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Oriental_Stork_2_marugame_kagawa.jpg",
     "author": "spaceaero2",
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "title": "Oriental Stork 2 marugame kagawa.jpg",
-    "rejected": [],
+    "rejected": [
+      "Oriental Stork 2 marugame kagawa.jpg"
+    ],
     "sha256": "3ca271145d1937dc9e4112d2860dfbe983d41c3760e612ce2fc61491b3a4bbf9"
   },
   "lt-4": {
@@ -4611,7 +4613,7 @@
     "rejected": []
   },
   "lu-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/be-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Fox_at_the_British_Wildlife_Centre,_Newchapel,_Surrey_-_geograph.org.uk_-_2221750.jpg",
     "author": "Peter Trimming",
@@ -4627,7 +4629,7 @@
     "rejected": []
   },
   "mw-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mw-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Canoes_on_Lake_Malawi.jpg",
     "author": "Yoni Lerner",
@@ -4643,7 +4645,7 @@
     "rejected": []
   },
   "mw-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mw-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Freshwater_angelfish_biodome.jpg",
     "author": "mendel",
@@ -4679,7 +4681,7 @@
     "rejected": []
   },
   "ml-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ml-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:MaliDjenn%C3%A9Mosqu%C3%A9e.JPG",
     "author": "BluesyPete",
@@ -4695,7 +4697,7 @@
     "rejected": []
   },
   "ml-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/bw-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
     "author": "Giles Laurent",
@@ -4706,7 +4708,7 @@
     "sha256": "2a2d7787fde52e9feff3e6a8a2a432ddce25e85cf83e34d771edb621f16591d4"
   },
   "ml-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ml-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Telli_bandiagara.jpg",
     "author": "J. Drevet",
@@ -4717,7 +4719,7 @@
     "rejected": []
   },
   "mt-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mt-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hal_Saflieni_Hypogeum_%E2%80%93_Upper_Level.jpg",
     "author": "xiquinhosilva",
@@ -4743,7 +4745,7 @@
     "rejected": []
   },
   "mh-1": {
-    "status": "review",
+    "status": "missing",
     "path": "images/mh-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Bulletin_de_vote_r%C3%A9f%C3%A9rendum_%C3%8Eles_Marshall_2023.png",
     "author": "https://sudd.ch/ex.php?item=mh012023-zettel.pdf",
@@ -4751,7 +4753,9 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Bulletin de vote référendum Îles Marshall 2023.png",
     "sha256": "617854033df1d9861ed7ce5a650c4cc2ad559105d48189626b63566fb70456a4",
-    "rejected": []
+    "rejected": [
+      "Bulletin de vote référendum Îles Marshall 2023.png"
+    ]
   },
   "mh-2": {
     "status": "missing",
@@ -4759,7 +4763,7 @@
     "rejected": []
   },
   "mh-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mh-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
     "author": "Charles J. Sharp",
@@ -4770,7 +4774,7 @@
     "rejected": []
   },
   "mh-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mh-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Majuro_main_road.jpg",
     "author": "mrlins",
@@ -4791,7 +4795,7 @@
     "rejected": []
   },
   "mr-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mr-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Camelcalf-feeding.jpg",
     "author": "Garrondo",
@@ -4802,7 +4806,7 @@
     "rejected": []
   },
   "mr-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mr-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:PNBA_43.JPG",
     "author": "Kokopelado",
@@ -4823,7 +4827,7 @@
     "rejected": []
   },
   "mu-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mu-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mauritius_kestrel_(Falco_punctatus).jpg",
     "author": "Charles J. Sharp",
@@ -4839,7 +4843,7 @@
     "rejected": []
   },
   "fm-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/fm-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Nan_Madol_ruins_13.jpg",
     "author": "Uhooep",
@@ -4855,7 +4859,7 @@
     "rejected": []
   },
   "fm-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/fm-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Pteropus_conspicillatus.jpg",
     "author": "Mnolf",
@@ -4881,14 +4885,16 @@
     "rejected": []
   },
   "md-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/pt-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Oriental_Stork_2_marugame_kagawa.jpg",
     "author": "spaceaero2",
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "title": "Oriental Stork 2 marugame kagawa.jpg",
-    "rejected": [],
+    "rejected": [
+      "Oriental Stork 2 marugame kagawa.jpg"
+    ],
     "sha256": "3ca271145d1937dc9e4112d2860dfbe983d41c3760e612ce2fc61491b3a4bbf9"
   },
   "md-4": {
@@ -4897,7 +4903,7 @@
     "rejected": []
   },
   "mc-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mc-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Palais_princier_de_Monaco_f%C3%A9vrier_2022.jpg",
     "author": "Ismael zniber",
@@ -4913,7 +4919,7 @@
     "rejected": []
   },
   "mc-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mc-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Faucon_pelerin_7_mai.jpg",
     "author": "Georges Lignier (georges.lignier@wanadoo.fr)",
@@ -4924,7 +4930,7 @@
     "rejected": []
   },
   "mc-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mc-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Monaco_Oceanographic_Museum_01.jpg",
     "author": "Spike",
@@ -4945,7 +4951,7 @@
     "rejected": []
   },
   "me-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sn-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Pelikan_Walvis_Bay.jpg",
     "author": "Rui Ornelas from Lisboa, Portugal",
@@ -4961,7 +4967,7 @@
     "rejected": []
   },
   "mz-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mz-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
     "author": "Steve Evans from Bangalore, India",
@@ -4977,7 +4983,7 @@
     "rejected": []
   },
   "mz-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/bh-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg",
     "author": "Julien Willem",
@@ -5003,7 +5009,7 @@
     "rejected": []
   },
   "mm-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mm-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Geochelone_platynota_-Toronto_Zoo,_Ontario,_Canada-8a.jpg",
     "author": "Kevin Ho",
@@ -5019,7 +5025,7 @@
     "rejected": []
   },
   "na-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/na-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Puesta_de_sol,_desierto_de_Namib,_Namibia,_2018-08-05,_DD_84-90_PAN.jpg",
     "author": "Diego Delso",
@@ -5035,7 +5041,7 @@
     "rejected": []
   },
   "na-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/na-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Oryx_gazella_(Okevi).jpg",
     "author": "\nHans Hillewaert",
@@ -5046,7 +5052,7 @@
     "rejected": []
   },
   "na-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/na-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:054e_Dead_camel_thorn_tree_in_Deadvlei_Photo_by_Giles_Laurent.jpg",
     "author": "Giles Laurent",
@@ -5077,7 +5083,7 @@
     "rejected": []
   },
   "ni-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ni-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ometepe_banner.jpg",
     "author": "Ometepe_360.jpg: Mat Honan from San Francisco, CA, USA\nderivative work: Lkcl it",
@@ -5093,7 +5099,7 @@
     "rejected": []
   },
   "ni-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/br-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:On%C3%A7a-pintada-PE_Encontro_das_%C3%81guas-Thiagomarcelcampi(001).jpg",
     "author": "Thiagomarcelcampi",
@@ -5119,7 +5125,7 @@
     "rejected": []
   },
   "ne-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ne-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Gazella_dama_mhorr_2.jpg",
     "author": "Ltshears",
@@ -5185,7 +5191,7 @@
     "rejected": []
   },
   "om-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/jo-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
     "author": "Charles J. Sharp",
@@ -5201,7 +5207,7 @@
     "rejected": []
   },
   "pk-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/pk-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro_complex_entrance_gate.JPG",
     "author": "Saqib Qayyum",
@@ -5217,7 +5223,7 @@
     "rejected": []
   },
   "pk-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/pk-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Markhor_Schraubenziege_Capra_falconeri_Zoo_Augsburg-02.jpg",
     "author": "Rufus46",
