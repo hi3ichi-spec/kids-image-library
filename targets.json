@@ -7258,5 +7258,905 @@
     "name": "キリマンジャロ 氷河",
     "category": "landmark",
     "country": "タンザニア"
+  },
+  {
+    "id": "sekai-mystery-001",
+    "local_id": "sekai-mystery-001",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Nazca Lines",
+    "category": "landmark",
+    "country": "ペルー"
+  },
+  {
+    "id": "sekai-mystery-002",
+    "local_id": "sekai-mystery-002",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Stonehenge",
+    "category": "landmark",
+    "country": "イギリス"
+  },
+  {
+    "id": "sekai-mystery-003",
+    "local_id": "sekai-mystery-003",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Moai Easter Island",
+    "category": "landmark",
+    "country": "チリ"
+  },
+  {
+    "id": "sekai-mystery-004",
+    "local_id": "sekai-mystery-004",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Bermuda Triangle map",
+    "category": "landmark",
+    "country": "バミューダ"
+  },
+  {
+    "id": "sekai-mystery-005",
+    "local_id": "sekai-mystery-005",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Terracotta Army",
+    "category": "landmark",
+    "country": "ちゅうごく"
+  },
+  {
+    "id": "sekai-mystery-006",
+    "local_id": "sekai-mystery-006",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Darvaza gas crater",
+    "category": "landmark",
+    "country": "トルクメニスタン"
+  },
+  {
+    "id": "sekai-mystery-007",
+    "local_id": "sekai-mystery-007",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Loch Ness",
+    "category": "landmark",
+    "country": "スコットランド"
+  },
+  {
+    "id": "sekai-mystery-008",
+    "local_id": "sekai-mystery-008",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Yonaguni underwater formation",
+    "category": "landmark",
+    "country": "にほん"
+  },
+  {
+    "id": "sekai-mystery-009",
+    "local_id": "sekai-mystery-009",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Great Pyramid Giza",
+    "category": "landmark",
+    "country": "エジプト"
+  },
+  {
+    "id": "sekai-mystery-010",
+    "local_id": "sekai-mystery-010",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Angkor Wat",
+    "category": "landmark",
+    "country": "カンボジア"
+  },
+  {
+    "id": "sekai-mystery-011",
+    "local_id": "sekai-mystery-011",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Gobekli Tepe",
+    "category": "landmark",
+    "country": "トルコ"
+  },
+  {
+    "id": "sekai-mystery-012",
+    "local_id": "sekai-mystery-012",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Derinkuyu underground city",
+    "category": "landmark",
+    "country": "トルコ"
+  },
+  {
+    "id": "sekai-mystery-013",
+    "local_id": "sekai-mystery-013",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Hal Saflieni Hypogeum",
+    "category": "landmark",
+    "country": "マルタ"
+  },
+  {
+    "id": "sekai-mystery-014",
+    "local_id": "sekai-mystery-014",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Chichen Itza",
+    "category": "landmark",
+    "country": "メキシコ"
+  },
+  {
+    "id": "sekai-mystery-015",
+    "local_id": "sekai-mystery-015",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Teotihuacan",
+    "category": "landmark",
+    "country": "メキシコ"
+  },
+  {
+    "id": "sekai-mystery-016",
+    "local_id": "sekai-mystery-016",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Machu Picchu",
+    "category": "landmark",
+    "country": "ペルー"
+  },
+  {
+    "id": "sekai-mystery-017",
+    "local_id": "sekai-mystery-017",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Tiwanaku",
+    "category": "landmark",
+    "country": "ボリビア"
+  },
+  {
+    "id": "sekai-mystery-018",
+    "local_id": "sekai-mystery-018",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Great Zimbabwe",
+    "category": "landmark",
+    "country": "ジンバブエ"
+  },
+  {
+    "id": "sekai-mystery-019",
+    "local_id": "sekai-mystery-019",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Petra Treasury",
+    "category": "landmark",
+    "country": "ヨルダン"
+  },
+  {
+    "id": "sekai-mystery-020",
+    "local_id": "sekai-mystery-020",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Baalbek ruins",
+    "category": "landmark",
+    "country": "レバノン"
+  },
+  {
+    "id": "sekai-mystery-021",
+    "local_id": "sekai-mystery-021",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Ellora Kailasa temple",
+    "category": "landmark",
+    "country": "インド"
+  },
+  {
+    "id": "sekai-mystery-022",
+    "local_id": "sekai-mystery-022",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Dholavira",
+    "category": "landmark",
+    "country": "インド"
+  },
+  {
+    "id": "sekai-mystery-023",
+    "local_id": "sekai-mystery-023",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Mohenjo daro",
+    "category": "landmark",
+    "country": "パキスタン"
+  },
+  {
+    "id": "sekai-mystery-024",
+    "local_id": "sekai-mystery-024",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Borobudur",
+    "category": "landmark",
+    "country": "インドネシア"
+  },
+  {
+    "id": "sekai-mystery-025",
+    "local_id": "sekai-mystery-025",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Plain of Jars",
+    "category": "landmark",
+    "country": "ラオス"
+  },
+  {
+    "id": "sekai-mystery-026",
+    "local_id": "sekai-mystery-026",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Bagan temples",
+    "category": "landmark",
+    "country": "ミャンマー (ビルマ)"
+  },
+  {
+    "id": "sekai-mystery-027",
+    "local_id": "sekai-mystery-027",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Afrasiab Samarkand ruins",
+    "category": "landmark",
+    "country": "ウズベキスタン"
+  },
+  {
+    "id": "sekai-mystery-028",
+    "local_id": "sekai-mystery-028",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Sanxingdui bronze masks",
+    "category": "landmark",
+    "country": "ちゅうごく"
+  },
+  {
+    "id": "sekai-mystery-029",
+    "local_id": "sekai-mystery-029",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Gochang dolmen",
+    "category": "landmark",
+    "country": "かんこく"
+  },
+  {
+    "id": "sekai-mystery-030",
+    "local_id": "sekai-mystery-030",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Sannai Maruyama site",
+    "category": "landmark",
+    "country": "にほん"
+  },
+  {
+    "id": "sekai-mystery-031",
+    "local_id": "sekai-mystery-031",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Newgrange",
+    "category": "landmark",
+    "country": "アイルランド"
+  },
+  {
+    "id": "sekai-mystery-032",
+    "local_id": "sekai-mystery-032",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Carnac stones",
+    "category": "landmark",
+    "country": "フランス"
+  },
+  {
+    "id": "sekai-mystery-033",
+    "local_id": "sekai-mystery-033",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Altamira cave paintings",
+    "category": "landmark",
+    "country": "スペイン"
+  },
+  {
+    "id": "sekai-mystery-034",
+    "local_id": "sekai-mystery-034",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Almendres Cromlech",
+    "category": "landmark",
+    "country": "ポルトガル"
+  },
+  {
+    "id": "sekai-mystery-035",
+    "local_id": "sekai-mystery-035",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Delphi ruins",
+    "category": "landmark",
+    "country": "ギリシャ"
+  },
+  {
+    "id": "sekai-mystery-036",
+    "local_id": "sekai-mystery-036",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Pompeii ruins",
+    "category": "landmark",
+    "country": "イタリア"
+  },
+  {
+    "id": "sekai-mystery-037",
+    "local_id": "sekai-mystery-037",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Ales Stones",
+    "category": "landmark",
+    "country": "スウェーデン"
+  },
+  {
+    "id": "sekai-mystery-038",
+    "local_id": "sekai-mystery-038",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Jelling stones",
+    "category": "landmark",
+    "country": "デンマーク"
+  },
+  {
+    "id": "sekai-mystery-039",
+    "local_id": "sekai-mystery-039",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Alta rock carvings",
+    "category": "landmark",
+    "country": "ノルウェー"
+  },
+  {
+    "id": "sekai-mystery-040",
+    "local_id": "sekai-mystery-040",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Arkaim archaeological site",
+    "category": "landmark",
+    "country": "ロシア"
+  },
+  {
+    "id": "sekai-mystery-041",
+    "local_id": "sekai-mystery-041",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Mesa Verde cliff palace",
+    "category": "landmark",
+    "country": "アメリカ"
+  },
+  {
+    "id": "sekai-mystery-042",
+    "local_id": "sekai-mystery-042",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Cahokia Mounds",
+    "category": "landmark",
+    "country": "アメリカ"
+  },
+  {
+    "id": "sekai-mystery-043",
+    "local_id": "sekai-mystery-043",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Tikal",
+    "category": "landmark",
+    "country": "グアテマラ"
+  },
+  {
+    "id": "sekai-mystery-044",
+    "local_id": "sekai-mystery-044",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Copan ruins",
+    "category": "landmark",
+    "country": "ホンジュラス"
+  },
+  {
+    "id": "sekai-mystery-045",
+    "local_id": "sekai-mystery-045",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Ciudad Perdida",
+    "category": "landmark",
+    "country": "コロンビア"
+  },
+  {
+    "id": "sekai-mystery-046",
+    "local_id": "sekai-mystery-046",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Uluru",
+    "category": "landmark",
+    "country": "オーストラリア"
+  },
+  {
+    "id": "sekai-mystery-047",
+    "local_id": "sekai-mystery-047",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Racetrack Playa sailing stones",
+    "category": "landmark",
+    "country": "アメリカ"
+  },
+  {
+    "id": "sekai-mystery-048",
+    "local_id": "sekai-mystery-048",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Grand Prismatic Spring",
+    "category": "landmark",
+    "country": "アメリカ"
+  },
+  {
+    "id": "sekai-mystery-049",
+    "local_id": "sekai-mystery-049",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Spotted Lake",
+    "category": "landmark",
+    "country": "カナダ"
+  },
+  {
+    "id": "sekai-mystery-050",
+    "local_id": "sekai-mystery-050",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Dinosaur Provincial Park badlands",
+    "category": "landmark",
+    "country": "カナダ"
+  },
+  {
+    "id": "sekai-mystery-051",
+    "local_id": "sekai-mystery-051",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Geysir Strokkur",
+    "category": "landmark",
+    "country": "アイスランド"
+  },
+  {
+    "id": "sekai-mystery-052",
+    "local_id": "sekai-mystery-052",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Vatnajokull ice cave",
+    "category": "landmark",
+    "country": "アイスランド"
+  },
+  {
+    "id": "sekai-mystery-053",
+    "local_id": "sekai-mystery-053",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Lake Saimaa",
+    "category": "landmark",
+    "country": "フィンランド"
+  },
+  {
+    "id": "sekai-mystery-054",
+    "local_id": "sekai-mystery-054",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Saltstraumen",
+    "category": "landmark",
+    "country": "ノルウェー"
+  },
+  {
+    "id": "sekai-mystery-055",
+    "local_id": "sekai-mystery-055",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Giants Causeway",
+    "category": "landmark",
+    "country": "イギリス"
+  },
+  {
+    "id": "sekai-mystery-056",
+    "local_id": "sekai-mystery-056",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Movile Cave",
+    "category": "landmark",
+    "country": "ルーマニア"
+  },
+  {
+    "id": "sekai-mystery-057",
+    "local_id": "sekai-mystery-057",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Postojna Cave",
+    "category": "landmark",
+    "country": "スロベニア"
+  },
+  {
+    "id": "sekai-mystery-058",
+    "local_id": "sekai-mystery-058",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Plitvice Lakes",
+    "category": "landmark",
+    "country": "クロアチア"
+  },
+  {
+    "id": "sekai-mystery-059",
+    "local_id": "sekai-mystery-059",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Pamukkale",
+    "category": "landmark",
+    "country": "トルコ"
+  },
+  {
+    "id": "sekai-mystery-060",
+    "local_id": "sekai-mystery-060",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Cappadocia fairy chimneys",
+    "category": "landmark",
+    "country": "トルコ"
+  },
+  {
+    "id": "sekai-mystery-061",
+    "local_id": "sekai-mystery-061",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Gobustan mud volcanoes",
+    "category": "landmark",
+    "country": "アゼルバイジャン"
+  },
+  {
+    "id": "sekai-mystery-062",
+    "local_id": "sekai-mystery-062",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Dallol Ethiopia",
+    "category": "landmark",
+    "country": "エチオピア"
+  },
+  {
+    "id": "sekai-mystery-063",
+    "local_id": "sekai-mystery-063",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Lake Natron",
+    "category": "landmark",
+    "country": "タンザニア"
+  },
+  {
+    "id": "sekai-mystery-064",
+    "local_id": "sekai-mystery-064",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Tsingy de Bemaraha",
+    "category": "landmark",
+    "country": "マダガスカル"
+  },
+  {
+    "id": "sekai-mystery-065",
+    "local_id": "sekai-mystery-065",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Deadvlei",
+    "category": "landmark",
+    "country": "ナミビア"
+  },
+  {
+    "id": "sekai-mystery-066",
+    "local_id": "sekai-mystery-066",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Todra Gorge",
+    "category": "landmark",
+    "country": "モロッコ"
+  },
+  {
+    "id": "sekai-mystery-067",
+    "local_id": "sekai-mystery-067",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Richat Structure",
+    "category": "landmark",
+    "country": "モーリタニア"
+  },
+  {
+    "id": "sekai-mystery-068",
+    "local_id": "sekai-mystery-068",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Victoria Falls",
+    "category": "landmark",
+    "country": "ザンビア"
+  },
+  {
+    "id": "sekai-mystery-069",
+    "local_id": "sekai-mystery-069",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Salar de Uyuni",
+    "category": "landmark",
+    "country": "ボリビア"
+  },
+  {
+    "id": "sekai-mystery-070",
+    "local_id": "sekai-mystery-070",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Atacama Desert",
+    "category": "landmark",
+    "country": "チリ"
+  },
+  {
+    "id": "sekai-mystery-071",
+    "local_id": "sekai-mystery-071",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Mount Roraima",
+    "category": "landmark",
+    "country": "ベネズエラ"
+  },
+  {
+    "id": "sekai-mystery-072",
+    "local_id": "sekai-mystery-072",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Catatumbo lightning",
+    "category": "landmark",
+    "country": "ベネズエラ"
+  },
+  {
+    "id": "sekai-mystery-073",
+    "local_id": "sekai-mystery-073",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Cano Cristales",
+    "category": "landmark",
+    "country": "コロンビア"
+  },
+  {
+    "id": "sekai-mystery-074",
+    "local_id": "sekai-mystery-074",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Lencois Maranhenses",
+    "category": "landmark",
+    "country": "ブラジル"
+  },
+  {
+    "id": "sekai-mystery-075",
+    "local_id": "sekai-mystery-075",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Perito Moreno Glacier",
+    "category": "landmark",
+    "country": "アルゼンチン"
+  },
+  {
+    "id": "sekai-mystery-076",
+    "local_id": "sekai-mystery-076",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Lake Hillier",
+    "category": "landmark",
+    "country": "オーストラリア"
+  },
+  {
+    "id": "sekai-mystery-077",
+    "local_id": "sekai-mystery-077",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Bungle Bungle Range",
+    "category": "landmark",
+    "country": "オーストラリア"
+  },
+  {
+    "id": "sekai-mystery-078",
+    "local_id": "sekai-mystery-078",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Waitomo glowworm caves",
+    "category": "landmark",
+    "country": "ニュージーランド"
+  },
+  {
+    "id": "sekai-mystery-079",
+    "local_id": "sekai-mystery-079",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Waiotapu Champagne Pool",
+    "category": "landmark",
+    "country": "ニュージーランド"
+  },
+  {
+    "id": "sekai-mystery-080",
+    "local_id": "sekai-mystery-080",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Zhangjiajie sandstone pillars",
+    "category": "landmark",
+    "country": "ちゅうごく"
+  },
+  {
+    "id": "sekai-mystery-081",
+    "local_id": "sekai-mystery-081",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Zhangye Danxia",
+    "category": "landmark",
+    "country": "ちゅうごく"
+  },
+  {
+    "id": "sekai-mystery-082",
+    "local_id": "sekai-mystery-082",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Son Doong cave",
+    "category": "landmark",
+    "country": "ベトナム"
+  },
+  {
+    "id": "sekai-mystery-083",
+    "local_id": "sekai-mystery-083",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Gunung Mulu caves",
+    "category": "landmark",
+    "country": "マレーシア"
+  },
+  {
+    "id": "sekai-mystery-084",
+    "local_id": "sekai-mystery-084",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Chocolate Hills",
+    "category": "landmark",
+    "country": "フィリピン"
+  },
+  {
+    "id": "sekai-mystery-085",
+    "local_id": "sekai-mystery-085",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Ijen blue fire",
+    "category": "landmark",
+    "country": "インドネシア"
+  },
+  {
+    "id": "sekai-mystery-086",
+    "local_id": "sekai-mystery-086",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Biei Blue Pond",
+    "category": "landmark",
+    "country": "にほん"
+  },
+  {
+    "id": "sekai-mystery-087",
+    "local_id": "sekai-mystery-087",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Naruto whirlpools",
+    "category": "landmark",
+    "country": "にほん"
+  },
+  {
+    "id": "sekai-mystery-088",
+    "local_id": "sekai-mystery-088",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Roopkund",
+    "category": "landmark",
+    "country": "インド"
+  },
+  {
+    "id": "sekai-mystery-089",
+    "local_id": "sekai-mystery-089",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Himalaya Everest landscape",
+    "category": "landmark",
+    "country": "ネパール"
+  },
+  {
+    "id": "sekai-mystery-090",
+    "local_id": "sekai-mystery-090",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Area 51 Nevada desert",
+    "category": "landmark",
+    "country": "アメリカ"
+  },
+  {
+    "id": "sekai-mystery-091",
+    "local_id": "sekai-mystery-091",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Roswell New Mexico UFO museum",
+    "category": "landmark",
+    "country": "アメリカ"
+  },
+  {
+    "id": "sekai-mystery-092",
+    "local_id": "sekai-mystery-092",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Pacific Northwest forest Washington",
+    "category": "landmark",
+    "country": "アメリカ"
+  },
+  {
+    "id": "sekai-mystery-093",
+    "local_id": "sekai-mystery-093",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Puerto Rico rainforest",
+    "category": "landmark",
+    "country": "プエルトリコ"
+  },
+  {
+    "id": "sekai-mystery-094",
+    "local_id": "sekai-mystery-094",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Congo Basin rainforest",
+    "category": "landmark",
+    "country": "コンゴみんしゅきょうわこく(キンシャサ)"
+  },
+  {
+    "id": "sekai-mystery-095",
+    "local_id": "sekai-mystery-095",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Old Jewish Quarter Prague",
+    "category": "landmark",
+    "country": "チェコ"
+  },
+  {
+    "id": "sekai-mystery-096",
+    "local_id": "sekai-mystery-096",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Bran Castle",
+    "category": "landmark",
+    "country": "ルーマニア"
+  },
+  {
+    "id": "sekai-mystery-097",
+    "local_id": "sekai-mystery-097",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Knossos palace",
+    "category": "landmark",
+    "country": "ギリシャ"
+  },
+  {
+    "id": "sekai-mystery-098",
+    "local_id": "sekai-mystery-098",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Brocéliande forest",
+    "category": "landmark",
+    "country": "フランス"
+  },
+  {
+    "id": "sekai-mystery-099",
+    "local_id": "sekai-mystery-099",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Tono Kappabuchi",
+    "category": "landmark",
+    "country": "にほん"
+  },
+  {
+    "id": "sekai-mystery-100",
+    "local_id": "sekai-mystery-100",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "Island of the Dolls Xochimilco",
+    "category": "landmark",
+    "country": "メキシコ"
   }
 ]
