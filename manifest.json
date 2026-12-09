@@ -3740,5 +3740,758 @@
     "title": "Khachapuri in Guangzhou.jpg",
     "sha256": "90f644775277fc456bdc2715697dfa63fd527af713ce25b92643f1f2914e46fe",
     "rejected": []
+  },
+  "ge-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ge-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gd-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gd-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gd-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gd-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gt-1": {
+    "status": "review",
+    "path": "images/gt-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tikal_mayan_ruins_2009.jpg",
+    "author": "chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Tikal mayan ruins 2009.jpg",
+    "sha256": "e64aa0dc288007df1ab4ec8fadc8378738ebc8005f45100ccfeb7e57f56e7e87",
+    "rejected": []
+  },
+  "gt-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gt-3": {
+    "status": "review",
+    "path": "images/gt-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pharomachrus_mocinno_189344785.jpg",
+    "author": "Ariannis Pitti",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "Pharomachrus mocinno 189344785.jpg",
+    "sha256": "cc584c6816859d307fc3716909bbc3ded27aec1bdf9da1eb790232bc5b7baafb",
+    "rejected": []
+  },
+  "gt-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gn-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gn-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gn-3": {
+    "status": "review",
+    "path": "images/gn-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "013 Alpha male chimpanzee at Kibale forest National Park Photo by Giles Laurent.jpg",
+    "sha256": "c79adcf384b1df44052606e64ba2d68e5aea0f19e5214ac6301425b0b34ba7a3",
+    "rejected": []
+  },
+  "gn-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gw-1": {
+    "status": "review",
+    "path": "images/gw-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mahindra_Gambia_tractor,_Bijagos_Archipelago,_Guinea-Bissau.jpg",
+    "author": "Adrian Turner",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Mahindra Gambia tractor, Bijagos Archipelago, Guinea-Bissau.jpg",
+    "sha256": "7137f68f227b9b3cbfadedb8846b7238b222939d2f0074e043217f6b340ebc87",
+    "rejected": []
+  },
+  "gw-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gw-3": {
+    "status": "review",
+    "path": "images/gw-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg",
+    "author": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Hippo (Hippopotamus amphibius) (16485955207).jpg",
+    "sha256": "8f4d63bbd089415c4fe967918d56b25cadfe42daca57c75db211e1175de9ddc3",
+    "rejected": []
+  },
+  "gw-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gy-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gy-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gy-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "gy-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ht-1": {
+    "status": "review",
+    "path": "images/ht-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Citadelle_Laferri%C3%A8re_guns_2.jpg",
+    "author": "Rémi Kaupp",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Citadelle Laferrière guns 2.jpg",
+    "sha256": "a0836728bb817dee6489501eacf87635910957c08d2c9898ea1d815793d74a36",
+    "rejected": []
+  },
+  "ht-2": {
+    "status": "review",
+    "path": "images/ht-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Griot_ha%C3%AFtien_(42675563925).jpg",
+    "author": "Lëa-Kim Châteauneuf",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Griot haïtien (42675563925).jpg",
+    "sha256": "5aba58d6217ffd12f1ebfb38569b1f356d2125c20d49e28238ce33fa9fef97c1",
+    "rejected": []
+  },
+  "ht-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ht-4": {
+    "status": "review",
+    "path": "images/ht-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Rehearsal_of_a_choreography_at_CEDVIG_for_the_Haitian_carnival_2020.jpg",
+    "author": "Erwin509",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Rehearsal of a choreography at CEDVIG for the Haitian carnival 2020.jpg",
+    "sha256": "7a64a1d7facdf1db19726f98910916f941cd7433a4bf9c7df95be3ce82589589",
+    "rejected": []
+  },
+  "hn-1": {
+    "status": "review",
+    "path": "images/hn-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ruinas_de_Cop%C3%A1n,_Honduras_1980_01.jpg",
+    "author": "Infrogmation",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Ruinas de Copán, Honduras 1980 01.jpg",
+    "sha256": "2249437b7b0ca382337425934c41dffcc09c71ba97593765e17eb0872501d7ec",
+    "rejected": []
+  },
+  "hn-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "hn-3": {
+    "status": "review",
+    "path": "images/hn-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Anodorhynchus_hyacinthinus_-Mato_Grosso_-Brazil-8b.jpg",
+    "author": "Nori Almeida",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Anodorhynchus hyacinthinus -Mato Grosso -Brazil-8b.jpg",
+    "sha256": "c288b4046025036e3c2f1caee676c4b70df88ab821eeb124c197b3d990f2216a",
+    "rejected": []
+  },
+  "hn-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "hu-1": {
+    "status": "review",
+    "path": "images/hu-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Walls_and_Railings_-_Castle_Hill_-_Buda_Side_-_Budapest_-_Hungary.jpg",
+    "author": "Adam Jones, Ph.D.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Walls and Railings - Castle Hill - Buda Side - Budapest - Hungary.jpg",
+    "sha256": "a6fd9b589497a61635992e578b04f46e0710d6ad95187cfcb68bcf37c26893f4",
+    "rejected": []
+  },
+  "hu-2": {
+    "status": "review",
+    "path": "images/hu-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Caultron_with_goulash_at_Tripod_near_Kouty,_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+    "author": "Jiří Sedláček",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Caultron with goulash at Tripod near Kouty, Třebíč District.jpg",
+    "sha256": "399b28a78e7c5775a5e8a61913f986a155b8a750262422dc36c70cd3ae36e446",
+    "rejected": []
+  },
+  "hu-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "hu-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ir-1": {
+    "status": "review",
+    "path": "images/ir-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Takht_e_Jamshid_01.jpg",
+    "author": "Ahmad Masoominezhad",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Takht e Jamshid 01.jpg",
+    "sha256": "df951edb6601b8a681598a6bd3f90591286c1cd461afc2b0c82e24aec66c82f1",
+    "rejected": []
+  },
+  "ir-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ir-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ir-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "iq-1": {
+    "status": "review",
+    "path": "images/iq-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Street_in_Babylon.jpg",
+    "author": "Osama Sarm",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Street in Babylon.jpg",
+    "sha256": "a9198951cc1071ebcc859e4de0f845d8808c388adbb663f3b7acfb572708eeb5",
+    "rejected": []
+  },
+  "iq-2": {
+    "status": "review",
+    "path": "images/iq-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Masgouf.jpg",
+    "author": "Hill93",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Masgouf.jpg",
+    "sha256": "3baa19377b5408f9720a453b74254d8cf57b0f3ccdc4ff2c71246e0d0760b8ab",
+    "rejected": []
+  },
+  "iq-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "iq-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ie-1": {
+    "status": "review",
+    "path": "images/ie-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ireland_cliffs_of_moher3_Pumbaa80.jpg",
+    "author": "Photograph Tobias Helfrich, March 27th, 2004. Modified by Pumbaa, 09:09, 7 April 2006 (UTC)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Ireland cliffs of moher3 Pumbaa80.jpg",
+    "sha256": "43a3170fc1da7cae0d6ed88c830213ca60ceb65d6d26e07b5a133aed57427f9f",
+    "rejected": []
+  },
+  "ie-2": {
+    "status": "review",
+    "path": "images/ie-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Irish_stew.jpg",
+    "author": "charles Haynes",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Irish stew.jpg",
+    "sha256": "8c4e8c8c9313cbe152095785dd047e0f4e7e1181c17ba3adc01cca71560127bb",
+    "rejected": []
+  },
+  "ie-3": {
+    "status": "review",
+    "path": "images/is-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Puffin (Fratercula arctica).jpg",
+    "rejected": [],
+    "sha256": "ad176385eda7fb59a86bf4e6fdbaea01b14370b778365650e5be99512ded8ee2"
+  },
+  "ie-4": {
+    "status": "review",
+    "path": "images/ie-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:St._Patricks_Tokyo_Tower_(424134873).jpg",
+    "author": "Yamaguchi Yoshiaki from Japan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "St. Patricks Tokyo Tower (424134873).jpg",
+    "sha256": "989a828d9ac3546a3cde451d089887054cabb40b8658ae5269f1de94b67fa310",
+    "rejected": []
+  },
+  "il-1": {
+    "status": "review",
+    "path": "images/il-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Israel-2013-Aerial_21-Masada.jpg",
+    "author": "Godot13",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Israel-2013-Aerial 21-Masada.jpg",
+    "sha256": "17145a51e2055c875a8eebee40ac09feed6b4c446bac39d9cecac3ab97c67826",
+    "rejected": []
+  },
+  "il-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "il-3": {
+    "status": "review",
+    "path": "images/er-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Israel._Nubian_ibex_(15625972648).jpg",
+    "author": "Greg Schechter from San Francisco, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Israel. Nubian ibex (15625972648).jpg",
+    "sha256": "763d580596e666bc3a9693a53d7f73f269480c1258d5f61122d8207560f0575e",
+    "rejected": []
+  },
+  "il-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "jm-1": {
+    "status": "review",
+    "path": "images/jm-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Jamaica_Blue_Mountain_Coffee_9494.JPG",
+    "author": "Mariordo Mario Roberto Duran Ortiz",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Jamaica Blue Mountain Coffee 9494.JPG",
+    "sha256": "fcc59b459d4c9aabeed1662c318a0fc60edb165ef5416198945ac73f55f809ad",
+    "rejected": []
+  },
+  "jm-2": {
+    "status": "review",
+    "path": "images/jm-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:%E3%82%B8%E3%83%A3%E3%83%9E%E3%82%A4%E3%82%AB%E9%A2%A8BBQ%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%AF%E3%83%81%E3%82%AD%E3%83%B3%E5%BC%81%E5%BD%93%EF%BC%88%E6%9D%B1%E4%BA%AC%E9%A7%85%EF%BC%89.jpg",
+    "author": "くろふね",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "ジャマイカ風BBQジャークチキン弁当（東京駅）.jpg",
+    "sha256": "c56d6b1c6489f56b72aabbfb85a66888791c0b58f42cd4d958c29ebef4e11b1a",
+    "rejected": []
+  },
+  "jm-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "jm-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "jo-1": {
+    "status": "review",
+    "path": "images/jo-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Petra_Jordan_BW_0.jpg",
+    "author": "Berthold Werner",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Petra Jordan BW 0.jpg",
+    "sha256": "b31dc25b0b291dfea990cb99192bb40148ed0cccf70bdf8e08877850139b6411",
+    "rejected": []
+  },
+  "jo-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "jo-3": {
+    "status": "review",
+    "path": "images/jo-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Arabian oryx (oryx leucoryx).jpg",
+    "sha256": "02ba22b27944343dcbb16ec91da580e5b802768daa790dd17e50d2d0a954d0a1",
+    "rejected": []
+  },
+  "jo-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kz-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kz-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kz-3": {
+    "status": "review",
+    "path": "images/kz-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg",
+    "author": "Andrey Giljov",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Saiga antelope at the Stepnoi Sanctuary.jpg",
+    "sha256": "3d16254faba064644a64711ca340dea822b9fa6a2a9297b37f106d4edcdaa6e1",
+    "rejected": []
+  },
+  "kz-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ki-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ki-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ki-3": {
+    "status": "review",
+    "path": "images/ki-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Fregata_magnificens_Islas_Gal%C3%A1pagos.jpg",
+    "author": "macraegi",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Fregata magnificens Islas Galápagos.jpg",
+    "sha256": "bb03ebebd7f0a35c7b16a09f5f81448b6aefd8bfd25a1b08e3dcf7944921afac",
+    "rejected": []
+  },
+  "ki-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kp-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kp-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kp-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kp-4-v21": {
+    "status": "review",
+    "path": "images/kp-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mounts_Myohyang_from_the_Pohyon_Temple.jpg",
+    "author": "Mark Fahey from Sydney, Australia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Mounts Myohyang from the Pohyon Temple.jpg",
+    "sha256": "60e01f9d282789e280aab318d75ce7594c6a88ee3b55bb8e5859b0e95a028511",
+    "rejected": []
+  },
+  "kw-1": {
+    "status": "review",
+    "path": "images/kw-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuwait_Towers_(158990699).jpg",
+    "author": "Em and Ernie from Calgary, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Kuwait Towers (158990699).jpg",
+    "sha256": "f8a429a6ebfe2ae0f5d1f1daf0269bd24928b2952eb0897cfeb45689ea26eee1",
+    "rejected": []
+  },
+  "kw-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kw-3": {
+    "status": "review",
+    "path": "images/jo-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Arabian oryx (oryx leucoryx).jpg",
+    "sha256": "02ba22b27944343dcbb16ec91da580e5b802768daa790dd17e50d2d0a954d0a1",
+    "rejected": []
+  },
+  "kw-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kg-1": {
+    "status": "review",
+    "path": "images/kg-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(43713946455).jpg",
+    "author": "Ninara from Helsinki, Finland",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Issyk-Kul, Kyrgyzstan (43713946455).jpg",
+    "sha256": "4f1b841ad7f399edd1d25652994343ebeb4531c2c81f99a05a4e8a0432ccc59a",
+    "rejected": []
+  },
+  "kg-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kg-3": {
+    "status": "review",
+    "path": "images/af-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Uncia_uncia.jpg",
+    "author": "Bernard Landgraf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Uncia uncia.jpg",
+    "rejected": [],
+    "sha256": "65e072d083cd13333ef714e30d8d8a1697da8b5081425d7b675e3a6f848a5908"
+  },
+  "kg-4-v21": {
+    "status": "review",
+    "path": "images/kg-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sulayman_Mountain,_Osh.jpg",
+    "author": "Adam Harangozó",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Sulayman Mountain, Osh.jpg",
+    "sha256": "be4017726704235573d1e9faf7495bf8fbdd0e4d6fadcfe0ad290c02048cead9",
+    "rejected": []
+  },
+  "la-1": {
+    "status": "review",
+    "path": "images/la-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Praying_bhikkhus_inside_Wat_Mai_Suwannaphumaham_in_Luang_Prabang_Laos.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Praying bhikkhus inside Wat Mai Suwannaphumaham in Luang Prabang Laos.jpg",
+    "sha256": "c63b81fc7f12018dd91842cbb5d4681154729a815099cf71d0f32dc885220af2",
+    "rejected": []
+  },
+  "la-2": {
+    "status": "review",
+    "path": "images/la-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Day_224-_Chicken_Larb_(7947748382).jpg",
+    "author": "Sodanie Chea from Norwalk, Ca, United States",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Day 224- Chicken Larb (7947748382).jpg",
+    "sha256": "5da94a81774d3f3b7a4549cf708901ecded0c362c01ee653630d832ff1c9c081",
+    "rejected": []
+  },
+  "la-3": {
+    "status": "review",
+    "path": "images/th-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg",
+    "author": "Yathin S Krishnappa",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Elephas maximus (Bandipur).jpg",
+    "article": "アジアゾウ",
+    "sha256": "da85404d081cda28eaa95fb5a2013899782fdf7514364a30680595723eac937c",
+    "rejected": []
+  },
+  "la-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lv-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lv-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lv-3": {
+    "status": "review",
+    "path": "images/pt-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Oriental_Stork_2_marugame_kagawa.jpg",
+    "author": "spaceaero2",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Oriental Stork 2 marugame kagawa.jpg",
+    "rejected": [],
+    "sha256": "3ca271145d1937dc9e4112d2860dfbe983d41c3760e612ce2fc61491b3a4bbf9"
+  },
+  "lv-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lb-1": {
+    "status": "review",
+    "path": "images/lb-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pano_Baalbek_1.jpg",
+    "author": "Eusebius",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Pano Baalbek 1.jpg",
+    "sha256": "fbc6692a7473cd307a2a9bb4d20457fb56bef1edcf9fb19d702189183421f20b",
+    "rejected": []
+  },
+  "lb-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lb-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lb-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ls-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ls-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ls-3": {
+    "status": "review",
+    "path": "images/ls-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bearded_Vulture_-_Catalan_Pyrenees_-_Spain_(25098398432).jpg",
+    "author": "Francesco Veronesi from Italy",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Bearded Vulture - Catalan Pyrenees - Spain (25098398432).jpg",
+    "sha256": "ca838f169de6b86407e9299bab4ceb98ca9bd1ca9f588c806cf20cafa6af8634",
+    "rejected": []
+  },
+  "ls-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lr-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lr-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lr-3": {
+    "status": "review",
+    "path": "images/lr-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Zwergflusspferd_-_Pygmy_Hippopotamus_-_Hexaprotodon_liberiensis.jpg",
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Zwergflusspferd - Pygmy Hippopotamus - Hexaprotodon liberiensis.jpg",
+    "sha256": "85d797d12d986ce9944cee57e660b1309588a6fc57bad0b46a5096f1a83f2bcd",
+    "rejected": []
+  },
+  "lr-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ly-1": {
+    "status": "review",
+    "path": "images/ly-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Leptis_libya.jpg",
+    "author": "Abdulfatah Amr",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Leptis libya.jpg",
+    "sha256": "86323a2d32007144a5196ca10254c3c1fb98616464681c4f47f7d83b5a6387a1",
+    "rejected": []
+  },
+  "ly-2": {
+    "status": "review",
+    "path": "images/ly-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bazin.jpg",
+    "author": "Libiya11",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Bazin.jpg",
+    "sha256": "593445579d57569b2345eeeb4b48b7decc3dc8ab46809fe8e166c3da77754dcc",
+    "rejected": []
   }
 }
