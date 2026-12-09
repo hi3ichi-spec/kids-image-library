@@ -4507,5 +4507,739 @@
     "title": "Bazin.jpg",
     "sha256": "593445579d57569b2345eeeb4b48b7decc3dc8ab46809fe8e166c3da77754dcc",
     "rejected": []
+  },
+  "ly-3": {
+    "status": "review",
+    "path": "images/dz-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Peek.jpg",
+    "author": "Anass ERRIHANI",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Fennec Fox Peek.jpg",
+    "rejected": [],
+    "sha256": "771de4ee0110e2a73660b2c923550596c250b83c6079cc73735463cb55aa05bc"
+  },
+  "ly-4-v21": {
+    "status": "review",
+    "path": "images/ly-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ghadames_Old_city_from_the_air.jpg",
+    "author": "Mohamed alazrak",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Ghadames Old city from the air.jpg",
+    "sha256": "131426eba2575c3310c5abb292955297a0a29c20da21d31390d81633f001d22e",
+    "rejected": []
+  },
+  "li-1": {
+    "status": "review",
+    "path": "images/li-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Schlossvaduz.jpg",
+    "author": "Michael Gredenberg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Schlossvaduz.jpg",
+    "sha256": "036b7ea3e37e961f5ea6d4246beaeb515dbe88fa3d778695f793386bcd39e347",
+    "rejected": []
+  },
+  "li-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "li-3": {
+    "status": "review",
+    "path": "images/ad-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:064_Wild_Chamois_Parc_r%C3%A9gional_Chasseral_Photo_by_Giles_Laurent.jpg",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "064 Wild Chamois Parc régional Chasseral Photo by Giles Laurent.jpg",
+    "rejected": [],
+    "sha256": "36c6478b562fe9573ea20795bcb1f21fc73f17e39ffc9a1883ae8890af72f75e"
+  },
+  "li-4-v21": {
+    "status": "review",
+    "path": "images/li-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Gutenberg_tront_%C3%BCber_Balzers_FL_(2018).jpg",
+    "author": "JoachimKohler-HB",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Schloss Gutenberg tront über Balzers FL (2018).jpg",
+    "sha256": "6f113901ae71cc4b1d7beff2ad1512b12c72e63e9c9a3e3169de48c009b87793",
+    "rejected": []
+  },
+  "lt-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lt-2": {
+    "status": "review",
+    "path": "images/lt-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cepelinai-FortoDvaras,Vilnius.jpg",
+    "author": "ayustety",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Cepelinai-FortoDvaras,Vilnius.jpg",
+    "sha256": "81800e0730339271851116d55971bf64c5e97549d285f5dc8dbd9d21a7216ecf",
+    "rejected": []
+  },
+  "lt-3": {
+    "status": "review",
+    "path": "images/pt-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Oriental_Stork_2_marugame_kagawa.jpg",
+    "author": "spaceaero2",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Oriental Stork 2 marugame kagawa.jpg",
+    "rejected": [],
+    "sha256": "3ca271145d1937dc9e4112d2860dfbe983d41c3760e612ce2fc61491b3a4bbf9"
+  },
+  "lt-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lu-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lu-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lu-3": {
+    "status": "review",
+    "path": "images/be-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Fox_at_the_British_Wildlife_Centre,_Newchapel,_Surrey_-_geograph.org.uk_-_2221750.jpg",
+    "author": "Peter Trimming",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Fox at the British Wildlife Centre, Newchapel, Surrey - geograph.org.uk - 2221750.jpg",
+    "rejected": [],
+    "sha256": "2a78b09d532402010000580a2eaceec3befdade6dc2dbee3ac71fd70c4bbceaf"
+  },
+  "lu-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mw-1": {
+    "status": "review",
+    "path": "images/mw-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Canoes_on_Lake_Malawi.jpg",
+    "author": "Yoni Lerner",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Canoes on Lake Malawi.jpg",
+    "sha256": "fdb76fe1a1067d8058b7b2c85ed2d1383f78f8d15f6a3119bbe960512a9d4347",
+    "rejected": []
+  },
+  "mw-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mw-3": {
+    "status": "review",
+    "path": "images/mw-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Freshwater_angelfish_biodome.jpg",
+    "author": "mendel",
+    "license": "CC BY-SA 1.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/1.0",
+    "title": "Freshwater angelfish biodome.jpg",
+    "sha256": "1a0f12acdbe8561b2ece797fd944538f281bbb270dea1c45ae5308f00c0bca86",
+    "rejected": []
+  },
+  "mw-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mv-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mv-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mv-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mv-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ml-1": {
+    "status": "review",
+    "path": "images/ml-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:MaliDjenn%C3%A9Mosqu%C3%A9e.JPG",
+    "author": "BluesyPete",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "MaliDjennéMosquée.JPG",
+    "sha256": "8bd2fa33f6aef29d9fede70d32698bf14c013d349037160a54edb4a2c91074bd",
+    "rejected": []
+  },
+  "ml-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ml-3": {
+    "status": "review",
+    "path": "images/bw-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jpg",
+    "rejected": [],
+    "sha256": "2a2d7787fde52e9feff3e6a8a2a432ddce25e85cf83e34d771edb621f16591d4"
+  },
+  "ml-4-v21": {
+    "status": "review",
+    "path": "images/ml-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Telli_bandiagara.jpg",
+    "author": "J. Drevet",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Telli bandiagara.jpg",
+    "sha256": "54387ca184859d89ceb641b90ae8391e0bc279de5c4612b805e65d2eb1a2b9eb",
+    "rejected": []
+  },
+  "mt-1": {
+    "status": "review",
+    "path": "images/mt-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Hal_Saflieni_Hypogeum_%E2%80%93_Upper_Level.jpg",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Hal Saflieni Hypogeum – Upper Level.jpg",
+    "sha256": "97500d6ffb308e35a3c480d5a37285ab9125d4ded685bee45f1a85d72d27b0f3",
+    "rejected": []
+  },
+  "mt-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mt-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mt-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mh-1": {
+    "status": "review",
+    "path": "images/mh-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bulletin_de_vote_r%C3%A9f%C3%A9rendum_%C3%8Eles_Marshall_2023.png",
+    "author": "https://sudd.ch/ex.php?item=mh012023-zettel.pdf",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Bulletin de vote référendum Îles Marshall 2023.png",
+    "sha256": "617854033df1d9861ed7ce5a650c4cc2ad559105d48189626b63566fb70456a4",
+    "rejected": []
+  },
+  "mh-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mh-3": {
+    "status": "review",
+    "path": "images/mh-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Green sea turtle (Chelonia mydas) Moorea.jpg",
+    "sha256": "d77832fc290ec17c5895893efd1e5aa644eed9f612ab947125d0bc795812ca92",
+    "rejected": []
+  },
+  "mh-4-v21": {
+    "status": "review",
+    "path": "images/mh-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Majuro_main_road.jpg",
+    "author": "mrlins",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Majuro main road.jpg",
+    "sha256": "af45a2d41643ef0f5bbb178dcd65e523b083d1ae63edbad5d908c4da46546bf9",
+    "rejected": []
+  },
+  "mr-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mr-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mr-3": {
+    "status": "review",
+    "path": "images/mr-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Camelcalf-feeding.jpg",
+    "author": "Garrondo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Camelcalf-feeding.jpg",
+    "sha256": "7816a7d70a93e7c4299b406e16a6efbb14f8a1b7d0cd9c49af9a470ff3a350da",
+    "rejected": []
+  },
+  "mr-4-v21": {
+    "status": "review",
+    "path": "images/mr-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:PNBA_43.JPG",
+    "author": "Kokopelado",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "PNBA 43.JPG",
+    "sha256": "80dc42fdc2f5073ac9fc75e9fdeca9561cdb0073ab7e680cd35ea44222e48f6b",
+    "rejected": []
+  },
+  "mu-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mu-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mu-3": {
+    "status": "review",
+    "path": "images/mu-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mauritius_kestrel_(Falco_punctatus).jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Mauritius kestrel (Falco punctatus).jpg",
+    "sha256": "5f52b35fe959d968edc507e42b604411db350cea09a1ed3a401fffc3b73f5594",
+    "rejected": []
+  },
+  "mu-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "fm-1": {
+    "status": "review",
+    "path": "images/fm-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Nan_Madol_ruins_13.jpg",
+    "author": "Uhooep",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Nan Madol ruins 13.jpg",
+    "sha256": "cda0241d7b60490a3d1739c9f0e1d26fee08c47a7a20a8d2a12e2065f632fea4",
+    "rejected": []
+  },
+  "fm-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "fm-3": {
+    "status": "review",
+    "path": "images/fm-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pteropus_conspicillatus.jpg",
+    "author": "Mnolf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Pteropus conspicillatus.jpg",
+    "sha256": "7dd587841f76e509b8162401a36c8d1a51fb9e09a67f86810cf7ff6fb32abd53",
+    "rejected": []
+  },
+  "fm-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "md-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "md-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "md-3": {
+    "status": "review",
+    "path": "images/pt-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Oriental_Stork_2_marugame_kagawa.jpg",
+    "author": "spaceaero2",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Oriental Stork 2 marugame kagawa.jpg",
+    "rejected": [],
+    "sha256": "3ca271145d1937dc9e4112d2860dfbe983d41c3760e612ce2fc61491b3a4bbf9"
+  },
+  "md-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mc-1": {
+    "status": "review",
+    "path": "images/mc-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Palais_princier_de_Monaco_f%C3%A9vrier_2022.jpg",
+    "author": "Ismael zniber",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "Palais princier de Monaco février 2022.jpg",
+    "sha256": "d653cbd593b10213e6a79d984008e21ff61a803849cb9b5cd06df01eb35b039e",
+    "rejected": []
+  },
+  "mc-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mc-3": {
+    "status": "review",
+    "path": "images/mc-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Faucon_pelerin_7_mai.jpg",
+    "author": "Georges Lignier (georges.lignier@wanadoo.fr)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Faucon pelerin 7 mai.jpg",
+    "sha256": "d3566257ca9747eba9770bb4b49532ead4677993b35a6eee9320c911cc223a94",
+    "rejected": []
+  },
+  "mc-4-v21": {
+    "status": "review",
+    "path": "images/mc-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Monaco_Oceanographic_Museum_01.jpg",
+    "author": "Spike",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Monaco Oceanographic Museum 01.jpg",
+    "sha256": "01a4a0bb9925a20456e7f8e3da1bb888ecd0849430b33c3de1d4a94b16ffc845",
+    "rejected": []
+  },
+  "me-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "me-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "me-3": {
+    "status": "review",
+    "path": "images/sn-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pelikan_Walvis_Bay.jpg",
+    "author": "Rui Ornelas from Lisboa, Portugal",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Pelikan Walvis Bay.jpg",
+    "rejected": [],
+    "sha256": "e4196413625d00119114bdcec139130827dab61afe3b9f24c66066b6fc9a5b09"
+  },
+  "me-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mz-1": {
+    "status": "review",
+    "path": "images/mz-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mozambique_-_traditional_sailboat.jpg",
+    "author": "Steve Evans from Bangalore, India",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Mozambique - traditional sailboat.jpg",
+    "sha256": "4ae2f612e47116a10d997b81987c09a99b420229fa6b3820808745a76d4676c8",
+    "rejected": []
+  },
+  "mz-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mz-3": {
+    "status": "review",
+    "path": "images/bh-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg",
+    "author": "Julien Willem",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Dugong Marsa Alam.jpg",
+    "rejected": [],
+    "sha256": "ecb813009f915c9310c3b7b7688598d9b84aa47a88fded2564d26c54bb0e1a0b"
+  },
+  "mz-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mm-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mm-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mm-3": {
+    "status": "review",
+    "path": "images/mm-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Geochelone_platynota_-Toronto_Zoo,_Ontario,_Canada-8a.jpg",
+    "author": "Kevin Ho",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Geochelone platynota -Toronto Zoo, Ontario, Canada-8a.jpg",
+    "sha256": "8790dc6f29d47e8cb417d9bd7214f98a943e2d4a6976285e0f55bec236d9a5e7",
+    "rejected": []
+  },
+  "mm-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "na-1": {
+    "status": "review",
+    "path": "images/na-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Puesta_de_sol,_desierto_de_Namib,_Namibia,_2018-08-05,_DD_84-90_PAN.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Puesta de sol, desierto de Namib, Namibia, 2018-08-05, DD 84-90 PAN.jpg",
+    "sha256": "d005883066d0d09b6929ed1612076b8e8fd27ea4f42c17fe574074dce10f2fbf",
+    "rejected": []
+  },
+  "na-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "na-3": {
+    "status": "review",
+    "path": "images/na-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Oryx_gazella_(Okevi).jpg",
+    "author": "\nHans Hillewaert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Oryx gazella (Okevi).jpg",
+    "sha256": "fe584dc1c6928a2399ade8cdef4ce4e005cdbc9e5eb7ff49e5348b7759386632",
+    "rejected": []
+  },
+  "na-4-v21": {
+    "status": "review",
+    "path": "images/na-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:054e_Dead_camel_thorn_tree_in_Deadvlei_Photo_by_Giles_Laurent.jpg",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "054e Dead camel thorn tree in Deadvlei Photo by Giles Laurent.jpg",
+    "sha256": "e7c54b3a8627e08dffd69168328aa052deb57f83f043c099a4cacd9aff09d1ab",
+    "rejected": []
+  },
+  "nr-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "nr-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "nr-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "nr-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ni-1": {
+    "status": "review",
+    "path": "images/ni-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ometepe_banner.jpg",
+    "author": "Ometepe_360.jpg: Mat Honan from San Francisco, CA, USA\nderivative work: Lkcl it",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Ometepe banner.jpg",
+    "sha256": "4ebbe07609fb7d95cdcb58aa16bbe2042462e4501ebb50f1df80d08206dc0e0a",
+    "rejected": []
+  },
+  "ni-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ni-3": {
+    "status": "review",
+    "path": "images/br-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:On%C3%A7a-pintada-PE_Encontro_das_%C3%81guas-Thiagomarcelcampi(001).jpg",
+    "author": "Thiagomarcelcampi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Onça-pintada-PE Encontro das Águas-Thiagomarcelcampi(001).jpg",
+    "rejected": [],
+    "sha256": "9610ddf98bffa102e881c7f7b5d6cef9ea71c5d2694564dc1b29c55d28c911bb"
+  },
+  "ni-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ne-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ne-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ne-3": {
+    "status": "review",
+    "path": "images/ne-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Gazella_dama_mhorr_2.jpg",
+    "author": "Ltshears",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Gazella dama mhorr 2.jpg",
+    "sha256": "92c580b283933adecd4206342baf876b7ef587b684d3de34c101289bc3eab964",
+    "rejected": []
+  },
+  "ne-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ng-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ng-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ng-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ng-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mk-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mk-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mk-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "mk-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "om-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "om-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "om-3": {
+    "status": "review",
+    "path": "images/jo-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Arabian oryx (oryx leucoryx).jpg",
+    "sha256": "02ba22b27944343dcbb16ec91da580e5b802768daa790dd17e50d2d0a954d0a1",
+    "rejected": []
+  },
+  "om-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "pk-1": {
+    "status": "review",
+    "path": "images/pk-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro_complex_entrance_gate.JPG",
+    "author": "Saqib Qayyum",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Mohenjo-daro complex entrance gate.JPG",
+    "sha256": "b6185ac9af432e1113f28910db9e7c35d3f428d7de601bf6c7c7d0f6d00af0d8",
+    "rejected": []
+  },
+  "pk-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "pk-3": {
+    "status": "review",
+    "path": "images/pk-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Markhor_Schraubenziege_Capra_falconeri_Zoo_Augsburg-02.jpg",
+    "author": "Rufus46",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Markhor Schraubenziege Capra falconeri Zoo Augsburg-02.jpg",
+    "sha256": "a39051f1989c9e31c90557f6ed7a751d0ec91e692aecdf39ade65bbfb2b273e4",
+    "rejected": []
+  },
+  "pk-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "pw-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "pw-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
   }
 }
