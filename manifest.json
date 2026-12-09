@@ -5249,7 +5249,7 @@
     "rejected": []
   },
   "pw-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/bh-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg",
     "author": "Julien Willem",
@@ -5260,7 +5260,7 @@
     "sha256": "ecb813009f915c9310c3b7b7688598d9b84aa47a88fded2564d26c54bb0e1a0b"
   },
   "pw-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/pw-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Jellyfish_Lake_aerial_(March_2008).jpg",
     "author": "Lukas from Munich, Germany",
@@ -5301,7 +5301,7 @@
     "rejected": []
   },
   "pg-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/pg-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Paradisaea_apoda_-Bali_Bird_Park-6.jpg",
     "author": "Andrea Lawardi",
@@ -5327,7 +5327,7 @@
     "rejected": []
   },
   "py-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/py-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Myresluger2.jpg",
     "author": "Malene Thyssen",
@@ -5343,7 +5343,7 @@
     "rejected": []
   },
   "pl-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/pl-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Wawel_-_Senator_Tower.jpg",
     "author": "Ingo Mehling",
@@ -5359,7 +5359,7 @@
     "rejected": []
   },
   "pl-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/by-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Bia%C5%82owieza.jpg",
     "author": "Charles J. Sharp",
@@ -5370,7 +5370,7 @@
     "sha256": "2ef9524cc51e420cf2ec83fe704df6e0490aa5b9d115021066c3771f5f0126a5"
   },
   "pl-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/pl-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine_elevator.jpg",
     "author": "Steven Lek",
@@ -5391,7 +5391,7 @@
     "rejected": []
   },
   "qa-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/bh-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg",
     "author": "Julien Willem",
@@ -5412,7 +5412,7 @@
     "rejected": []
   },
   "ro-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ro-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sarmale_with_polenta_and_sour_cream.jpg",
     "author": "Alucard 7.33",
@@ -5423,7 +5423,7 @@
     "rejected": []
   },
   "ro-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ro-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg",
     "author": "Robert F. Tobler",
@@ -5439,7 +5439,7 @@
     "rejected": []
   },
   "ru-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ru-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B5%D1%81%D1%82%D0%B8%D0%B2%D0%B0%D0%BB%D1%8C_%22%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C%22.jpg",
     "author": "Liveclassics",
@@ -5450,7 +5450,7 @@
     "rejected": []
   },
   "ru-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ru-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hurgada_russian_pelmeni.jpg",
     "author": "Sergey Tchernyakov",
@@ -5461,7 +5461,7 @@
     "rejected": []
   },
   "ru-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ru-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:P.t.altaica_Tomak_Male.jpg",
     "author": "Appaloosa",
@@ -5477,7 +5477,7 @@
     "rejected": []
   },
   "rw-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rw-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Rwandan_children_at_Volcans_National_Park.jpg",
     "author": "Credit: by Sarel Kromer.",
@@ -5493,7 +5493,7 @@
     "rejected": []
   },
   "rw-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rw-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Gorillas_in_Uganda-1,_by_Fiver_L%C3%B6cker.jpg",
     "author": "Fiver Löcker from Wellington, New Zealand",
@@ -5504,7 +5504,7 @@
     "rejected": []
   },
   "rw-4": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rw-4.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kwita_Izina_Salima.jpg",
     "author": "Camilopiz",
@@ -5585,7 +5585,7 @@
     "rejected": []
   },
   "ws-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/fm-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Pteropus_conspicillatus.jpg",
     "author": "Mnolf",
@@ -5611,7 +5611,7 @@
     "rejected": []
   },
   "sm-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/be-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Fox_at_the_British_Wildlife_Centre,_Newchapel,_Surrey_-_geograph.org.uk_-_2221750.jpg",
     "author": "Peter Trimming",
@@ -5657,7 +5657,7 @@
     "rejected": []
   },
   "sa-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/jo-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
     "author": "Charles J. Sharp",
@@ -5683,7 +5683,7 @@
     "rejected": []
   },
   "rs-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/it-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
     "author": "User:Mas3cf",
@@ -5699,7 +5699,7 @@
     "rejected": []
   },
   "sc-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sc-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Seychelles%E2%80%99_Aldabra_banded_snail_-_Rhachistia_aldabrae_-_Photo_by_Catherina_Onezia_-_Seychelles_Islands_Foundation.jpg",
     "author": "Photo by Catherina Onezia/Seychelles Islands Foundation",
@@ -5715,7 +5715,7 @@
     "rejected": []
   },
   "sc-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sc-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Seychellen-Riesenschildkroete_Aldabrachelys_gigantea_Tierpark_Hellabrunn-6.jpg",
     "author": "Rufus46",
@@ -5741,7 +5741,7 @@
     "rejected": []
   },
   "sl-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gn-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
     "author": "Giles Laurent",
@@ -5766,7 +5766,7 @@
     "reason": "'query'"
   },
   "sk-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ad-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:064_Wild_Chamois_Parc_r%C3%A9gional_Chasseral_Photo_by_Giles_Laurent.jpg",
     "author": "Giles Laurent",
@@ -5792,7 +5792,7 @@
     "rejected": []
   },
   "si-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/si-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:P_anguinus-head.jpg",
     "author": "Arne Hodalič",
@@ -5818,7 +5818,7 @@
     "rejected": []
   },
   "sb-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/fm-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Pteropus_conspicillatus.jpg",
     "author": "Mnolf",
@@ -5844,7 +5844,7 @@
     "rejected": []
   },
   "so-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/so-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Madoqua_kirkii_-_male_(Namutoni).jpg",
     "author": "Yathin S Krishnappa",
@@ -5880,7 +5880,7 @@
     "rejected": []
   },
   "lk-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/lk-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sigiriya.jpg",
     "author": "Bernard Gagnon",
@@ -5891,7 +5891,7 @@
     "rejected": []
   },
   "lk-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/lk-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sri_Lankan_breakfast_by_String_hoppers.jpg",
     "author": "Honeplus",
@@ -5917,7 +5917,7 @@
     "rejected": []
   },
   "sd-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sd-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Slussen_Stan_May_2015.jpg",
     "author": "Arild Vågen",
