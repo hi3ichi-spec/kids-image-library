@@ -3772,7 +3772,7 @@
     "rejected": []
   },
   "gt-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gt-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tikal_mayan_ruins_2009.jpg",
     "author": "chensiyuan",
@@ -3788,7 +3788,7 @@
     "rejected": []
   },
   "gt-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gt-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Pharomachrus_mocinno_189344785.jpg",
     "author": "Ariannis Pitti",
@@ -3814,7 +3814,7 @@
     "rejected": []
   },
   "gn-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gn-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
     "author": "Giles Laurent",
@@ -3830,7 +3830,7 @@
     "rejected": []
   },
   "gw-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gw-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mahindra_Gambia_tractor,_Bijagos_Archipelago,_Guinea-Bissau.jpg",
     "author": "Adrian Turner",
@@ -3846,7 +3846,7 @@
     "rejected": []
   },
   "gw-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/gw-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg",
     "author": "Bernard DUPONT from FRANCE",
@@ -3854,7 +3854,9 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Hippo (Hippopotamus amphibius) (16485955207).jpg",
     "sha256": "8f4d63bbd089415c4fe967918d56b25cadfe42daca57c75db211e1175de9ddc3",
-    "rejected": []
+    "rejected": [
+      "Hippo (Hippopotamus amphibius) (16485955207).jpg"
+    ]
   },
   "gw-4": {
     "status": "missing",
@@ -3882,7 +3884,7 @@
     "rejected": []
   },
   "ht-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ht-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Citadelle_Laferri%C3%A8re_guns_2.jpg",
     "author": "Rémi Kaupp",
@@ -3893,7 +3895,7 @@
     "rejected": []
   },
   "ht-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ht-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Griot_ha%C3%AFtien_(42675563925).jpg",
     "author": "Lëa-Kim Châteauneuf",
@@ -3909,7 +3911,7 @@
     "rejected": []
   },
   "ht-4": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ht-4.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Rehearsal_of_a_choreography_at_CEDVIG_for_the_Haitian_carnival_2020.jpg",
     "author": "Erwin509",
@@ -3920,7 +3922,7 @@
     "rejected": []
   },
   "hn-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/hn-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ruinas_de_Cop%C3%A1n,_Honduras_1980_01.jpg",
     "author": "Infrogmation",
@@ -3936,7 +3938,7 @@
     "rejected": []
   },
   "hn-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/hn-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Anodorhynchus_hyacinthinus_-Mato_Grosso_-Brazil-8b.jpg",
     "author": "Nori Almeida",
@@ -3952,7 +3954,7 @@
     "rejected": []
   },
   "hu-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/hu-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Walls_and_Railings_-_Castle_Hill_-_Buda_Side_-_Budapest_-_Hungary.jpg",
     "author": "Adam Jones, Ph.D.",
@@ -3963,7 +3965,7 @@
     "rejected": []
   },
   "hu-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/hu-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Caultron_with_goulash_at_Tripod_near_Kouty,_T%C5%99eb%C3%AD%C4%8D_District.jpg",
     "author": "Jiří Sedláček",
@@ -3984,7 +3986,7 @@
     "rejected": []
   },
   "ir-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ir-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Takht_e_Jamshid_01.jpg",
     "author": "Ahmad Masoominezhad",
@@ -4010,7 +4012,7 @@
     "rejected": []
   },
   "iq-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/iq-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Street_in_Babylon.jpg",
     "author": "Osama Sarm",
@@ -4021,7 +4023,7 @@
     "rejected": []
   },
   "iq-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/iq-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Masgouf.jpg",
     "author": "Hill93",
@@ -4042,7 +4044,7 @@
     "rejected": []
   },
   "ie-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ie-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ireland_cliffs_of_moher3_Pumbaa80.jpg",
     "author": "Photograph Tobias Helfrich, March 27th, 2004. Modified by Pumbaa, 09:09, 7 April 2006 (UTC)",
@@ -4053,7 +4055,7 @@
     "rejected": []
   },
   "ie-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ie-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Irish_stew.jpg",
     "author": "charles Haynes",
@@ -4064,18 +4066,20 @@
     "rejected": []
   },
   "ie-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/is-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
     "author": "Charles J. Sharp",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Puffin (Fratercula arctica).jpg",
-    "rejected": [],
+    "rejected": [
+      "Puffin (Fratercula arctica).jpg"
+    ],
     "sha256": "ad176385eda7fb59a86bf4e6fdbaea01b14370b778365650e5be99512ded8ee2"
   },
   "ie-4": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ie-4.webp",
     "source": "https://commons.wikimedia.org/wiki/File:St._Patricks_Tokyo_Tower_(424134873).jpg",
     "author": "Yamaguchi Yoshiaki from Japan",
@@ -4086,7 +4090,7 @@
     "rejected": []
   },
   "il-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/il-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Israel-2013-Aerial_21-Masada.jpg",
     "author": "Godot13",
@@ -4102,7 +4106,7 @@
     "rejected": []
   },
   "il-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/er-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Israel._Nubian_ibex_(15625972648).jpg",
     "author": "Greg Schechter from San Francisco, USA",
@@ -4110,7 +4114,9 @@
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "title": "Israel. Nubian ibex (15625972648).jpg",
     "sha256": "763d580596e666bc3a9693a53d7f73f269480c1258d5f61122d8207560f0575e",
-    "rejected": []
+    "rejected": [
+      "Israel. Nubian ibex (15625972648).jpg"
+    ]
   },
   "il-4": {
     "status": "missing",
@@ -4118,7 +4124,7 @@
     "rejected": []
   },
   "jm-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/jm-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Jamaica_Blue_Mountain_Coffee_9494.JPG",
     "author": "Mariordo Mario Roberto Duran Ortiz",
@@ -4129,7 +4135,7 @@
     "rejected": []
   },
   "jm-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/jm-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E3%82%B8%E3%83%A3%E3%83%9E%E3%82%A4%E3%82%AB%E9%A2%A8BBQ%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%AF%E3%83%81%E3%82%AD%E3%83%B3%E5%BC%81%E5%BD%93%EF%BC%88%E6%9D%B1%E4%BA%AC%E9%A7%85%EF%BC%89.jpg",
     "author": "くろふね",
@@ -4150,7 +4156,7 @@
     "rejected": []
   },
   "jo-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/jo-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Petra_Jordan_BW_0.jpg",
     "author": "Berthold Werner",
@@ -4166,7 +4172,7 @@
     "rejected": []
   },
   "jo-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/jo-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
     "author": "Charles J. Sharp",
@@ -4192,7 +4198,7 @@
     "rejected": []
   },
   "kz-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/kz-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg",
     "author": "Andrey Giljov",
@@ -4218,7 +4224,7 @@
     "rejected": []
   },
   "ki-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ki-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Fregata_magnificens_Islas_Gal%C3%A1pagos.jpg",
     "author": "macraegi",
@@ -4249,7 +4255,7 @@
     "rejected": []
   },
   "kp-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/kp-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mounts_Myohyang_from_the_Pohyon_Temple.jpg",
     "author": "Mark Fahey from Sydney, Australia",
@@ -4260,7 +4266,7 @@
     "rejected": []
   },
   "kw-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/kw-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kuwait_Towers_(158990699).jpg",
     "author": "Em and Ernie from Calgary, Canada",
@@ -4276,7 +4282,7 @@
     "rejected": []
   },
   "kw-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/jo-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
     "author": "Charles J. Sharp",
@@ -4284,7 +4290,9 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Arabian oryx (oryx leucoryx).jpg",
     "sha256": "02ba22b27944343dcbb16ec91da580e5b802768daa790dd17e50d2d0a954d0a1",
-    "rejected": []
+    "rejected": [
+      "Arabian oryx (oryx leucoryx).jpg"
+    ]
   },
   "kw-4-v21": {
     "status": "missing",
@@ -4292,7 +4300,7 @@
     "rejected": []
   },
   "kg-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/kg-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(43713946455).jpg",
     "author": "Ninara from Helsinki, Finland",
@@ -4308,18 +4316,20 @@
     "rejected": []
   },
   "kg-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/af-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Uncia_uncia.jpg",
     "author": "Bernard Landgraf",
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Uncia uncia.jpg",
-    "rejected": [],
+    "rejected": [
+      "Uncia uncia.jpg"
+    ],
     "sha256": "65e072d083cd13333ef714e30d8d8a1697da8b5081425d7b675e3a6f848a5908"
   },
   "kg-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/kg-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sulayman_Mountain,_Osh.jpg",
     "author": "Adam Harangozó",
@@ -4330,7 +4340,7 @@
     "rejected": []
   },
   "la-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/la-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Praying_bhikkhus_inside_Wat_Mai_Suwannaphumaham_in_Luang_Prabang_Laos.jpg",
     "author": "Basile Morin",
@@ -4341,7 +4351,7 @@
     "rejected": []
   },
   "la-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/la-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Day_224-_Chicken_Larb_(7947748382).jpg",
     "author": "Sodanie Chea from Norwalk, Ca, United States",
@@ -4352,7 +4362,7 @@
     "rejected": []
   },
   "la-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/th-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg",
     "author": "Yathin S Krishnappa",
@@ -4361,7 +4371,9 @@
     "title": "Elephas maximus (Bandipur).jpg",
     "article": "アジアゾウ",
     "sha256": "da85404d081cda28eaa95fb5a2013899782fdf7514364a30680595723eac937c",
-    "rejected": []
+    "rejected": [
+      "Elephas maximus (Bandipur).jpg"
+    ]
   },
   "la-4": {
     "status": "missing",
@@ -4379,14 +4391,16 @@
     "rejected": []
   },
   "lv-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/pt-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Oriental_Stork_2_marugame_kagawa.jpg",
     "author": "spaceaero2",
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "title": "Oriental Stork 2 marugame kagawa.jpg",
-    "rejected": [],
+    "rejected": [
+      "Oriental Stork 2 marugame kagawa.jpg"
+    ],
     "sha256": "3ca271145d1937dc9e4112d2860dfbe983d41c3760e612ce2fc61491b3a4bbf9"
   },
   "lv-4": {
@@ -4395,7 +4409,7 @@
     "rejected": []
   },
   "lb-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/lb-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Pano_Baalbek_1.jpg",
     "author": "Eusebius",
@@ -4431,7 +4445,7 @@
     "rejected": []
   },
   "ls-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ls-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Bearded_Vulture_-_Catalan_Pyrenees_-_Spain_(25098398432).jpg",
     "author": "Francesco Veronesi from Italy",
@@ -4457,7 +4471,7 @@
     "rejected": []
   },
   "lr-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/lr-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Zwergflusspferd_-_Pygmy_Hippopotamus_-_Hexaprotodon_liberiensis.jpg",
     "author": "Raimond Spekking",
@@ -4473,7 +4487,7 @@
     "rejected": []
   },
   "ly-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ly-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Leptis_libya.jpg",
     "author": "Abdulfatah Amr",
@@ -4484,7 +4498,7 @@
     "rejected": []
   },
   "ly-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ly-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Bazin.jpg",
     "author": "Libiya11",
