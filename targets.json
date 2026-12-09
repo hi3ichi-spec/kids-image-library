@@ -7078,5 +7078,185 @@
     "name": "マリアナスネイルフィッシュ",
     "category": "marine-life",
     "country": "世界"
+  },
+  {
+    "id": "sekai-event-jp",
+    "local_id": "sekai-event-jp",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "桜島 噴火",
+    "category": "landmark",
+    "country": "日本"
+  },
+  {
+    "id": "sekai-event-th",
+    "local_id": "sekai-event-th",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "ソンクラーン 水かけ祭り",
+    "category": "festival",
+    "country": "タイ"
+  },
+  {
+    "id": "sekai-event-in",
+    "local_id": "sekai-event-in",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "ホーリー祭",
+    "category": "festival",
+    "country": "インド"
+  },
+  {
+    "id": "sekai-event-eg",
+    "local_id": "sekai-event-eg",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "ギザのピラミッド",
+    "category": "landmark",
+    "country": "エジプト"
+  },
+  {
+    "id": "sekai-event-ke",
+    "local_id": "sekai-event-ke",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "ヌーの大移動 マサイマラ",
+    "category": "animal",
+    "country": "ケニア"
+  },
+  {
+    "id": "sekai-event-ca",
+    "local_id": "sekai-event-ca",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "メープルシロップ 樹液採取",
+    "category": "landmark",
+    "country": "カナダ"
+  },
+  {
+    "id": "sekai-event-mx",
+    "local_id": "sekai-event-mx",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "死者の日 メキシコ",
+    "category": "festival",
+    "country": "メキシコ"
+  },
+  {
+    "id": "sekai-event-br",
+    "local_id": "sekai-event-br",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "リオのカーニバル",
+    "category": "festival",
+    "country": "ブラジル"
+  },
+  {
+    "id": "sekai-event-au",
+    "local_id": "sekai-event-au",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "グレートバリアリーフ サンゴ礁",
+    "category": "landmark",
+    "country": "オーストラリア"
+  },
+  {
+    "id": "sekai-event-nz",
+    "local_id": "sekai-event-nz",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "ロトルア 間欠泉",
+    "category": "landmark",
+    "country": "ニュージーランド"
+  },
+  {
+    "id": "sekai-event-id",
+    "local_id": "sekai-event-id",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "インドネシア 火山",
+    "category": "landmark",
+    "country": "インドネシア"
+  },
+  {
+    "id": "sekai-event-mg",
+    "local_id": "sekai-event-mg",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "マダガスカル キツネザル",
+    "category": "animal",
+    "country": "マダガスカル"
+  },
+  {
+    "id": "sekai-event-es",
+    "local_id": "sekai-event-es",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "ラ・トマティーナ",
+    "category": "festival",
+    "country": "スペイン"
+  },
+  {
+    "id": "sekai-event-mn",
+    "local_id": "sekai-event-mn",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "ナーダム",
+    "category": "festival",
+    "country": "モンゴル"
+  },
+  {
+    "id": "sekai-event-cl",
+    "local_id": "sekai-event-cl",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "アタカマ砂漠 星空",
+    "category": "landmark",
+    "country": "チリ"
+  },
+  {
+    "id": "sekai-event-is",
+    "local_id": "sekai-event-is",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "アイスランド オーロラ",
+    "category": "landmark",
+    "country": "アイスランド"
+  },
+  {
+    "id": "sekai-event-no",
+    "local_id": "sekai-event-no",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "ノルウェー 白夜",
+    "category": "landmark",
+    "country": "ノルウェー"
+  },
+  {
+    "id": "sekai-event-bo",
+    "local_id": "sekai-event-bo",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "ウユニ塩湖 雨季 水鏡",
+    "category": "landmark",
+    "country": "ボリビア"
+  },
+  {
+    "id": "sekai-event-fi",
+    "local_id": "sekai-event-fi",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "サンタクロース村 ロヴァニエミ",
+    "category": "landmark",
+    "country": "フィンランド"
+  },
+  {
+    "id": "sekai-event-tz",
+    "local_id": "sekai-event-tz",
+    "app_id": "world",
+    "app_name": "世界一周大冒険",
+    "name": "キリマンジャロ 氷河",
+    "category": "landmark",
+    "country": "タンザニア"
   }
 ]
