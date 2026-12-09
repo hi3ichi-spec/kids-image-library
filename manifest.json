@@ -5247,5 +5247,684 @@
     "status": "missing",
     "reason": "no suitable candidate",
     "rejected": []
+  },
+  "pw-3": {
+    "status": "review",
+    "path": "images/bh-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg",
+    "author": "Julien Willem",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Dugong Marsa Alam.jpg",
+    "rejected": [],
+    "sha256": "ecb813009f915c9310c3b7b7688598d9b84aa47a88fded2564d26c54bb0e1a0b"
+  },
+  "pw-4-v21": {
+    "status": "review",
+    "path": "images/pw-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Jellyfish_Lake_aerial_(March_2008).jpg",
+    "author": "Lukas from Munich, Germany",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Jellyfish Lake aerial (March 2008).jpg",
+    "sha256": "9fa0e8302cebd2b59db72f6c3adc00c4155ae683f9c800a470bb18ba382c0215",
+    "rejected": []
+  },
+  "ps-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ps-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ps-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ps-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "pg-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "pg-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "pg-3": {
+    "status": "review",
+    "path": "images/pg-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Paradisaea_apoda_-Bali_Bird_Park-6.jpg",
+    "author": "Andrea Lawardi",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Paradisaea apoda -Bali Bird Park-6.jpg",
+    "sha256": "66dfdb37d948a9c8c8803591aaf7bcaa958f754fe081bbd8d9c3d4f3ffb59212",
+    "rejected": []
+  },
+  "pg-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "py-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "py-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "py-3": {
+    "status": "review",
+    "path": "images/py-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Myresluger2.jpg",
+    "author": "Malene Thyssen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Myresluger2.jpg",
+    "sha256": "3dc3a9b7e5228ef222036b5aeb14e8cf71bae343dcca42a01e0424a508689cd3",
+    "rejected": []
+  },
+  "py-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "pl-1": {
+    "status": "review",
+    "path": "images/pl-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Wawel_-_Senator_Tower.jpg",
+    "author": "Ingo Mehling",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Wawel - Senator Tower.jpg",
+    "sha256": "1ed92f79787eaeba7a47d5b00587efdbe84b3c38528f3b5eb9fc01f03a03af74",
+    "rejected": []
+  },
+  "pl-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "pl-3": {
+    "status": "review",
+    "path": "images/by-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Bia%C5%82owieza.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "European bison (Bison bonasus) male Białowieza.jpg",
+    "rejected": [],
+    "sha256": "2ef9524cc51e420cf2ec83fe704df6e0490aa5b9d115021066c3771f5f0126a5"
+  },
+  "pl-4-v21": {
+    "status": "review",
+    "path": "images/pl-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Wieliczka_salt_mine_elevator.jpg",
+    "author": "Steven Lek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Wieliczka salt mine elevator.jpg",
+    "sha256": "211319fbc768b4661e6723ba07562f1d4b3829887f2b98913389b839b8508275",
+    "rejected": []
+  },
+  "qa-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "qa-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "qa-3": {
+    "status": "review",
+    "path": "images/bh-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg",
+    "author": "Julien Willem",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Dugong Marsa Alam.jpg",
+    "rejected": [],
+    "sha256": "ecb813009f915c9310c3b7b7688598d9b84aa47a88fded2564d26c54bb0e1a0b"
+  },
+  "qa-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ro-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ro-2": {
+    "status": "review",
+    "path": "images/ro-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sarmale_with_polenta_and_sour_cream.jpg",
+    "author": "Alucard 7.33",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Sarmale with polenta and sour cream.jpg",
+    "sha256": "9d0a2f1230e61c8f2a9f887088526ee6786d0813c9a4240a34b4c0c8e6e6dd8d",
+    "rejected": []
+  },
+  "ro-3": {
+    "status": "review",
+    "path": "images/ro-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg",
+    "author": "Robert F. Tobler",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg",
+    "sha256": "1f9bccfe910b132ecd925125d8089cf3dfeccc970c79cc5d25e6a82b3be39914",
+    "rejected": []
+  },
+  "ro-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ru-1": {
+    "status": "review",
+    "path": "images/ru-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B5%D1%81%D1%82%D0%B8%D0%B2%D0%B0%D0%BB%D1%8C_%22%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C%22.jpg",
+    "author": "Liveclassics",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Фестиваль \"Красная площадь\".jpg",
+    "sha256": "3cf98ab94bb94ec56ffa0d99e9f3e438b280b6dfd715d89bd8a582a408fada58",
+    "rejected": []
+  },
+  "ru-2": {
+    "status": "review",
+    "path": "images/ru-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Hurgada_russian_pelmeni.jpg",
+    "author": "Sergey Tchernyakov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Hurgada russian pelmeni.jpg",
+    "sha256": "c704847e4414032a68e4379a956b469806ca8aaea2df8e2be3aef7640036f1de",
+    "rejected": []
+  },
+  "ru-3": {
+    "status": "review",
+    "path": "images/ru-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:P.t.altaica_Tomak_Male.jpg",
+    "author": "Appaloosa",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "P.t.altaica Tomak Male.jpg",
+    "sha256": "3b2803cabf7c67a7c9063ceeffd73b3deae0dee12f30b740a6067bd29b921218",
+    "rejected": []
+  },
+  "ru-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "rw-1": {
+    "status": "review",
+    "path": "images/rw-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Rwandan_children_at_Volcans_National_Park.jpg",
+    "author": "Credit: by Sarel Kromer.",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Rwandan children at Volcans National Park.jpg",
+    "sha256": "7e68b06c45cd2b9287d56784acec67a8bd201468eea4740bce46f94aca58eb0c",
+    "rejected": []
+  },
+  "rw-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "rw-3": {
+    "status": "review",
+    "path": "images/rw-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Gorillas_in_Uganda-1,_by_Fiver_L%C3%B6cker.jpg",
+    "author": "Fiver Löcker from Wellington, New Zealand",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Gorillas in Uganda-1, by Fiver Löcker.jpg",
+    "sha256": "f2629b707d64b5b0cf764d43253a2aa50248e73047bad644460dfed22e5301fd",
+    "rejected": []
+  },
+  "rw-4": {
+    "status": "review",
+    "path": "images/rw-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kwita_Izina_Salima.jpg",
+    "author": "Camilopiz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Kwita Izina Salima.jpg",
+    "sha256": "10fbd2208f96547649c192908cb0969a90b5cb518c93e36ef706d540b992f9b2",
+    "rejected": []
+  },
+  "kn-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kn-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kn-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "kn-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lc-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lc-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lc-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lc-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "vc-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "vc-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "vc-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "vc-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ws-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ws-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ws-3": {
+    "status": "review",
+    "path": "images/fm-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pteropus_conspicillatus.jpg",
+    "author": "Mnolf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Pteropus conspicillatus.jpg",
+    "sha256": "7dd587841f76e509b8162401a36c8d1a51fb9e09a67f86810cf7ff6fb32abd53",
+    "rejected": []
+  },
+  "ws-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sm-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sm-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sm-3": {
+    "status": "review",
+    "path": "images/be-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Fox_at_the_British_Wildlife_Centre,_Newchapel,_Surrey_-_geograph.org.uk_-_2221750.jpg",
+    "author": "Peter Trimming",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Fox at the British Wildlife Centre, Newchapel, Surrey - geograph.org.uk - 2221750.jpg",
+    "rejected": [],
+    "sha256": "2a78b09d532402010000580a2eaceec3befdade6dc2dbee3ac71fd70c4bbceaf"
+  },
+  "sm-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "st-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "st-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "st-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "st-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sa-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sa-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sa-3": {
+    "status": "review",
+    "path": "images/jo-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Arabian oryx (oryx leucoryx).jpg",
+    "sha256": "02ba22b27944343dcbb16ec91da580e5b802768daa790dd17e50d2d0a954d0a1",
+    "rejected": []
+  },
+  "sa-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "rs-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "rs-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "rs-3": {
+    "status": "review",
+    "path": "images/it-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
+    "author": "User:Mas3cf",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Eurasian wolf 2.jpg",
+    "rejected": [],
+    "sha256": "699bb348f973a6efd22a188883a6421cdabd45fe19c10e89115d2d1b5902785b"
+  },
+  "rs-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sc-1": {
+    "status": "review",
+    "path": "images/sc-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Seychelles%E2%80%99_Aldabra_banded_snail_-_Rhachistia_aldabrae_-_Photo_by_Catherina_Onezia_-_Seychelles_Islands_Foundation.jpg",
+    "author": "Photo by Catherina Onezia/Seychelles Islands Foundation",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "Seychelles’ Aldabra banded snail - Rhachistia aldabrae - Photo by Catherina Onezia - Seychelles Islands Foundation.jpg",
+    "sha256": "9c1628a626624591a72fb70eee5212f6e78fade91c20382202afb7f01af03360",
+    "rejected": []
+  },
+  "sc-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sc-3": {
+    "status": "review",
+    "path": "images/sc-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Seychellen-Riesenschildkroete_Aldabrachelys_gigantea_Tierpark_Hellabrunn-6.jpg",
+    "author": "Rufus46",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Seychellen-Riesenschildkroete Aldabrachelys gigantea Tierpark Hellabrunn-6.jpg",
+    "sha256": "384826bd54694721289ce5fdce2f49f7d01389e9b10497b3fc2385606ff6372c",
+    "rejected": []
+  },
+  "sc-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sl-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sl-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sl-3": {
+    "status": "review",
+    "path": "images/gn-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "013 Alpha male chimpanzee at Kibale forest National Park Photo by Giles Laurent.jpg",
+    "sha256": "c79adcf384b1df44052606e64ba2d68e5aea0f19e5214ac6301425b0b34ba7a3",
+    "rejected": []
+  },
+  "sl-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sk-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sk-2": {
+    "status": "missing",
+    "reason": "'query'"
+  },
+  "sk-3": {
+    "status": "review",
+    "path": "images/ad-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:064_Wild_Chamois_Parc_r%C3%A9gional_Chasseral_Photo_by_Giles_Laurent.jpg",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "064 Wild Chamois Parc régional Chasseral Photo by Giles Laurent.jpg",
+    "rejected": [],
+    "sha256": "36c6478b562fe9573ea20795bcb1f21fc73f17e39ffc9a1883ae8890af72f75e"
+  },
+  "sk-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "si-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "si-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "si-3": {
+    "status": "review",
+    "path": "images/si-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:P_anguinus-head.jpg",
+    "author": "Arne Hodalič",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "P anguinus-head.jpg",
+    "sha256": "95d81c5623badff5558ac0e0532a7f1e8f06f53097abc8256ad4c04421f01f2c",
+    "rejected": []
+  },
+  "si-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sb-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sb-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sb-3": {
+    "status": "review",
+    "path": "images/fm-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pteropus_conspicillatus.jpg",
+    "author": "Mnolf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Pteropus conspicillatus.jpg",
+    "sha256": "7dd587841f76e509b8162401a36c8d1a51fb9e09a67f86810cf7ff6fb32abd53",
+    "rejected": []
+  },
+  "sb-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "so-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "so-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "so-3": {
+    "status": "review",
+    "path": "images/so-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Madoqua_kirkii_-_male_(Namutoni).jpg",
+    "author": "Yathin S Krishnappa",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Madoqua kirkii - male (Namutoni).jpg",
+    "sha256": "19c6f25da5503a83e8320718f89712e4f9e683d0a6f905e8d703b95bcaf47afc",
+    "rejected": []
+  },
+  "so-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ss-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ss-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ss-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ss-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lk-1": {
+    "status": "review",
+    "path": "images/lk-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sigiriya.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Sigiriya.jpg",
+    "sha256": "cb8de7ec1ca7e37489f57ce6e318ccb37156a59edd176a90f349e827a86261de",
+    "rejected": []
+  },
+  "lk-2": {
+    "status": "review",
+    "path": "images/lk-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Lankan_breakfast_by_String_hoppers.jpg",
+    "author": "Honeplus",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Sri Lankan breakfast by String hoppers.jpg",
+    "sha256": "a3d6102ec40fe394ab08c6c3a935ab39322db6afd3d3aada4a51b56d295427eb",
+    "rejected": []
+  },
+  "lk-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "lk-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sd-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sd-2": {
+    "status": "review",
+    "path": "images/sd-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Slussen_Stan_May_2015.jpg",
+    "author": "Arild Vågen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Slussen Stan May 2015.jpg",
+    "sha256": "8022cde02094384307e4d00025b00b42dd38b4167143ffd3c8c4347f71d6a15a",
+    "rejected": []
   }
 }
