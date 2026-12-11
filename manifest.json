@@ -5926,5 +5926,786 @@
     "title": "Slussen Stan May 2015.jpg",
     "sha256": "8022cde02094384307e4d00025b00b42dd38b4167143ffd3c8c4347f71d6a15a",
     "rejected": []
+  },
+  "sd-3": {
+    "status": "review",
+    "path": "images/er-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Israel._Nubian_ibex_(15625972648).jpg",
+    "author": "Greg Schechter from San Francisco, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Israel. Nubian ibex (15625972648).jpg",
+    "sha256": "763d580596e666bc3a9693a53d7f73f269480c1258d5f61122d8207560f0575e",
+    "rejected": []
+  },
+  "sd-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sr-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sr-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sr-3": {
+    "status": "review",
+    "path": "images/py-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Myresluger2.jpg",
+    "author": "Malene Thyssen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Myresluger2.jpg",
+    "sha256": "3dc3a9b7e5228ef222036b5aeb14e8cf71bae343dcca42a01e0424a508689cd3",
+    "rejected": []
+  },
+  "sr-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "se-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "se-2": {
+    "status": "review",
+    "path": "images/se-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6ttbullar_at_IKEA_Beijing_Xihongmen_Store_(20190917183058).jpg",
+    "author": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Köttbullar at IKEA Beijing Xihongmen Store (20190917183058).jpg",
+    "sha256": "5331310de40c740d616114e61ed6e40d9a041c509c7f812ddbdd1a29e8a1c2ed",
+    "rejected": []
+  },
+  "se-3": {
+    "status": "review",
+    "path": "images/no-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Elk-telemark.jpg",
+    "author": "Badzil",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Elk-telemark.jpg",
+    "rejected": [],
+    "sha256": "50bc469efd5de7e25efe819e65f6224cd3f0ccfdb386eea9f514c9f91727f04d"
+  },
+  "se-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ch-1": {
+    "status": "review",
+    "path": "images/ch-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Matterhorn_Riffelsee_2005-06-11.jpg",
+    "author": "Dirk Beyer",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Matterhorn Riffelsee 2005-06-11.jpg",
+    "sha256": "27c03a19e49fa3a7c699ade57ce078d6e033ee90e5001f37d1e34faa57a8c3c5",
+    "rejected": []
+  },
+  "ch-2": {
+    "status": "review",
+    "path": "images/ch-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Fondue_ingredients.png",
+    "author": "GeoO",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Fondue ingredients.png",
+    "sha256": "797e0fce61e57e9b67bcddb51a455f1b5fbd6a31b194b4d2cb47a87279ae2f54",
+    "rejected": []
+  },
+  "ch-3": {
+    "status": "review",
+    "path": "images/at-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bouquetin_en_Vanoise,_%C3%A9t%C3%A9_2023_03.jpg",
+    "author": "Ibex73",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Bouquetin en Vanoise, été 2023 03.jpg",
+    "rejected": [],
+    "sha256": "be1848cdc8db7e1652b3c1dc04c66a32dbd0dd2b7e2783047637d1d0a66d4d6f"
+  },
+  "ch-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "sy-1": {
+    "status": "review",
+    "path": "images/sy-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Palmyra_theater02(js).jpg",
+    "author": "Jerzy Strzelecki",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Palmyra theater02(js).jpg",
+    "sha256": "7c31acb3cf669d0ef0da31e16dc54bdef049e3260c61e291fb1317310972e249",
+    "rejected": []
+  },
+  "sy-2": {
+    "status": "review",
+    "path": "images/sy-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kibbeh3.jpg",
+    "author": "Bazel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Kibbeh3.jpg",
+    "sha256": "7d32a758193c1f178ab8ed2e5efa68e42f7f6231693e7dcbd733bc88bfe90a77",
+    "rejected": []
+  },
+  "sy-3": {
+    "status": "review",
+    "path": "images/sy-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Peach_the_pet_hamster.jpg",
+    "author": "TetraHydroCannabinol",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Peach the pet hamster.jpg",
+    "sha256": "8ece7b9820931856cbfd9b30fd0fb8d9c2d8418bfde53e193d01126103953d69",
+    "rejected": []
+  },
+  "sy-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tj-1": {
+    "status": "review",
+    "path": "images/tj-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pamir_Mountains_in_2025.jpg",
+    "author": "Aykhan Zayedzadeh",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "Pamir Mountains in 2025.jpg",
+    "sha256": "9d55dee7d8c3546509c2b3d1c39420f1e36e680d8cff354b3899e3604786dd01",
+    "rejected": []
+  },
+  "tj-2": {
+    "status": "missing",
+    "reason": "'query'"
+  },
+  "tj-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tj-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tz-1": {
+    "status": "review",
+    "path": "images/tz-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "author": "Sergey Pesterev",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Kilimanjaro from Amboseli.jpg",
+    "sha256": "95de33fc1d7544de2cb34b620799ace02b1fcdf6a3912200886f592a4c7e9189",
+    "rejected": []
+  },
+  "tz-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tz-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tz-4-v21": {
+    "status": "review",
+    "path": "images/tz-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:013_Black-backed_jackal_in_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "013 Black-backed jackal in the Ngorongoro Crater Photo by Giles Laurent.jpg",
+    "sha256": "dfef42ce34d8351093979caf5944ac91387b98f2fd23e0a61036fd51e984d3c8",
+    "rejected": []
+  },
+  "tl-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tl-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tl-3": {
+    "status": "review",
+    "path": "images/tl-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Laurie%27s_crocodile_in_the_garden.jpg",
+    "author": "Laubarr",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Laurie's crocodile in the garden.jpg",
+    "sha256": "63bfd97967cd112991edfadd2996182fbeea24598f74b80ad22ef27b9fd9fd2a",
+    "rejected": []
+  },
+  "tl-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tg-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tg-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tg-3": {
+    "status": "review",
+    "path": "images/tg-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg",
+    "author": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Hippo (Hippopotamus amphibius) (16485955207).jpg",
+    "sha256": "8f4d63bbd089415c4fe967918d56b25cadfe42daca57c75db211e1175de9ddc3",
+    "rejected": []
+  },
+  "tg-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "to-1": {
+    "status": "review",
+    "path": "images/to-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ha%CA%BBamonga.jpg",
+    "author": "Tauʻolunga",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Haʻamonga.jpg",
+    "sha256": "f0755bb036220ba108f56f3c7fd2b79385dd09ea58b8e2927ffbe32877c81acc",
+    "rejected": []
+  },
+  "to-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "to-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "to-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tt-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tt-2": {
+    "status": "review",
+    "path": "images/tt-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:FOOD_Doubles_2.jpg",
+    "author": "Grueslayer",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "FOOD Doubles 2.jpg",
+    "sha256": "8c58e314fb74e90c571dedf8ac880f42dd03c4240556acd508f66c8c7904e727",
+    "rejected": []
+  },
+  "tt-3": {
+    "status": "review",
+    "path": "images/tt-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Eudocimus_ruber_Corocora_Scarlet_Ibis_(6264848783).jpg",
+    "author": "Félix Uribe from Rionegro, Antioquia, Colombia",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Eudocimus ruber Corocora Scarlet Ibis (6264848783).jpg",
+    "sha256": "b0dfec65e9f33a7ccfa4a1ac1b315fd26299b43195aa108f0644573562d07cf7",
+    "rejected": []
+  },
+  "tt-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tn-1": {
+    "status": "review",
+    "path": "images/tn-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:01996_Ruins_of_Antonine_Baths_at_Carthage.jpg",
+    "author": "Silar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "01996 Ruins of Antonine Baths at Carthage.jpg",
+    "sha256": "9176e6f4227d75fe583f4d4d91e2a82b1cdfde2ab8da4fb7bd572c4259dfd2d0",
+    "rejected": []
+  },
+  "tn-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tn-3": {
+    "status": "review",
+    "path": "images/dz-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Peek.jpg",
+    "author": "Anass ERRIHANI",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Fennec Fox Peek.jpg",
+    "rejected": [],
+    "sha256": "771de4ee0110e2a73660b2c923550596c250b83c6079cc73735463cb55aa05bc"
+  },
+  "tn-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tm-1": {
+    "status": "review",
+    "path": "images/tm-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Darvasa_gas_crater_panorama_crop.jpg",
+    "author": "Tormod Sandtorv (original picture)\nHellbus (derived work)",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Darvasa gas crater panorama crop.jpg",
+    "sha256": "b62553ada5021a9ffac3c5048041caaad6ac15143f8f24ebade65f179b26fc31",
+    "rejected": []
+  },
+  "tm-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tm-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tm-4-v21": {
+    "status": "review",
+    "path": "images/tm-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Merv-eshaby.jpg",
+    "author": "Башлык",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Merv-eshaby.jpg",
+    "sha256": "a49cdef0184c637afa980af896d65050165e7fa1f913a95d9eb24686ab89abdb",
+    "rejected": []
+  },
+  "tv-1": {
+    "status": "review",
+    "path": "images/tv-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Funafuti_township.jpg",
+    "author": "Davidarfonjones",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Funafuti township.jpg",
+    "sha256": "13a649d541b6c231a02afa84f68e5689ab5940850ca2424a657590799d42a59a",
+    "rejected": []
+  },
+  "tv-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "tv-3": {
+    "status": "review",
+    "path": "images/mh-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Green sea turtle (Chelonia mydas) Moorea.jpg",
+    "sha256": "d77832fc290ec17c5895893efd1e5aa644eed9f612ab947125d0bc795812ca92",
+    "rejected": []
+  },
+  "tv-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ug-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ug-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ug-3": {
+    "status": "review",
+    "path": "images/rw-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Gorillas_in_Uganda-1,_by_Fiver_L%C3%B6cker.jpg",
+    "author": "Fiver Löcker from Wellington, New Zealand",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Gorillas in Uganda-1, by Fiver Löcker.jpg",
+    "sha256": "f2629b707d64b5b0cf764d43253a2aa50248e73047bad644460dfed22e5301fd",
+    "rejected": []
+  },
+  "ug-4-v21": {
+    "status": "review",
+    "path": "images/ug-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Murchison_falls_water_flow_-_Murchison_Falls_National_Park.jpg",
+    "author": "Elisha Muwanguzi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Murchison falls water flow - Murchison Falls National Park.jpg",
+    "sha256": "8c6def92bbf831fe327297e84ddc3bd62aab049de5a1d148a330249a9abb4f7e",
+    "rejected": []
+  },
+  "ua-1": {
+    "status": "review",
+    "path": "images/ua-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18_2.jpg",
+    "author": "Rbrechko",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "80-391-0151 Kyiv St.Sophia's Cathedral RB 18 2.jpg",
+    "sha256": "53f28197dc239b6bf1c7e64062b17a7511d0029dc9da5217acc8d5df3639160c",
+    "rejected": []
+  },
+  "ua-2": {
+    "status": "review",
+    "path": "images/ua-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Borscht_with_bread.jpg",
+    "author": "Juerg Vollmer from Zürich, Schweiz",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Borscht with bread.jpg",
+    "sha256": "c070f1410ad978288a8baa409a45d1a1e1b42fe92934682c605a27f985b330ac",
+    "rejected": []
+  },
+  "ua-3": {
+    "status": "review",
+    "path": "images/pt-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Oriental_Stork_2_marugame_kagawa.jpg",
+    "author": "spaceaero2",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Oriental Stork 2 marugame kagawa.jpg",
+    "rejected": [],
+    "sha256": "3ca271145d1937dc9e4112d2860dfbe983d41c3760e612ce2fc61491b3a4bbf9"
+  },
+  "ua-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "uy-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "uy-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "uy-3": {
+    "status": "review",
+    "path": "images/uy-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Capybaras_(Hydrochoerus_hydrachaeris)_female_and_young_suckling_..._(48427191032).jpg",
+    "author": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Capybaras (Hydrochoerus hydrachaeris) female and young suckling ... (48427191032).jpg",
+    "sha256": "9d18a2754f1c5f1eff130b102dc085a54cdcbebd47b26d7dc8812ee9e89b3aca",
+    "rejected": []
+  },
+  "uy-4": {
+    "status": "review",
+    "path": "images/uy-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Desfile_de_Llamadas_en_Montevideo_-_Carnaval_de_Uruguay_2024_-_Berna_Gait%C3%A1n_Otar%C3%A1n_17.jpg",
+    "author": "Berna Gaitán Otarán",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Desfile de Llamadas en Montevideo - Carnaval de Uruguay 2024 - Berna Gaitán Otarán 17.jpg",
+    "sha256": "90b662acb531853fc92fd3b8e6700cf44fce5592f5d13ed585a4c7e8c89144db",
+    "rejected": []
+  },
+  "uz-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "uz-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "uz-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "uz-4-v21": {
+    "status": "review",
+    "path": "images/uz-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Khiva-Top_places.jpg",
+    "author": "Durdana durdana",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Khiva-Top places.jpg",
+    "sha256": "7b2517f3b6dbd0b81f9a908df009a69e0eba6e0a53db517e97fed0c093f21118",
+    "rejected": []
+  },
+  "vu-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "vu-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "vu-3": {
+    "status": "review",
+    "path": "images/fm-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pteropus_conspicillatus.jpg",
+    "author": "Mnolf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Pteropus conspicillatus.jpg",
+    "sha256": "7dd587841f76e509b8162401a36c8d1a51fb9e09a67f86810cf7ff6fb32abd53",
+    "rejected": []
+  },
+  "vu-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "va-1": {
+    "status": "review",
+    "path": "images/va-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Square_from_the_dome.jpg",
+    "author": "valyag",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Saint Peter's Square from the dome.jpg",
+    "sha256": "0c73ee47909e33f0fe52cdf8f987a6b0bb992e1efa57361b88b4f979336f446d",
+    "rejected": []
+  },
+  "va-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "va-3": {
+    "status": "review",
+    "path": "images/va-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:2017-04-08_Pigeons.jpg",
+    "author": "Jin Kemoole",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "2017-04-08 Pigeons.jpg",
+    "sha256": "59a53b3cd17c10eb09f617f0ecbe0af26c8c85c3dbeea19263845d990340159c",
+    "rejected": []
+  },
+  "va-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ve-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ve-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ve-3": {
+    "status": "review",
+    "path": "images/uy-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Capybaras_(Hydrochoerus_hydrachaeris)_female_and_young_suckling_..._(48427191032).jpg",
+    "author": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Capybaras (Hydrochoerus hydrachaeris) female and young suckling ... (48427191032).jpg",
+    "sha256": "9d18a2754f1c5f1eff130b102dc085a54cdcbebd47b26d7dc8812ee9e89b3aca",
+    "rejected": []
+  },
+  "ve-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ye-1": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "ye-2": {
+    "status": "review",
+    "path": "images/ye-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Saltah.jpg",
+    "author": "Rania al-Bahara",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Saltah.jpg",
+    "sha256": "00562d57780731971be0a3be6dd0a21e51b07da6075b27288798550a702a1619",
+    "rejected": []
+  },
+  "ye-3": {
+    "status": "review",
+    "path": "images/ye-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Arabian_Leopard_Panthera_pardus_nimr_in_Sharjah_Photo_Prof_Dr_Norman_Ali_Khalaf.jpg",
+    "author": "JaffaFalcon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Arabian Leopard Panthera pardus nimr in Sharjah Photo Prof Dr Norman Ali Khalaf.jpg",
+    "sha256": "0adb6a476c4729f7289c2461fe9d7bc73d6a4d7943b380d71e57fd0f34ab0b7b",
+    "rejected": []
+  },
+  "ye-4-v21": {
+    "status": "review",
+    "path": "images/ye-4-v21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_2.jpg",
+    "author": "Alex38",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "Dragonblood tree in Socotra 2.jpg",
+    "sha256": "206fa2225c727db8aedee57e622f88a452e844e3b49c290f7f69eb9d35d801ae",
+    "rejected": []
+  },
+  "zm-1": {
+    "status": "review",
+    "path": "images/zm-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Victoria_Falls_National_Park_sign_001.jpeg",
+    "author": "Geraldshields11",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Victoria Falls National Park sign 001.jpeg",
+    "sha256": "5f2f0301a22fc6a735b2801c29e23a6b0b12332f2b8006b05786e73cbfdc750e",
+    "rejected": []
+  },
+  "zm-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "zm-3": {
+    "status": "review",
+    "path": "images/tg-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg",
+    "author": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Hippo (Hippopotamus amphibius) (16485955207).jpg",
+    "sha256": "8f4d63bbd089415c4fe967918d56b25cadfe42daca57c75db211e1175de9ddc3",
+    "rejected": []
+  },
+  "zm-4": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "zw-1": {
+    "status": "review",
+    "path": "images/zw-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Shona_witch_doctor_(Zimbabwe).jpg",
+    "author": "Hans Hillewaert",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Shona witch doctor (Zimbabwe).jpg",
+    "sha256": "01bd4f685eac047e9c5a7fdd7846aa1c000d3fb9d1a1f1a820a6c2862b496083",
+    "rejected": []
+  },
+  "zw-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "zw-3": {
+    "status": "review",
+    "path": "images/zw-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:2012_Black_Rhinoceros_Gemsbokvlakte.jpg",
+    "author": "Yathin S Krishnappa",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "2012 Black Rhinoceros Gemsbokvlakte.jpg",
+    "sha256": "31e5d9d1d64ecc54a491f8e5edcc19f8ed8c7071bf40941a0506bbe45fc3ffb5",
+    "rejected": []
+  },
+  "zw-4-v21": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "hk-1": {
+    "status": "review",
+    "path": "images/hk-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:13-08-09-peak-by-RalfR-04.jpg",
+    "author": "Ralf Roletschek",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "13-08-09-peak-by-RalfR-04.jpg",
+    "sha256": "d4fa99adf93016ae8ceab294115f9d2ee5da157e040eaafaed94d434d5886657",
+    "rejected": []
+  },
+  "hk-2": {
+    "status": "review",
+    "path": "images/hk-2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Sweet_Dynasty_egg_tarts.jpg",
+    "author": "chinnian ",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Hong Kong Sweet Dynasty egg tarts.jpg",
+    "sha256": "20e75adf79747b7948089faa5a7735028df527022c0a75e1142dd8097791e353",
+    "rejected": []
+  },
+  "hk-3": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
+  },
+  "hk-4": {
+    "status": "review",
+    "path": "images/hk-4.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%BC%AA%E9%A3%9B%EF%BC%88%E5%89%8D%E9%A6%99%E6%B8%AF%E6%B2%B9%E9%BA%BB%E5%9C%B0%E5%B0%8F%E8%BC%AA%E8%88%B9%E6%B0%91%E9%A3%9B%EF%BC%89%E5%9C%A8%E9%95%B7%E6%B4%B2.jpg",
+    "author": "Ferry tsang",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "新輪飛（前香港油麻地小輪船民飛）在長洲.jpg",
+    "sha256": "27773fc0ca4552c6ec1c5c5ba9a32780a6ff6ee0cd574e531dd64895a4e5b80d",
+    "rejected": []
+  },
+  "mo-1": {
+    "status": "review",
+    "path": "images/mo-1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Saint_Paul_in_Macau,_2023_(04).jpg",
+    "author": "Bahnfrend",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Cathedral of Saint Paul in Macau, 2023 (04).jpg",
+    "sha256": "b5a603fc76fcc7fead2250980febf5d204f2e96368e9eb3bf4c40b5916756499",
+    "rejected": []
+  },
+  "mo-2": {
+    "status": "missing",
+    "reason": "no suitable candidate",
+    "rejected": []
   }
 }
