@@ -5928,7 +5928,7 @@
     "rejected": []
   },
   "sd-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/er-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Israel._Nubian_ibex_(15625972648).jpg",
     "author": "Greg Schechter from San Francisco, USA",
@@ -5954,7 +5954,7 @@
     "rejected": []
   },
   "sr-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/py-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Myresluger2.jpg",
     "author": "Malene Thyssen",
@@ -5975,7 +5975,7 @@
     "rejected": []
   },
   "se-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/se-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6ttbullar_at_IKEA_Beijing_Xihongmen_Store_(20190917183058).jpg",
     "author": "N509FZ",
@@ -5986,7 +5986,7 @@
     "rejected": []
   },
   "se-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/no-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Elk-telemark.jpg",
     "author": "Badzil",
@@ -6002,7 +6002,7 @@
     "rejected": []
   },
   "ch-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ch-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Matterhorn_Riffelsee_2005-06-11.jpg",
     "author": "Dirk Beyer",
@@ -6013,7 +6013,7 @@
     "rejected": []
   },
   "ch-2": {
-    "status": "review",
+    "status": "missing",
     "path": "images/ch-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Fondue_ingredients.png",
     "author": "GeoO",
@@ -6021,10 +6021,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Fondue ingredients.png",
     "sha256": "797e0fce61e57e9b67bcddb51a455f1b5fbd6a31b194b4d2cb47a87279ae2f54",
-    "rejected": []
+    "rejected": [
+      "Fondue ingredients.png"
+    ]
   },
   "ch-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/at-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Bouquetin_en_Vanoise,_%C3%A9t%C3%A9_2023_03.jpg",
     "author": "Ibex73",
@@ -6040,7 +6042,7 @@
     "rejected": []
   },
   "sy-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sy-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Palmyra_theater02(js).jpg",
     "author": "Jerzy Strzelecki",
@@ -6051,7 +6053,7 @@
     "rejected": []
   },
   "sy-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sy-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kibbeh3.jpg",
     "author": "Bazel",
@@ -6062,7 +6064,7 @@
     "rejected": []
   },
   "sy-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sy-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Peach_the_pet_hamster.jpg",
     "author": "TetraHydroCannabinol",
@@ -6078,7 +6080,7 @@
     "rejected": []
   },
   "tj-1": {
-    "status": "review",
+    "status": "missing",
     "path": "images/tj-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Pamir_Mountains_in_2025.jpg",
     "author": "Aykhan Zayedzadeh",
@@ -6086,7 +6088,9 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "title": "Pamir Mountains in 2025.jpg",
     "sha256": "9d55dee7d8c3546509c2b3d1c39420f1e36e680d8cff354b3899e3604786dd01",
-    "rejected": []
+    "rejected": [
+      "Pamir Mountains in 2025.jpg"
+    ]
   },
   "tj-2": {
     "status": "missing",
@@ -6103,7 +6107,7 @@
     "rejected": []
   },
   "tz-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/tz-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
     "author": "Sergey Pesterev",
@@ -6124,7 +6128,7 @@
     "rejected": []
   },
   "tz-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/tz-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:013_Black-backed_jackal_in_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg",
     "author": "Giles Laurent",
@@ -6145,7 +6149,7 @@
     "rejected": []
   },
   "tl-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/tl-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Laurie%27s_crocodile_in_the_garden.jpg",
     "author": "Laubarr",
@@ -6171,7 +6175,7 @@
     "rejected": []
   },
   "tg-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/tg-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg",
     "author": "Bernard DUPONT from FRANCE",
@@ -6187,7 +6191,7 @@
     "rejected": []
   },
   "to-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/to-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ha%CA%BBamonga.jpg",
     "author": "Tauʻolunga",
@@ -6218,7 +6222,7 @@
     "rejected": []
   },
   "tt-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/tt-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:FOOD_Doubles_2.jpg",
     "author": "Grueslayer",
@@ -6229,7 +6233,7 @@
     "rejected": []
   },
   "tt-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/tt-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Eudocimus_ruber_Corocora_Scarlet_Ibis_(6264848783).jpg",
     "author": "Félix Uribe from Rionegro, Antioquia, Colombia",
@@ -6245,7 +6249,7 @@
     "rejected": []
   },
   "tn-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/tn-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:01996_Ruins_of_Antonine_Baths_at_Carthage.jpg",
     "author": "Silar",
@@ -6261,7 +6265,7 @@
     "rejected": []
   },
   "tn-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/dz-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Peek.jpg",
     "author": "Anass ERRIHANI",
@@ -6277,7 +6281,7 @@
     "rejected": []
   },
   "tm-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/tm-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Darvasa_gas_crater_panorama_crop.jpg",
     "author": "Tormod Sandtorv (original picture)\nHellbus (derived work)",
@@ -6298,7 +6302,7 @@
     "rejected": []
   },
   "tm-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/tm-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Merv-eshaby.jpg",
     "author": "Башлык",
@@ -6309,7 +6313,7 @@
     "rejected": []
   },
   "tv-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/tv-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Funafuti_township.jpg",
     "author": "Davidarfonjones",
@@ -6325,7 +6329,7 @@
     "rejected": []
   },
   "tv-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mh-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
     "author": "Charles J. Sharp",
@@ -6351,7 +6355,7 @@
     "rejected": []
   },
   "ug-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rw-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Gorillas_in_Uganda-1,_by_Fiver_L%C3%B6cker.jpg",
     "author": "Fiver Löcker from Wellington, New Zealand",
@@ -6362,7 +6366,7 @@
     "rejected": []
   },
   "ug-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ug-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Murchison_falls_water_flow_-_Murchison_Falls_National_Park.jpg",
     "author": "Elisha Muwanguzi",
@@ -6373,7 +6377,7 @@
     "rejected": []
   },
   "ua-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ua-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18_2.jpg",
     "author": "Rbrechko",
@@ -6384,7 +6388,7 @@
     "rejected": []
   },
   "ua-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ua-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Borscht_with_bread.jpg",
     "author": "Juerg Vollmer from Zürich, Schweiz",
@@ -6395,7 +6399,7 @@
     "rejected": []
   },
   "ua-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/pt-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Oriental_Stork_2_marugame_kagawa.jpg",
     "author": "spaceaero2",
@@ -6421,7 +6425,7 @@
     "rejected": []
   },
   "uy-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/uy-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Capybaras_(Hydrochoerus_hydrachaeris)_female_and_young_suckling_..._(48427191032).jpg",
     "author": "Bernard DUPONT from FRANCE",
@@ -6458,7 +6462,7 @@
     "rejected": []
   },
   "uz-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/uz-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Khiva-Top_places.jpg",
     "author": "Durdana durdana",
@@ -6479,7 +6483,7 @@
     "rejected": []
   },
   "vu-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/fm-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Pteropus_conspicillatus.jpg",
     "author": "Mnolf",
@@ -6495,7 +6499,7 @@
     "rejected": []
   },
   "va-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/va-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Square_from_the_dome.jpg",
     "author": "valyag",
@@ -6511,7 +6515,7 @@
     "rejected": []
   },
   "va-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/va-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:2017-04-08_Pigeons.jpg",
     "author": "Jin Kemoole",
@@ -6537,7 +6541,7 @@
     "rejected": []
   },
   "ve-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/uy-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Capybaras_(Hydrochoerus_hydrachaeris)_female_and_young_suckling_..._(48427191032).jpg",
     "author": "Bernard DUPONT from FRANCE",
@@ -6558,7 +6562,7 @@
     "rejected": []
   },
   "ye-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ye-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Saltah.jpg",
     "author": "Rania al-Bahara",
@@ -6569,7 +6573,7 @@
     "rejected": []
   },
   "ye-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ye-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Arabian_Leopard_Panthera_pardus_nimr_in_Sharjah_Photo_Prof_Dr_Norman_Ali_Khalaf.jpg",
     "author": "JaffaFalcon",
@@ -6580,7 +6584,7 @@
     "rejected": []
   },
   "ye-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/ye-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_2.jpg",
     "author": "Alex38",
@@ -6591,7 +6595,7 @@
     "rejected": []
   },
   "zm-1": {
-    "status": "review",
+    "status": "missing",
     "path": "images/zm-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Victoria_Falls_National_Park_sign_001.jpeg",
     "author": "Geraldshields11",
@@ -6599,7 +6603,9 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Victoria Falls National Park sign 001.jpeg",
     "sha256": "5f2f0301a22fc6a735b2801c29e23a6b0b12332f2b8006b05786e73cbfdc750e",
-    "rejected": []
+    "rejected": [
+      "Victoria Falls National Park sign 001.jpeg"
+    ]
   },
   "zm-2": {
     "status": "missing",
@@ -6607,7 +6613,7 @@
     "rejected": []
   },
   "zm-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/tg-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_(16485955207).jpg",
     "author": "Bernard DUPONT from FRANCE",
@@ -6623,7 +6629,7 @@
     "rejected": []
   },
   "zw-1": {
-    "status": "review",
+    "status": "missing",
     "path": "images/zw-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shona_witch_doctor_(Zimbabwe).jpg",
     "author": "Hans Hillewaert",
@@ -6631,7 +6637,9 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Shona witch doctor (Zimbabwe).jpg",
     "sha256": "01bd4f685eac047e9c5a7fdd7846aa1c000d3fb9d1a1f1a820a6c2862b496083",
-    "rejected": []
+    "rejected": [
+      "Shona witch doctor (Zimbabwe).jpg"
+    ]
   },
   "zw-2": {
     "status": "missing",
@@ -6639,7 +6647,7 @@
     "rejected": []
   },
   "zw-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/zw-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:2012_Black_Rhinoceros_Gemsbokvlakte.jpg",
     "author": "Yathin S Krishnappa",
@@ -6655,7 +6663,7 @@
     "rejected": []
   },
   "hk-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/hk-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:13-08-09-peak-by-RalfR-04.jpg",
     "author": "Ralf Roletschek",
@@ -6666,7 +6674,7 @@
     "rejected": []
   },
   "hk-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/hk-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Sweet_Dynasty_egg_tarts.jpg",
     "author": "chinnian ",
@@ -6693,7 +6701,7 @@
     "rejected": []
   },
   "mo-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mo-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Saint_Paul_in_Macau,_2023_(04).jpg",
     "author": "Bahnfrend",
@@ -6709,7 +6717,7 @@
     "rejected": []
   },
   "mo-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mo-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Platalea_minor_okinawa.jpg",
     "author": "spaceaero2",
@@ -6731,7 +6739,7 @@
     "rejected": []
   },
   "gb-sct-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gb-sct-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg",
     "author": "Daniel Kraft",
@@ -6742,7 +6750,7 @@
     "rejected": []
   },
   "gb-sct-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gb-sct-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Clapshot,_haggis,_bannocks_and_cheese.jpg",
     "author": "Lajmmoore",
@@ -6753,7 +6761,7 @@
     "rejected": []
   },
   "gb-sct-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/fr-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg",
     "author": "Lviatour",
@@ -6769,7 +6777,7 @@
     "rejected": []
   },
   "gb-wls-1": {
-    "status": "review",
+    "status": "missing",
     "path": "images/gb-wls-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Cardiff_City_Stadium-front.jpg",
     "author": "joncandy/Jon Candy profile at Flickr website",
@@ -6777,7 +6785,9 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Cardiff City Stadium-front.jpg",
     "sha256": "cb13c26555ff1d697be26876d51700ddbccfff71937f5e66772f8dd8bd2af4b9",
-    "rejected": []
+    "rejected": [
+      "Cardiff City Stadium-front.jpg"
+    ]
   },
   "gb-wls-2": {
     "status": "missing",
@@ -6785,7 +6795,7 @@
     "rejected": []
   },
   "gb-wls-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gb-wls-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Milvus_milvus_Jura.jpg",
     "author": "Noel Reynolds",
@@ -6817,7 +6827,7 @@
     "rejected": []
   },
   "im-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/im-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Malus_domestica_Manks_Codlin_Locatie_De_Kruidhof.JPG",
     "author": "Dominicus Johannes Bergsma",
@@ -6849,7 +6859,7 @@
     "rejected": []
   },
   "fo-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/is-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
     "author": "Charles J. Sharp",
@@ -6871,7 +6881,7 @@
     "rejected": []
   },
   "gl-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gl-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ilulissat_panorama_from_SW_large.jpg",
     "author": "Ekrem Canli",
@@ -6887,7 +6897,7 @@
     "rejected": []
   },
   "gl-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gl-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ovibos_moschatus_qtl3.jpg",
     "author": "Quartl",
@@ -6903,7 +6913,7 @@
     "rejected": []
   },
   "gi-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gi-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Gibraltar_Airport_panorama.jpg",
     "author": "Michael F. Mehnert",
@@ -6935,7 +6945,7 @@
     "rejected": []
   },
   "gu-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gu-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Two_lovers_point_(80103943).jpg",
     "author": "Dorothy from USA",
@@ -6946,7 +6956,7 @@
     "rejected": []
   },
   "gu-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gu-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Dinner_@_Chamorro_Tei_%E3%83%81%E3%83%A3%E3%83%A2%E3%83%AD%E4%BA%AD(%E3%82%B0%E3%82%A2%E3%83%A0)_(161414986).jpg",
     "author": "Hajime NAKANO from Tokyo, Japan",
@@ -6977,7 +6987,7 @@
     "rejected": []
   },
   "pf-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/pf-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Manta_birostris-Thailand3.jpg",
     "author": "jon hanson from london, UK",
@@ -7003,7 +7013,7 @@
     "rejected": []
   },
   "nc-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/nc-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kagu_0A2A3921.jpg",
     "author": "JJ Harrison",
@@ -7049,7 +7059,7 @@
     "rejected": []
   },
   "pm-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/dk-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Two_seals_in_the_water.jpg",
     "author": "Lucc77",
@@ -7075,7 +7085,7 @@
     "rejected": []
   },
   "ck-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mh-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
     "author": "Charles J. Sharp",
@@ -7101,7 +7111,7 @@
     "rejected": []
   },
   "nu-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/nu-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Birgus_latro.jpg",
     "author": "fearlessRich",
@@ -7117,7 +7127,7 @@
     "rejected": []
   },
   "bm-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/bm-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Bermuda_-_Rectory,_St._Peter%27s_Church.jpg",
     "author": "P. Hughes",
@@ -7133,7 +7143,7 @@
     "rejected": []
   },
   "bm-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/bm-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Bermuda_Petrel_From_The_Crossley_ID_Guide_Eastern_Birds,_crop.jpg",
     "author": "Richard Crossley",
@@ -7189,7 +7199,7 @@
     "rejected": []
   },
   "gp-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gp-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:La_Soufri%C3%A8re_avant_la_savane_%C3%A0_mulets.jpg",
     "author": "Enrevseluj",
@@ -7205,7 +7215,7 @@
     "rejected": []
   },
   "gp-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gp-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Melanerpes_herminieri_97578740.jpg",
     "author": "Yves Bas",
@@ -7221,7 +7231,7 @@
     "rejected": []
   },
   "re-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/re-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Piton_de_La_Fournaise_-_Paysage_de_l%27%C3%AEle_de_La_R%C3%A9union.jpg",
     "author": "Alexandre Péribé",
@@ -7237,7 +7247,7 @@
     "rejected": []
   },
   "re-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/re-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Malagasy_Harrier_(Circus_macrosceles).jpg",
     "author": "Nigel Voaden",
@@ -7248,7 +7258,7 @@
     "rejected": []
   },
   "re-4-v21": {
-    "status": "review",
+    "status": "approved",
     "path": "images/re-4-v21.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Cirque_de_Mafate_depuis_Marla.jpg",
     "author": "Fabimaru",
@@ -7279,7 +7289,7 @@
     "rejected": []
   },
   "aw-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/aw-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Arikok_National_Park_-_Aruba.jpg",
     "author": "Misty Johnson",
@@ -7315,7 +7325,7 @@
     "rejected": []
   },
   "cw-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/cw-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Greater_Flamingoes_(Phoenicopterus_roseus)_W2_IMG_0072.jpg",
     "author": "J.M.Garg",
@@ -7341,7 +7351,7 @@
     "rejected": []
   },
   "fk-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/fk-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:King_Penguins_on_Saunders_Island_(5586254113).jpg",
     "author": "Liam Quinn from Canada",
