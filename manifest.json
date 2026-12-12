@@ -8567,7 +8567,7 @@
     "rejected": []
   },
   "shindai--deepsea-111": {
-    "status": "review",
+    "status": "missing",
     "path": "images/shindai--deepsea-111.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Gut_microbiome_and_lipidome_of_bowhead_whales.webp",
     "author": "Carolyn A. Miller, Henry C. Holm, Lara Horstmann, John C. George, Helen F. Fredricks, Benjamin A. S. Van Mooy & Amy Apprill",
@@ -8575,7 +8575,9 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Gut microbiome and lipidome of bowhead whales.webp",
     "sha256": "598ab33ed29e2f685d1fa75d2150ad09e82a70008ec00916eeffbaf1d17771ce",
-    "rejected": []
+    "rejected": [
+      "Gut microbiome and lipidome of bowhead whales.webp"
+    ]
   },
   "shindai--deepsea-112": {
     "status": "review",
@@ -9500,7 +9502,7 @@
     "rejected": []
   },
   "sekai-event-eg": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-event-eg.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Cheops_-_side.jpg",
     "author": "kallerna",
@@ -9543,7 +9545,7 @@
     "rejected": []
   },
   "sekai-event-au": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-event-au.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Great_Barrier_Reef_Queensland_Ank_Kumar.jpg",
     "author": "Ank Kumar",
@@ -9559,7 +9561,7 @@
     "rejected": []
   },
   "sekai-event-id": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-event-id.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mount_Merapi_Not_Just_a_Legend_and_Mythology.jpg",
     "author": "Rosalia.silaban",
@@ -9621,7 +9623,7 @@
     "rejected": []
   },
   "sekai-mystery-001": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-001.webp",
     "source": "https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_46.JPG",
     "author": "Diego Delso",
@@ -9632,7 +9634,7 @@
     "rejected": []
   },
   "sekai-mystery-002": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-002.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sun_behind_the_Heel_Stone.jpg",
     "author": "Andrew Dunn",
@@ -9658,7 +9660,7 @@
     "rejected": []
   },
   "sekai-mystery-006": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-006.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Darvasa_gas_crater_panorama.jpg",
     "author": "Tormod Sandtorv",
@@ -9669,7 +9671,7 @@
     "rejected": []
   },
   "sekai-mystery-007": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-007.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Loch_Dochfour_Depth_Gauge_-_geograph.org.uk_-_1027412.jpg",
     "author": "Sarah McGuire",
@@ -9685,7 +9687,7 @@
     "rejected": []
   },
   "sekai-mystery-009": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-009.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sphinx_and_the_Great_Pyramid_of_Giza_panorama.jpg",
     "author": "kallerna",
@@ -9696,7 +9698,7 @@
     "rejected": []
   },
   "sekai-mystery-010": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-010.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
     "author": "Satdeep Gill",
@@ -9707,7 +9709,7 @@
     "rejected": []
   },
   "sekai-mystery-011": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-011.webp",
     "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg",
     "author": "Teomancimit",
@@ -9723,7 +9725,7 @@
     "rejected": []
   },
   "sekai-mystery-013": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-013.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hal_Saflieni_Hypogeum_%E2%80%93_Middle_Level_%E2%80%93_The_Central_Chamber.jpg",
     "author": "xiquinhosilva",
@@ -9734,7 +9736,7 @@
     "rejected": []
   },
   "sekai-mystery-014": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-014.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_1.jpg",
     "author": "Daniel Schwen",
@@ -9745,7 +9747,7 @@
     "rejected": []
   },
   "sekai-mystery-015": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-015.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Chac_Mool,_Teotihuac%C3%A1n.JPG",
     "author": "لا روسا",
@@ -9756,7 +9758,7 @@
     "rejected": []
   },
   "sekai-mystery-016": {
-    "status": "review",
+    "status": "missing",
     "path": "images/sekai-mystery-016.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Genealogie_des_empereurs_incas_du_Machu_Picchu_(Aguas_Calientes).jpg",
     "author": "Pierre André Leclercq",
@@ -9764,10 +9766,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Genealogie des empereurs incas du Machu Picchu (Aguas Calientes).jpg",
     "sha256": "42cc898cb3fe115b7784cf137f903d4ac58e68f73fda36a116bc4754fe201794",
-    "rejected": []
+    "rejected": [
+      "Genealogie des empereurs incas du Machu Picchu (Aguas Calientes).jpg"
+    ]
   },
   "sekai-mystery-017": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-017.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tiwanaku_Arqueologia_03.jpg",
     "author": "LAGATANDINA",
@@ -9804,7 +9808,7 @@
     "rejected": []
   },
   "sekai-mystery-022": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-022.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Dholavira_gujarat.jpg",
     "author": "Himalyan",
@@ -9815,7 +9819,7 @@
     "rejected": []
   },
   "sekai-mystery-023": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-023.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Buddhist_stupa,_Mohenjo-daro.JPG",
     "author": "Saqib Qayyum",
@@ -9826,7 +9830,7 @@
     "rejected": []
   },
   "sekai-mystery-024": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-024.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-12.jpg",
     "author": "CEphoto, Uwe Aranas",
@@ -9877,7 +9881,7 @@
     "rejected": []
   },
   "sekai-mystery-033": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-033.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Altamira_Ambre_MHNT.PRE.2012.0.615.jpg",
     "author": "Didier Descouens",
@@ -9928,7 +9932,7 @@
     "rejected": []
   },
   "sekai-mystery-042": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-042.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Cahokia_Mounds_--_UNESCO_reconstruction.jpg",
     "author": "Thank You (24 Millions ) views",
@@ -9939,7 +9943,7 @@
     "rejected": []
   },
   "sekai-mystery-043": {
-    "status": "review",
+    "status": "missing",
     "path": "images/sekai-mystery-043.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tikal_Modell_2.JPG",
     "author": "Robert Schediwy",
@@ -9947,7 +9951,9 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Tikal Modell 2.JPG",
     "sha256": "d1fefc16ed062cbe20aedeada204f822352fe9e53fd04686158724e09ec546ac",
-    "rejected": []
+    "rejected": [
+      "Tikal Modell 2.JPG"
+    ]
   },
   "sekai-mystery-044": {
     "status": "missing",
@@ -9955,7 +9961,7 @@
     "rejected": []
   },
   "sekai-mystery-045": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-045.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ciudad_perdida_1.jpg",
     "author": "jmage",
@@ -9966,7 +9972,7 @@
     "rejected": []
   },
   "sekai-mystery-046": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-046.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Petermann_Ranges_(AU),_Uluru-Kata_Tjuta_National_Park,_Uluru,_Kuniya_Walk_--_2019_--_3651.jpg",
     "author": "Dietmar Rabich",
@@ -9997,7 +10003,7 @@
     "rejected": []
   },
   "sekai-mystery-051": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-051.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Strokkur_geyser_eruption,_close-up_view.jpg",
     "author": "Andreas Tille",
@@ -10013,7 +10019,7 @@
     "rejected": []
   },
   "sekai-mystery-053": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-053.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Luonteri_Neitvuori.jpg",
     "author": "Adrián Pérez from Helsinki, Finland",
@@ -10034,7 +10040,7 @@
     "rejected": []
   },
   "sekai-mystery-056": {
-    "status": "review",
+    "status": "missing",
     "path": "images/sekai-mystery-056.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Various_Aquatic_Troglobites_from_Movile_Cave.png",
     "author": "Traian Brad, Sanda Iepure and Serban M. Sarbu",
@@ -10042,7 +10048,9 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Various Aquatic Troglobites from Movile Cave.png",
     "sha256": "3dc8a223805dfcab2913893bc514108ca525736c3d6b01d386aef29e546fb339",
-    "rejected": []
+    "rejected": [
+      "Various Aquatic Troglobites from Movile Cave.png"
+    ]
   },
   "sekai-mystery-057": {
     "status": "missing",
@@ -10050,7 +10058,7 @@
     "rejected": []
   },
   "sekai-mystery-058": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-058.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Plitvice_Lakes_National_Park_-_panoramio.jpg",
     "author": "FoxyStranger Kawasaki",
@@ -10061,7 +10069,7 @@
     "rejected": []
   },
   "sekai-mystery-059": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-059.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hot_Springs_of_Pamukkale_Turkey.jpg",
     "author": "Brocken Inaglory",
@@ -10072,7 +10080,7 @@
     "rejected": []
   },
   "sekai-mystery-060": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-060.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Fairy_chimney.JPG",
     "author": "Yone;よね",
@@ -10088,7 +10096,7 @@
     "rejected": []
   },
   "sekai-mystery-062": {
-    "status": "review",
+    "status": "missing",
     "path": "images/sekai-mystery-062.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ethiopia_Dallol_GuideStanding.JPG",
     "author": "Charliefleurene",
@@ -10096,7 +10104,9 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "title": "Ethiopia Dallol GuideStanding.JPG",
     "sha256": "5872e73e045d3c13511e6400876a41544841d75d8a2571ed850bf9193bd5dead",
-    "rejected": []
+    "rejected": [
+      "Ethiopia Dallol GuideStanding.JPG"
+    ]
   },
   "sekai-mystery-063": {
     "status": "missing",
@@ -10104,7 +10114,7 @@
     "rejected": []
   },
   "sekai-mystery-064": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-064.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha,_Madagascar.jpg",
     "author": "Cactus0625",
@@ -10125,7 +10135,7 @@
     "rejected": []
   },
   "sekai-mystery-067": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-067.webp",
     "source": "https://commons.wikimedia.org/wiki/File:RichatStructure.jpg",
     "author": "Clemens Schmillen",
@@ -10147,7 +10157,7 @@
     "rejected": []
   },
   "sekai-mystery-069": {
-    "status": "review",
+    "status": "missing",
     "path": "images/sekai-mystery-069.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Reflection_on_the_Salar_de_Uyuni,_bolivia.jpg",
     "author": "Christopher Crouzet",
@@ -10155,10 +10165,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Reflection on the Salar de Uyuni, bolivia.jpg",
     "sha256": "7e9a5cc3503ef9985f29eb1f8bc4c688486ffece99b8f13b5c07e10450626654",
-    "rejected": []
+    "rejected": [
+      "Reflection on the Salar de Uyuni, bolivia.jpg"
+    ]
   },
   "sekai-mystery-070": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-070.webp",
     "source": "https://commons.wikimedia.org/wiki/File:FCAB_EMD_GT22CU-3_San_Pedro_-_Ascotan.jpg",
     "author": "Kabelleger / David Gubler",
@@ -10174,7 +10186,7 @@
     "rejected": []
   },
   "sekai-mystery-072": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-072.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Catatumbo_Lightning_-_Rayo_del_Catatumbo.jpg",
     "author": "Fernando Flores from Caracas, Venezuela",
@@ -10190,7 +10202,7 @@
     "rejected": []
   },
   "sekai-mystery-074": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-074.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Len%C3%A7%C3%B3is_Maranhenses_2018.jpg",
     "author": "Julius Dadalti",
@@ -10201,7 +10213,7 @@
     "rejected": []
   },
   "sekai-mystery-075": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-075.webp",
     "source": "https://commons.wikimedia.org/wiki/File:PeritoMoreno005.jpg",
     "author": "Christof Berger",
@@ -10252,7 +10264,7 @@
     "rejected": []
   },
   "sekai-mystery-084": {
-    "status": "review",
+    "status": "approved",
     "path": "images/sekai-mystery-084.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Chocolate_Hills_-_edit.jpg",
     "author": "Ramir Borja\nderivative work: MrPanyGoff",
@@ -10343,7 +10355,7 @@
     "rejected": []
   },
   "rail--local-osaka-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-osaka-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building,_Osaka,_November_2016_-02.jpg",
     "author": "Martin Falbisoner",
@@ -10354,7 +10366,7 @@
     "rejected": []
   },
   "rail--local-osaka-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-osaka-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:HEP_in_201409.JPG",
     "author": "Mc681",
@@ -10376,7 +10388,7 @@
     "rejected": []
   },
   "rail--local-shin-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shin-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Line_scan_photo_of_Shinkansen_N700A_Series_Set_G13_in_2017,_car_16.png",
     "author": "Dllu",
@@ -10392,7 +10404,7 @@
     "rejected": []
   },
   "rail--local-shin-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--local-shin-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Yodo_River_(Yakushima)_03.jpg",
     "author": "Σ64",
@@ -10400,10 +10412,12 @@
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "title": "Yodo River (Yakushima) 03.jpg",
     "sha256": "9a1d3ae9f3a94ff6b295a7dd83dc5c28f3fed3d93728e2b2fed3ca9b9c5b199c",
-    "rejected": []
+    "rejected": [
+      "Yodo River (Yakushima) 03.jpg"
+    ]
   },
   "rail--local-ib-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ib-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:S%C5%8Dji-ji,_Tsurumi,_Yokohama_IMG_0123.jpg",
     "author": "Dandy1022",
@@ -10424,7 +10438,7 @@
     "rejected": []
   },
   "rail--local-tak-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-tak-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Imashirozuka_Kofun.jpg",
     "author": "Fraxinus2",
@@ -10435,7 +10449,7 @@
     "rejected": []
   },
   "rail--local-tak-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-tak-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:190714_Settuskyo_Onsen_Takatsuki_Osaka_pref_Japan01s3.jpg",
     "author": "663highland",
@@ -10446,7 +10460,7 @@
     "rejected": []
   },
   "rail--local-tak-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-tak-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Amasitepark.1.jpg",
     "author": "沢庵師匠",
@@ -10457,7 +10471,7 @@
     "rejected": []
   },
   "rail--local-kyoto-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kyoto-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Observation_deck_at_Kyoto_Tower_with_staff_cleaning_the_windows,_Japan.jpg",
     "author": "Basile Morin",
@@ -10468,7 +10482,7 @@
     "rejected": []
   },
   "rail--local-kyoto-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kyoto-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg",
     "author": "Basile Morin",
@@ -10490,7 +10504,7 @@
     "rejected": []
   },
   "rail--local-yama-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-yama-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Autumn_in_Bishamon-d%C5%8D_temple_garden,_Ky%C5%8Dto,_Japan,_2000-11-25.jpg",
     "author": "Dan Harkless",
@@ -10501,7 +10515,7 @@
     "rejected": []
   },
   "rail--local-yama-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-yama-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Lake_Biwa_Canal_Cruise.jpg",
     "author": "Aw1805",
@@ -10512,7 +10526,7 @@
     "rejected": []
   },
   "rail--local-yama-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-yama-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kaj%C3%BB-ji_Buddhist_Temple_-_San-mon_Gate.jpg",
     "author": "Yanajin33",
@@ -10523,7 +10537,7 @@
     "rejected": []
   },
   "rail--25-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--25-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Top_view_of_Lake_Biwa.jpg",
     "author": "Lonely Planet Japan",
@@ -10534,7 +10548,7 @@
     "rejected": []
   },
   "rail--local-ot-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ot-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Keihan_Miidera_sta_001.jpg",
     "author": "東京特許許可局",
@@ -10545,7 +10559,7 @@
     "rejected": []
   },
   "rail--local-ot-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--local-ot-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Bell_of_the_Tenson-by%C5%8D_Shrine_at_the_Okinawa_Prefectural_Museum.jpg",
     "author": "Bérangère444",
@@ -10553,10 +10567,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Bell of the Tenson-byō Shrine at the Okinawa Prefectural Museum.jpg",
     "sha256": "e1beae2eadfd69dc2517be48c8c438fe2e55181be27e4d884e0876ba8972bc91",
-    "rejected": []
+    "rejected": [
+      "Bell of the Tenson-byō Shrine at the Okinawa Prefectural Museum.jpg"
+    ]
   },
   "rail--local-kusa-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kusa-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E6%BB%8B%E8%B3%80%E7%9C%8C%E7%AB%8B%E7%90%B5%E7%90%B6%E6%B9%96%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%A4%96%E8%A6%B3.jpg",
     "author": "Kekero",
@@ -10567,7 +10583,7 @@
     "rejected": []
   },
   "rail--local-kusa-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kusa-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kusatsu-juku_Honjin_Doma_121213.JPG",
     "author": "Umako",
@@ -10578,7 +10594,7 @@
     "rejected": []
   },
   "rail--local-kusa-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kusa-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:250712_Mizunomori_Water_Botanical_Garden_Kusatsu_Shiga_pref_Japan05s3.jpg",
     "author": "663highland",
@@ -10589,7 +10605,7 @@
     "rejected": []
   },
   "rail--local-hiko-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hiko-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hikone_Castle_November_2016_-01.jpg",
     "author": "Martin Falbisoner",
@@ -10600,7 +10616,7 @@
     "rejected": []
   },
   "rail--local-hiko-2": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--local-hiko-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Panning_of_Hikonyan_(10269773583).jpg",
     "author": "Takashi Hososhima",
@@ -10608,10 +10624,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Panning of Hikonyan (10269773583).jpg",
     "sha256": "d32cabfbe075f1d217e38e73ef3331863c3f0cbc3414d5c1aad73846b87fe882",
-    "rejected": []
+    "rejected": [
+      "Panning of Hikonyan (10269773583).jpg"
+    ]
   },
   "rail--local-hiko-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hiko-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:View_of_Rinchi-kaku_from_H%C5%8Dsh%C5%8D-dai,_Genky%C5%AB-en,_Hikone_-_Jul_20,_2014.jpg",
     "author": "mxmstryo",
@@ -10633,7 +10651,7 @@
     "rejected": []
   },
   "rail--local-mai-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-mai-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ibuki-yama.jpg",
     "author": "Gpwitteveen",
@@ -10644,7 +10662,7 @@
     "rejected": []
   },
   "rail--local-mai-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-mai-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E9%86%92%E4%BA%95%E3%81%AB%E3%81%A6_2012.8.26_-_panoramio.jpg",
     "author": "Nankou Oronain (as36…",
@@ -10655,7 +10673,7 @@
     "rejected": []
   },
   "rail--local-ama-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ama-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Amagasaki_Castle_Tenshu_20181125.jpg",
     "author": "KishujiRapid",
@@ -10666,7 +10684,7 @@
     "rejected": []
   },
   "rail--local-ama-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ama-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Koutokuji.jpg",
     "author": "Opqr",
@@ -10677,7 +10695,7 @@
     "rejected": []
   },
   "rail--local-ama-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ama-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:2015_1111_Deai-bashi.jpg",
     "author": "Hirojin taja",
@@ -10688,7 +10706,7 @@
     "rejected": []
   },
   "rail--local-nishi-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-nishi-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kiryu_Nishinomiya_Shrine.JPG",
     "author": "禁樹なずな",
@@ -10699,7 +10717,7 @@
     "rejected": []
   },
   "rail--local-nishi-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-nishi-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Spring_of_Miya,_Light_Cube_Utsunomiya.jpg",
     "author": "Miyuki Meinaka",
@@ -10710,7 +10728,7 @@
     "rejected": []
   },
   "rail--local-nishi-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--local-nishi-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%99%E5%B7%9D%E5%85%AC%E5%9C%92.jpg",
     "author": "ルラル",
@@ -10718,10 +10736,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "夙川公園.jpg",
     "sha256": "27cbc2a86006dd22f8d53217ee8b215c346f2f3fe35d275496c1bc877f2cb99f",
-    "rejected": []
+    "rejected": [
+      "夙川公園.jpg"
+    ]
   },
   "rail--local-sanno-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-sanno-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kitano-dori_Street_in_Kitano-cho,_Kobe.jpg",
     "author": "そらみみ (Soramimi)",
@@ -10732,7 +10752,7 @@
     "rejected": []
   },
   "rail--local-sanno-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-sanno-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ikuta_Shrine_Mar_2025_01.jpg",
     "author": "Epicgenius",
@@ -10754,7 +10774,7 @@
     "rejected": []
   },
   "rail--local-kobe-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kobe-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Harborland_district.jpg",
     "author": "Mass Ave 975 at English Wikipedia",
@@ -10765,7 +10785,7 @@
     "rejected": []
   },
   "rail--local-kobe-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kobe-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kobe_Port_Tower_and_Maritime_Museum,_November_2016.jpg",
     "author": "Martin Falbisoner",
@@ -10776,7 +10796,7 @@
     "rejected": []
   },
   "rail--local-kobe-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kobe-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kobe_Meriken_Park_001.JPG",
     "author": "Pastern",
@@ -10809,7 +10829,7 @@
     "rejected": []
   },
   "rail--local-akashi-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-akashi-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Akashi_Castle_20200623.jpg",
     "author": "KishujiRapid",
@@ -10820,7 +10840,7 @@
     "rejected": []
   },
   "rail--local-hime-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hime-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Himeji02.jpg",
     "author": "Bernard Gagnon",
@@ -10831,7 +10851,7 @@
     "rejected": []
   },
   "rail--local-hime-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hime-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:20260429_K%C5%8Dko-en_Garten_02_Himeji,_Hy%C5%8Dgo,_Japan_anagoria.jpg",
     "author": "Anagoria",
@@ -10842,7 +10862,7 @@
     "rejected": []
   },
   "rail--local-hime-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--local-hime-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Himeji_city_zoo.jpg",
     "author": "KENPEI",
@@ -10850,10 +10870,12 @@
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "Himeji city zoo.jpg",
     "sha256": "3d70af9f0c198359407c7b43965e67ddad3628f274975dbe88caa2c2992c8e7d",
-    "rejected": []
+    "rejected": [
+      "Himeji city zoo.jpg"
+    ]
   },
   "rail--local-taka-1": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--local-taka-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Laika_ac_Takarazuka_Grand_Theater_(8640984844).jpg",
     "author": "Laika ac from USA",
@@ -10861,10 +10883,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "title": "Laika ac Takarazuka Grand Theater (8640984844).jpg",
     "sha256": "ae8d6b872899fd4e381066088f036bd753e594c20b0ba7b190968d53834f9e7b",
-    "rejected": []
+    "rejected": [
+      "Laika ac Takarazuka Grand Theater (8640984844).jpg"
+    ]
   },
   "rail--local-taka-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-taka-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tezuka_museum.jpg",
     "author": "Gleam",
@@ -10875,7 +10899,7 @@
     "rejected": []
   },
   "rail--local-taka-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-taka-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hanano-michi-05.jpg",
     "author": "RB20P",
@@ -10891,7 +10915,7 @@
     "rejected": []
   },
   "rail--local-sanda-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-sanda-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Nature_and_Human_Activities_Hyogo_-_2017.jpg",
     "author": "Masahiko OHKUBO",
@@ -10907,7 +10931,7 @@
     "rejected": []
   },
   "rail--local-fuku-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-fuku-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E7%9F%A5%E5%B1%B1%E5%9F%8E1_Fukuchiyama_Castle_-_panoramio.jpg",
     "author": "baggio4ever",
@@ -10918,7 +10942,7 @@
     "rejected": []
   },
   "rail--local-fuku-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-fuku-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Fukuchiyama_zoo_4.JPG",
     "author": "Hiro zip post",
@@ -10929,7 +10953,7 @@
     "rejected": []
   },
   "rail--local-fuku-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-fuku-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Yura_River_Bridge-01.jpg",
     "author": "Gohachiyasu1214",
@@ -10955,7 +10979,7 @@
     "rejected": []
   },
   "rail--local-sonobe-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-sonobe-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sonobe_Castle_201712-2.jpg",
     "author": "Suikotei",
@@ -10966,7 +10990,7 @@
     "rejected": []
   },
   "rail--local-sonobe-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-sonobe-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Meibaku,_Rurikei02.JPG",
     "author": "Kansai explorer",
@@ -10977,7 +11001,7 @@
     "rejected": []
   },
   "rail--local-sonobe-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--local-sonobe-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Nantan_City_Cultural_Museum_ac.jpg",
     "author": "Asturio Cantabrio",
@@ -10985,10 +11009,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Nantan City Cultural Museum ac.jpg",
     "sha256": "76b910df6145c6d7201ef44e013ae60ac7a9a7fac8c7cf7b2087de9bfe5ab3ea",
-    "rejected": []
+    "rejected": [
+      "Nantan City Cultural Museum ac.jpg"
+    ]
   },
   "rail--local-kame-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kame-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hozukyo.jpg",
     "author": "Laichuan Yinfu",
@@ -10999,7 +11025,7 @@
     "rejected": []
   },
   "rail--local-kame-2": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--local-kame-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kameoka_Athletic_Stadium.jpg",
     "author": "国土地理院",
@@ -11007,10 +11033,12 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "title": "Kameoka Athletic Stadium.jpg",
     "sha256": "40ecf08b80f0572a244b6d9afac55840e5b37fffa0d5bfcbffd421cd988d37b0",
-    "rejected": []
+    "rejected": [
+      "Kameoka Athletic Stadium.jpg"
+    ]
   },
   "rail--local-kame-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kame-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:KAMEYAMA-castle_Watchtower_Kameyama,Mie.jpg",
     "author": "MJ-bird",
@@ -11021,7 +11049,7 @@
     "rejected": []
   },
   "rail--local-uji-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-uji-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Byodo-ji,_Appearance_of_Temple_01.jpg",
     "author": "Naokijp",
@@ -11043,7 +11071,7 @@
     "rejected": []
   },
   "rail--local-uji-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-uji-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:DSC21849,_Ujigami_Shrine,_Uji_City,_Japan.jpg",
     "author": "Jim G",
@@ -11064,7 +11092,7 @@
     "rejected": []
   },
   "rail--local-joyo-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-joyo-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Daihannyakyo.jpg",
     "author": "うぃき野郎",
@@ -11075,7 +11103,7 @@
     "rejected": []
   },
   "rail--local-kizu-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kizu-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR-West_221_Kyoto_Green_Tea_Train_in_Seat_at_Kizu_Station.jpg",
     "author": "Mr.ちゅらさん",
@@ -11086,7 +11114,7 @@
     "rejected": []
   },
   "rail--local-kizu-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kizu-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kizu_River.JPG",
     "author": "the poster（鉄虫）. 投稿者が撮影。",
@@ -11097,7 +11125,7 @@
     "rejected": []
   },
   "rail--local-kizu-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kizu-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shintetsu_Kizu_Station.jpg",
     "author": "PekePON (talk)",
@@ -11119,7 +11147,7 @@
     "rejected": []
   },
   "rail--29-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--29-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Daibutsu_Grand_bouddha_-_T%C5%8Ddai-ji_-_Nara.jpg",
     "author": "Gilles Desjardins",
@@ -11130,7 +11158,7 @@
     "rejected": []
   },
   "rail--local-nara-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-nara-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Nara_Park,_November_2016.jpg",
     "author": "Martin Falbisoner",
@@ -11152,7 +11180,7 @@
     "rejected": []
   },
   "rail--local-kori-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kori-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Koriyama_Castle_Park_-_panoramio.jpg",
     "author": "Nagono",
@@ -11163,7 +11191,7 @@
     "rejected": []
   },
   "rail--local-kori-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kori-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E7%81%AF%E3%82%8D%E3%81%86%E5%9E%8B%E9%87%91%E9%AD%9A%E6%B0%B4%E6%A7%BDDSC09201.jpg",
     "author": "Yamato Koriyama City Office",
@@ -11179,7 +11207,7 @@
     "rejected": []
   },
   "rail--local-oji-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-oji-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Daruma_at_Oji_Nara.jpg",
     "author": "Mr.ちゅらさん",
@@ -11190,7 +11218,7 @@
     "rejected": []
   },
   "rail--local-oji-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-oji-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Yamato_river_001.jpg",
     "author": "Miya.m",
@@ -11216,7 +11244,7 @@
     "rejected": []
   },
   "rail--local-ten-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ten-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tennoji-Zoo1.jpg",
     "author": "KENPEI",
@@ -11227,7 +11255,7 @@
     "rejected": []
   },
   "rail--local-ten-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ten-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Illuminated_Tenn%C5%8Dji_Park_and_Abeno_Harukas,_November_2015,_Osaka.jpg",
     "author": "Laitche",
@@ -11238,7 +11266,7 @@
     "rejected": []
   },
   "rail--local-ten-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ten-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Windows_of_the_gazebo_(Hakkakutei)_at_Shitenn%C5%8D-ji_Honb%C5%8D_Park,_January_2024_-_6640.jpg",
     "author": "Laitche",
@@ -11249,7 +11277,7 @@
     "rejected": []
   },
   "rail--local-shinima-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shinima-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ts%C5%ABtenkaku_at_night,_Osaka.jpg",
     "author": "Jaienviedunburger",
@@ -11271,7 +11299,7 @@
     "rejected": []
   },
   "rail--local-shinima-3": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--local-shinima-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shinsekai_Toei_ac_(1).jpg",
     "author": "Asturio Cantabrio",
@@ -11279,10 +11307,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Shinsekai Toei ac (1).jpg",
     "sha256": "3fb6f06879e93e2881f19eaa172b317f09aa1ed32d2e18e37f9a163179419cb7",
-    "rejected": []
+    "rejected": [
+      "Shinsekai Toei ac (1).jpg"
+    ]
   },
   "rail--local-nishiku-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-nishiku-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ajigawa_River_and_grand_ferris_wheel_of_Tempozan_Harbor_Village_from_Tempozan_Ferry.jpg",
     "author": "そらみみ",
@@ -11293,7 +11323,7 @@
     "rejected": []
   },
   "rail--local-nishiku-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-nishiku-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kyoto_Computer_Gakuin_Kyoto_station_school.jpg",
     "author": "Miyuki Meinaka",
@@ -11304,7 +11334,7 @@
     "rejected": []
   },
   "rail--local-nishiku-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-nishiku-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Konohana_Ohashi_Osaka_JPN_002-edit.jpg",
     "author": "ignis",
@@ -11315,7 +11345,7 @@
     "rejected": []
   },
   "rail--local-kyob-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kyob-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sakuranomiya-Park_02.jpg",
     "author": "The original uploader was W236 at Japanese Wikipedia.",
@@ -11326,7 +11356,7 @@
     "rejected": []
   },
   "rail--local-kyob-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kyob-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Akita_Museum_of_Art_at_night_20210102.jpg",
     "author": "掬茶",
@@ -11337,7 +11367,7 @@
     "rejected": []
   },
   "rail--27-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--27-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Outer_Moat_and_Osaka_Business_Park,_November_2016.jpg",
     "author": "Martin Falbisoner",
@@ -11348,7 +11378,7 @@
     "rejected": []
   },
   "rail--local-hana-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hana-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ajihayao-jinja01.JPG",
     "author": "Kansai explorer",
@@ -11359,7 +11389,7 @@
     "rejected": []
   },
   "rail--local-hana-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hana-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Cherry_trees_by_Neya_River.jpg",
     "author": "Tokumeigakarinoaoshima",
@@ -11370,7 +11400,7 @@
     "rejected": []
   },
   "rail--local-hana-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hana-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Nichibo_signboard_at_Hanaten.jpg",
     "author": "Mr.ちゅらさん",
@@ -11381,7 +11411,7 @@
     "rejected": []
   },
   "rail--local-shij-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shij-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mount_Iimori(Misaki,_Osaka)2.jpg",
     "author": "KENPEI",
@@ -11392,7 +11422,7 @@
     "rejected": []
   },
   "rail--local-shij-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shij-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shijonawate_Jinja_Honden.jpg",
     "author": "Kuribo",
@@ -11403,7 +11433,7 @@
     "rejected": []
   },
   "rail--local-shij-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shij-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:ShoNanko-GoBosho.JPG",
     "author": "Fukuhen",
@@ -11414,7 +11444,7 @@
     "rejected": []
   },
   "rail--local-matsu-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-matsu-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Matsuiyamate_station_frontview.jpg",
     "author": "Tam0031",
@@ -11436,7 +11466,7 @@
     "rejected": []
   },
   "rail--local-matsu-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-matsu-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ikky%C3%BB-ji_Buddhist_Temple_-_Treasure_house.jpg",
     "author": "Yanajin33",
@@ -11452,7 +11482,7 @@
     "rejected": []
   },
   "rail--local-sakai-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-sakai-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Cutlery_heritage_museum_in_Sakai_city,_Japan.jpg",
     "author": "Gpwitteveen",
@@ -11468,7 +11498,7 @@
     "rejected": []
   },
   "rail--local-hino-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hino-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:HineJinjaHaiden.jpg",
     "author": "かぼちゃ大王",
@@ -11479,7 +11509,7 @@
     "rejected": []
   },
   "rail--local-hino-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hino-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Nozaki-kannon.jpg",
     "author": "Original uploader was Bakkai at ja.wikipedia",
@@ -11495,7 +11525,7 @@
     "rejected": []
   },
   "rail--local-waka-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-waka-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Wakayama_Castle_2011_Kuruwa.jpg",
     "author": "Wak89",
@@ -11517,7 +11547,7 @@
     "rejected": []
   },
   "rail--local-waka-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-waka-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Wakayama_Park_Zoo.JPG",
     "author": "KishujiRapid",
@@ -11544,7 +11574,7 @@
     "rejected": []
   },
   "rail--local-hashi-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hashi-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kinokawa_River_in_Hashimoto.jpg",
     "author": "Christophe95",
@@ -11565,7 +11595,7 @@
     "rejected": []
   },
   "rail--local-gojo-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-gojo-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kinokawa_view_on_kawabe_bridge.jpg",
     "author": "Indiana jo",
@@ -11576,7 +11606,7 @@
     "rejected": []
   },
   "rail--local-takada-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-takada-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%B8%AD%E9%81%BA%E8%B7%A1%E5%85%AC%E5%9C%92_-_panoramio.jpg",
     "author": "shikabane taro",
@@ -11587,7 +11617,7 @@
     "rejected": []
   },
   "rail--local-takada-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-takada-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Senryu-ji_Okazaki_bell_2025-11_ac_(2).jpg",
     "author": "Asturio Cantabrio",
@@ -11598,7 +11628,7 @@
     "rejected": []
   },
   "rail--local-takada-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-takada-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Takadagawa-river.jpg",
     "author": "Terumasa",
@@ -11609,7 +11639,7 @@
     "rejected": []
   },
   "rail--local-saku-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-saku-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Omiwa_Shrine,_Tokushima,_Torii.jpg",
     "author": "Araiyasushige",
@@ -11631,7 +11661,7 @@
     "rejected": []
   },
   "rail--local-saku-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-saku-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hase-dera.jpg",
     "author": "Bernard Gagnon",
@@ -11642,7 +11672,7 @@
     "rejected": []
   },
   "rail--local-tenri-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-tenri-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Isonokami_Shrine,_Worship_Hall_01.jpg",
     "author": "Naokijp",
@@ -11653,7 +11683,7 @@
     "rejected": []
   },
   "rail--local-tenri-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-tenri-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Yamanobe-no-michi_path.jpg",
     "author": "Immanuelle",
@@ -11664,7 +11694,7 @@
     "rejected": []
   },
   "rail--local-tenri-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-tenri-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kurozuka_Tomb_-_panoramio.jpg",
     "author": "Nagono",
@@ -11675,7 +11705,7 @@
     "rejected": []
   },
   "rail--local-kamo-1": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--local-kamo-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:J%C5%8Druri-ji_(Matsuyama)_Plan.jpg",
     "author": "Fraxinus2",
@@ -11683,10 +11713,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Jōruri-ji (Matsuyama) Plan.jpg",
     "sha256": "d4509e2343ce2880602b01771442163141783b451aa173f1b48ccadbd3b0b97f",
-    "rejected": []
+    "rejected": [
+      "Jōruri-ji (Matsuyama) Plan.jpg"
+    ]
   },
   "rail--local-kamo-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kamo-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kizugawa%26Doutonbori.jpg",
     "author": "Bakkai",
@@ -11697,7 +11729,7 @@
     "rejected": []
   },
   "rail--local-kamo-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kamo-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Gansenji_temple_Hond%C5%8D_(main_hall)_in_Kaizuka_city,_%C5%8Csaka_prefecture.JPG",
     "author": "Twilight2640",
@@ -11708,7 +11740,7 @@
     "rejected": []
   },
   "rail--24-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--24-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sign,_Ninja_MUSEUM_of_Igaryu_-_Jun_28,_2014.jpg",
     "author": "m-louis .®",
@@ -11719,7 +11751,7 @@
     "rejected": []
   },
   "rail--local-iga-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-iga-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Iga_Ueno_Castle,_%E4%BC%8A%E8%B3%80%E4%B8%8A%E9%87%8E%E5%9F%8E_-_panoramio_(18).jpg",
     "author": "z tanuki",
@@ -11746,7 +11778,7 @@
     "rejected": []
   },
   "rail--local-tsuge-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-tsuge-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Reizanji_temple02.jpg",
     "author": "Motokoka",
@@ -11757,7 +11789,7 @@
     "rejected": []
   },
   "rail--local-tsuge-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-tsuge-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tsuge_Station_20100430_(4563861463).jpg",
     "author": "Kzaral",
@@ -11768,7 +11800,7 @@
     "rejected": []
   },
   "rail--local-kamey-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kamey-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Numa_Kameyama_Castle_07.JPG",
     "author": "Reggaeman",
@@ -11779,7 +11811,7 @@
     "rejected": []
   },
   "rail--local-kamey-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kamey-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tokaido_Seki_Juku_Kameyama_City_Mie_JPN_002.jpg",
     "author": "ignis",
@@ -11801,7 +11833,7 @@
     "rejected": []
   },
   "rail--local-koka-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-koka-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Koga-no-sato_Ninja_village_,_%E7%94%B2%E8%B3%80%E3%81%AE%E9%87%8C_%E5%BF%8D%E8%A1%93%E6%9D%91_-_panoramio.jpg",
     "author": "z tanuki",
@@ -11817,7 +11849,7 @@
     "rejected": []
   },
   "rail--local-koka-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-koka-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Small_shrine_at_Aburahi_jinja_in_Koka.jpg",
     "author": "Motokoka",
@@ -11828,7 +11860,7 @@
     "rejected": []
   },
   "rail--local-kibuk-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kibuk-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Minakuchi_castle_Baloon.jpg",
     "author": "Motokoka",
@@ -11839,7 +11871,7 @@
     "rejected": []
   },
   "rail--local-kibuk-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kibuk-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Minakuchi_Hikiyama_Festival_yamakura_2021-07_ac_(2).jpg",
     "author": "Asturio Cantabrio",
@@ -11850,7 +11882,7 @@
     "rejected": []
   },
   "rail--local-kibuk-3": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kibuk-3.webp",
     "source": "https://commons.wikimedia.org/wiki/File:River_name_sign_of_Yasu_river_in_Sadugawa.jpg",
     "author": "運動会プロテインパワー",
@@ -11861,7 +11893,7 @@
     "rejected": []
   },
   "rail--27-p": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--27-p.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Scarlet_skimmer,_Keitakuen,_Osaka_II.jpg",
     "author": "Laitche",
@@ -11872,7 +11904,7 @@
     "rejected": []
   },
   "rail--26-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--26-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Andrias_japonicus_MHNT_AMP_15_Skull.jpg",
     "author": "Didier Descouens",
@@ -11883,7 +11915,7 @@
     "rejected": []
   },
   "rail--26-p": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--26-p.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Togetsu-kyo_bridge_at_dusk,_Kyoto,_Japan.jpg",
     "author": "Basile Morin",
@@ -11894,7 +11926,7 @@
     "rejected": []
   },
   "rail--28-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--28-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:KounotorinoSato_Park_Entrance001.jpg",
     "author": "hashi photo",
@@ -11905,7 +11937,7 @@
     "rejected": []
   },
   "rail--28-p": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--28-p.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kusumoto_Awajicity_Hyogopref_Hyogoprefectural_road_157_Sano_Nii_Iwaya_line_sign.JPG",
     "author": "Mti",
@@ -11913,10 +11945,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "title": "Kusumoto Awajicity Hyogopref Hyogoprefectural road 157 Sano Nii Iwaya line sign.JPG",
     "sha256": "9869c9702df05974b71142b351f04e9b439690ec240960479a7101caf9b6819a",
-    "rejected": []
+    "rejected": [
+      "Kusumoto Awajicity Hyogopref Hyogoprefectural road 157 Sano Nii Iwaya line sign.JPG"
+    ]
   },
   "rail--25-0": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--25-0.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Silurus_biwaensis_Stuffed_specimen.jpg",
     "author": "Momotarou2012",
@@ -11927,7 +11961,7 @@
     "rejected": []
   },
   "rail--25-p": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--25-p.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shiga_prefectural_road_route_333,_Takashima,_Kotsu.jpg",
     "author": "運動会プロテインパワー",
@@ -11935,10 +11969,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Shiga prefectural road route 333, Takashima, Kotsu.jpg",
     "sha256": "1eebba2bdbc525e6e3ca7afdfd3850ac0acda2a50bf46c1ea88c97d83d5850cd",
-    "rejected": []
+    "rejected": [
+      "Shiga prefectural road route 333, Takashima, Kotsu.jpg"
+    ]
   },
   "rail--29-p": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--29-p.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Nara_Prefectural_Road_Route_266.jpg",
     "author": "Konradr",
@@ -11949,7 +11985,7 @@
     "rejected": []
   },
   "rail--30-0": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--30-0.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Citrus_unshiu_(1964411839).jpg",
     "author": "skyseeker",
@@ -11960,7 +11996,7 @@
     "rejected": []
   },
   "rail--30-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--30-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hawaii_turtle_2.JPG",
     "author": "Brocken Inaglory",
@@ -11971,7 +12007,7 @@
     "rejected": []
   },
   "rail--30-p": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--30-p.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Rhagastis_mongoliana_MHNT_CUT_2010_0_502_Ohsugidani_Honguh,_Wakayama_Prefecture,Japan_-_male_dorsal.jpg",
     "author": "\nDidier Descouens",
@@ -11979,10 +12015,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Rhagastis mongoliana MHNT CUT 2010 0 502 Ohsugidani Honguh, Wakayama Prefecture,Japan - male dorsal.jpg",
     "sha256": "1b78e2bc3ba4b0d9a1d58c25e62f97cd22fa8bcd72d833a9fe58fc5187962678",
-    "rejected": []
+    "rejected": [
+      "Rhagastis mongoliana MHNT CUT 2010 0 502 Ohsugidani Honguh, Wakayama Prefecture,Japan - male dorsal.jpg"
+    ]
   },
   "rail--24-0": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--24-0.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Caught_Japanese_spiny_lobster,Chiba_pref.,Japan.jpg",
     "author": "Katorisi",
@@ -11993,7 +12031,7 @@
     "rejected": []
   },
   "rail--24-p": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--24-p.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hamajimacho_Hamajima,_Shima,_Mie_Prefecture_517-0404,_Japan_-_panoramio_(4).jpg",
     "author": "kajikawa",
@@ -12001,10 +12039,12 @@
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "title": "Hamajimacho Hamajima, Shima, Mie Prefecture 517-0404, Japan - panoramio (4).jpg",
     "sha256": "9555ea03ae5ce1135a8d4371f4d5de2ff74f2faf79246c58fdfe734ed73bdfe1",
-    "rejected": []
+    "rejected": [
+      "Hamajimacho Hamajima, Shima, Mie Prefecture 517-0404, Japan - panoramio (4).jpg"
+    ]
   },
   "rail--local-gifu-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-gifu-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Gifu_Castle.jpg",
     "author": "Alpsdake",
@@ -12015,7 +12055,7 @@
     "rejected": []
   },
   "rail--local-gifu-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-gifu-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Meitetsu_Gifu_station_003.JPG",
     "author": "Tennen-Gas",
@@ -12026,7 +12066,7 @@
     "rejected": []
   },
   "rail--local-ogaki-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ogaki-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ogaki_Castle_-_3.jpg",
     "author": "KKPCW",
@@ -12037,7 +12077,7 @@
     "rejected": []
   },
   "rail--local-ogaki-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ogaki-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JRC-Ogaki-STA.jpg",
     "author": "MaedaAkihiko",
@@ -12048,7 +12088,7 @@
     "rejected": []
   },
   "rail--local-nagoya-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-nagoya-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Nagoya_Castle(Larger).jpg",
     "author": "Base64",
@@ -12059,7 +12099,7 @@
     "rejected": []
   },
   "rail--local-nagoya-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-nagoya-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kintetsu_Corporation_-_Kintetsu_Nagoya_Station_-_01.JPG",
     "author": "JKT-c",
@@ -12070,7 +12110,7 @@
     "rejected": []
   },
   "rail--local-kanayama-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kanayama-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Atsuta_Shrine.jpg",
     "author": "Bariston",
@@ -12081,7 +12121,7 @@
     "rejected": []
   },
   "rail--local-kanayama-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kanayama-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kanayama_Station_south_entrance_2020-10_ac_(2).jpg",
     "author": "Asturio Cantabrio",
@@ -12092,7 +12132,7 @@
     "rejected": []
   },
   "rail--local-okaza-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-okaza-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Okazaki_Castle_and_Oto_River.JPG",
     "author": "Alpsdake",
@@ -12103,7 +12143,7 @@
     "rejected": []
   },
   "rail--local-okaza-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-okaza-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JRC_tokaido_main_line_Okazaki_station_01.jpg",
     "author": "おはぐろ蜻蛉 at Japanese Wikipedia",
@@ -12114,7 +12154,7 @@
     "rejected": []
   },
   "rail--local-toyohashi-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-toyohashi-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Toyohashi_Zoo_and_Botanical_Park.jpg",
     "author": "Alpsdake",
@@ -12125,7 +12165,7 @@
     "rejected": []
   },
   "rail--local-toyohashi-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-toyohashi-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Zicht_vanaf_het_perron_nr._12_aan_de_T%C5%8Dkaid%C5%8D_Shinkansen_op_station_Toyohashi,_-zaterdag_11_juli_2020.jpg",
     "author": "inunami",
@@ -12136,7 +12176,7 @@
     "rejected": []
   },
   "rail--local-hamamatsu-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hamamatsu-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hamamatsu_Castle_Park_%E6%B5%9C%E6%9D%BE%E5%9F%8E%E5%85%AC%E5%9C%922_-_panoramio.jpg",
     "author": "baggio4ever",
@@ -12147,7 +12187,7 @@
     "rejected": []
   },
   "rail--local-hamamatsu-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hamamatsu-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_Central_Hamamatsu_Station_JR_Line_Platform_1%E3%83%BB2.jpg",
     "author": "Mister0124",
@@ -12158,7 +12198,7 @@
     "rejected": []
   },
   "rail--local-kakegawa-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kakegawa-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kakegawa_Jo_201803mid.jpg",
     "author": "行政課",
@@ -12169,7 +12209,7 @@
     "rejected": []
   },
   "rail--local-kakegawa-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kakegawa-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tenryu_Kakegawa-STA_Platform1-2.jpg",
     "author": "MaedaAkihiko",
@@ -12180,7 +12220,7 @@
     "rejected": []
   },
   "rail--local-shizuoka-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shizuoka-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sunpu_Castle_hitsujisaru_yagura01.jpg",
     "author": "Akahito Yamabe",
@@ -12191,7 +12231,7 @@
     "rejected": []
   },
   "rail--local-shizuoka-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shizuoka-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_Central_Shizuoka_Station_JR_Line_Platform_3%E3%83%BB4.jpg",
     "author": "Mister0124",
@@ -12202,7 +12242,7 @@
     "rejected": []
   },
   "rail--local-shimizu-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shimizu-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Miho_no_Matsubara_14.jpg",
     "author": "Motokoka",
@@ -12213,7 +12253,7 @@
     "rejected": []
   },
   "rail--local-shimizu-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shimizu-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shin-Shimizu_Station_20150916.jpg",
     "author": "そらみみ (Soramimi)",
@@ -12224,7 +12264,7 @@
     "rejected": []
   },
   "rail--local-fuji-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-fuji-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Mount_Aino.jpg",
     "author": "Alpsdake",
@@ -12235,7 +12275,7 @@
     "rejected": []
   },
   "rail--local-fuji-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-fuji-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Former_Fuji_Television_Headquarters.JPG",
     "author": "Kirakirameister",
@@ -12246,7 +12286,7 @@
     "rejected": []
   },
   "rail--local-numazu-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-numazu-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Numazu-port.jpg",
     "author": "しんかわな",
@@ -12257,7 +12297,7 @@
     "rejected": []
   },
   "rail--local-numazu-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-numazu-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Numazu_Station_South_20220413.jpg",
     "author": "Oki2 yui",
@@ -12268,7 +12308,7 @@
     "rejected": []
   },
   "rail--local-mishima-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-mishima-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Soft_drink_stand_by_maaco_in_Mishima_Taisha,_Shizuoka.jpg",
     "author": "maaco from Shinto shrine Mishima Taisha in Omiya, Mishima, Shizuoka",
@@ -12279,7 +12319,7 @@
     "rejected": []
   },
   "rail--local-mishima-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-mishima-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mishima_sta.jpg",
     "author": "S-yamada at Japanese Wikipedia",
@@ -12290,7 +12330,7 @@
     "rejected": []
   },
   "rail--local-atami-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-atami-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:230127_Sajiro-no-yu_Atami_Onsen_Atami_Japan02s3.jpg",
     "author": "663highland",
@@ -12301,7 +12341,7 @@
     "rejected": []
   },
   "rail--local-atami-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-atami-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Atami-STA.jpg",
     "author": "MaedaAkihiko",
@@ -12312,7 +12352,7 @@
     "rejected": []
   },
   "rail--local-odawara-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-odawara-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Odawara_Castle_Girls_wearing_red_kimono_near_the_keep_tower.jpg",
     "author": "Ymblanter",
@@ -12323,7 +12363,7 @@
     "rejected": []
   },
   "rail--local-odawara-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-odawara-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Odawara-eki-2005-5-4_13.jpg",
     "author": "Syohei Arai",
@@ -12334,7 +12374,7 @@
     "rejected": []
   },
   "rail--local-hiratsuka-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hiratsuka-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shonandaira1.jpg",
     "author": "Quercus acuta",
@@ -12345,7 +12385,7 @@
     "rejected": []
   },
   "rail--local-hiratsuka-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hiratsuka-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_Tokaido-Main-Line_Hiratsuka_Station_Platform_1%E3%83%BB2.jpg",
     "author": "Mister0124\n\n This photo was taken with Sony NEX-3",
@@ -12356,7 +12396,7 @@
     "rejected": []
   },
   "rail--local-fujisawa-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-fujisawa-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Enoshima,_Japan_(15662062438).jpg",
     "author": "wellflat .",
@@ -12367,7 +12407,7 @@
     "rejected": []
   },
   "rail--local-fujisawa-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-fujisawa-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Fujisawa_Station_SouthGate.jpg",
     "author": "SElefant",
@@ -12378,7 +12418,7 @@
     "rejected": []
   },
   "rail--local-ofuna-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ofuna-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ofuna_Kannon-ji_Temple_in_Kamakura_city.jpg",
     "author": "ブルーノ・プラス",
@@ -12389,7 +12429,7 @@
     "rejected": []
   },
   "rail--local-ofuna-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ofuna-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:OfunaStnishi.jpg",
     "author": "Kouchiumi",
@@ -12400,7 +12440,7 @@
     "rejected": []
   },
   "rail--local-yokohama-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-yokohama-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Yokohama_Landmark_Tower_seen_from_Kokusai_Bridge.jpg",
     "author": "Ymblanter",
@@ -12411,7 +12451,7 @@
     "rejected": []
   },
   "rail--local-yokohama-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-yokohama-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shin_Yokohama_Station-1.jpg",
     "author": "江戸村のとくぞう",
@@ -12422,7 +12462,7 @@
     "rejected": []
   },
   "rail--local-kawasaki-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kawasaki-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kawasaki_Daishi_P1117432.jpg",
     "author": "Kestrel",
@@ -12433,7 +12473,7 @@
     "rejected": []
   },
   "rail--local-kawasaki-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kawasaki-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Keikyu-railway-KK20-Keikyu-kawasaki-station-sign-20190111-125940.jpg",
     "author": "LERK",
@@ -12444,7 +12484,7 @@
     "rejected": []
   },
   "rail--local-shinagawa-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shinagawa-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shinagawa_Station_-01.jpg",
     "author": "Aimaimyi",
@@ -12455,7 +12495,7 @@
     "rejected": []
   },
   "rail--local-shinagawa-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shinagawa-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shinagawa_station_shinkansen_platform.jpg",
     "author": "Ravi Dwivedi",
@@ -12466,7 +12506,7 @@
     "rejected": []
   },
   "rail--local-tokyo-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-tokyo-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tokyo-Station-2005-7-21_4.jpg",
     "author": "User:Araisyohei",
@@ -12477,7 +12517,7 @@
     "rejected": []
   },
   "rail--local-tokyo-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-tokyo-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Street_crowd_reflecting_in_the_polyhedral_mirrors_of_the_station_Tokyu_Plaza_Omotesando,_Harajuku,_Tokyo,_Japan.jpg",
     "author": "Basile Morin",
@@ -12488,7 +12528,7 @@
     "rejected": []
   },
   "rail--local-ueno-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ueno-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ueno_zoo,_Tokyo,_Japan_(14158176795).jpg",
     "author": "pelican from Tokyo, Japan",
@@ -12499,7 +12539,7 @@
     "rejected": []
   },
   "rail--local-ueno-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ueno-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Keisei-Ueno-STA_Platform1-2.jpg",
     "author": "MaedaAkihiko",
@@ -12510,7 +12550,7 @@
     "rejected": []
   },
   "rail--local-akabane-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-akabane-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JRE_Akabane-STA_Platform3-4.jpg",
     "author": "MaedaAkihiko",
@@ -12521,7 +12561,7 @@
     "rejected": []
   },
   "rail--local-akabane-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-akabane-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_East_Kita-Akabane_Station_Platform_20230204.jpg",
     "author": "Mister0124",
@@ -12532,7 +12572,7 @@
     "rejected": []
   },
   "rail--local-urawa-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-urawa-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Modern_Art_Saitama_2010.jpg",
     "author": "Wiiii",
@@ -12543,7 +12583,7 @@
     "rejected": []
   },
   "rail--local-urawa-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-urawa-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kita_Urawa_station_east-exit_202301.jpg",
     "author": "Beryllium Transistor",
@@ -12554,7 +12594,7 @@
     "rejected": []
   },
   "rail--local-omiya-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-omiya-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tetsud%C5%8D_Hakubutsukan_2023-08-23_(07).jpg",
     "author": "Mauricio V. Genta",
@@ -12565,7 +12605,7 @@
     "rejected": []
   },
   "rail--local-omiya-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-omiya-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%AE%AE%E9%A7%85_-_panoramio.jpg",
     "author": "くろふね",
@@ -12576,7 +12616,7 @@
     "rejected": []
   },
   "rail--local-kuki-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kuki-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_Central_Kuki_Station_Platform,_Mie_Pref.jpg",
     "author": "Mister0124",
@@ -12587,7 +12627,7 @@
     "rejected": []
   },
   "rail--local-kuki-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kuki-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tobu_Kuki-STA_Platform3-4.jpg",
     "author": "MaedaAkihiko",
@@ -12598,7 +12638,7 @@
     "rejected": []
   },
   "rail--local-koga-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-koga-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%8A%E5%B9%B4%E3%80%81%E5%8F%A4%E6%B2%B3%E7%B7%8F%E5%90%88%E5%85%AC%E5%9C%92%E3%81%A7%E3%81%AE%E5%AE%B4%E4%BC%9A%E8%8A%B1%E8%A6%8B%E3%81%AF%E7%A6%81%E6%AD%A2%E3%81%A7%E3%81%99_02.jpg",
     "author": "ジョジョの珍妙な冒険",
@@ -12609,7 +12649,7 @@
     "rejected": []
   },
   "rail--local-koga-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-koga-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Koga-Golfjomae_Station.JPG",
     "author": "Kouchiumi at Japanese Wikipedia",
@@ -12620,7 +12660,7 @@
     "rejected": []
   },
   "rail--local-oyama-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-oyama-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Oyama_Station_south_entrance_20150921.JPG",
     "author": "DAJF",
@@ -12631,7 +12671,7 @@
     "rejected": []
   },
   "rail--local-oyama-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-oyama-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Station_signs_for_Nishi-Oyama_station.jpg",
     "author": "Insightwm",
@@ -12642,7 +12682,7 @@
     "rejected": []
   },
   "rail--local-utsuno-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-utsuno-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Missgyoza_production_gyoza_dumpling_Manufacturer.jpg",
     "author": "Alpantex",
@@ -12653,7 +12693,7 @@
     "rejected": []
   },
   "rail--local-utsuno-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-utsuno-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Utsunomiya_Station_east2009-1-27.JPG",
     "author": "Rsa",
@@ -12664,7 +12704,7 @@
     "rejected": []
   },
   "rail--local-nasu-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-nasu-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Nasushiobara-STA_Local-line-Platforms.jpg",
     "author": "MaedaAkihiko",
@@ -12675,7 +12715,7 @@
     "rejected": []
   },
   "rail--local-nasu-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-nasu-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ticket_Gate,_Nasushiobara_station.jpg",
     "author": "Miyuki Meinaka",
@@ -12686,7 +12726,7 @@
     "rejected": []
   },
   "rail--local-shirakawa-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shirakawa-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shirakawa-Komine-jo_Castle.jpg",
     "author": "Ozizo",
@@ -12697,7 +12737,7 @@
     "rejected": []
   },
   "rail--local-shirakawa-2": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--local-shirakawa-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hand_sanitizer_and_Mask_Daruma_on_Shin-Shirakawa_Station.jpg",
     "author": "Indiana jo",
@@ -12705,10 +12745,12 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Hand sanitizer and Mask Daruma on Shin-Shirakawa Station.jpg",
     "sha256": "09108dba96fd3deaaa68cf78ac2d33f61bea974cdec4d873e6116f9b71af2bfb",
-    "rejected": []
+    "rejected": [
+      "Hand sanitizer and Mask Daruma on Shin-Shirakawa Station.jpg"
+    ]
   },
   "rail--local-koriyama-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-koriyama-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E9%83%A1%E5%B1%B1%E9%A7%85%E8%A5%BF%E5%8F%A3%E3%81%AE%E3%83%92%E3%83%A1%E3%82%B7%E3%83%A3%E3%82%AC.jpg",
     "author": "Sugikats",
@@ -12719,7 +12761,7 @@
     "rejected": []
   },
   "rail--local-koriyama-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-koriyama-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E9%83%A1%E5%B1%B1%E9%A7%85%EF%BC%88JR%E6%9D%B1%E6%97%A5%E6%9C%AC%EF%BC%8920250629-P1069838.jpg",
     "author": "くろふね",
@@ -12730,7 +12772,7 @@
     "rejected": []
   },
   "rail--local-fukushima-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-fukushima-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:20100418%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92%E5%85%A8%E6%99%AF.jpg",
     "author": "Original uploader was BehBeh at ja.wikipedia",
@@ -12741,7 +12783,7 @@
     "rejected": []
   },
   "rail--local-fukushima-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-fukushima-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR%E7%A6%8F%E5%B3%B6%E9%A7%85%EF%BC%88%E8%A5%BF%E5%8F%A3%EF%BC%8920241116-P1059725.jpg",
     "author": "くろふね",
@@ -12752,7 +12794,7 @@
     "rejected": []
   },
   "rail--local-shiroishi-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shiroishi-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shiroishi_Castle,_Miyagi_Prefecture;_April_2013_(09).jpg",
     "author": "Yuichiro Haga",
@@ -12763,7 +12805,7 @@
     "rejected": []
   },
   "rail--local-shiroishi-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shiroishi-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_Hakodate-Main-Line%E3%83%BBChitose-Line_Shiroishi_Station_building_(South_Exit).jpg",
     "author": "Mister0124",
@@ -12774,7 +12816,7 @@
     "rejected": []
   },
   "rail--local-sendai-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-sendai-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:The_ruins_of_Sendai_castle_(435238469).jpg",
     "author": "Yamaguchi Yoshiaki from Japan",
@@ -12785,7 +12827,7 @@
     "rejected": []
   },
   "rail--local-sendai-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-sendai-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sendai_station_Senzan_Line_platforms.jpg",
     "author": "Ymblanter",
@@ -12796,7 +12838,7 @@
     "rejected": []
   },
   "rail--local-kogota-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kogota-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_East_Kogota_Station_Platform_Overall,_Miyagi_Pref.jpg",
     "author": "Mister0124",
@@ -12807,7 +12849,7 @@
     "rejected": []
   },
   "rail--local-kogota-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kogota-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_East_Kogota_Station_East_Exit,_Miyagi_Pref.jpg",
     "author": "Mister0124",
@@ -12818,7 +12860,7 @@
     "rejected": []
   },
   "rail--local-ichinoseki-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ichinoseki-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:230727_Genbikei_Ichinoseki_Iwate_pref_Japan02s3.jpg",
     "author": "663highland",
@@ -12829,7 +12871,7 @@
     "rejected": []
   },
   "rail--local-ichinoseki-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ichinoseki-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:230729_Ichinoseki_Station_Ichinoseki_Iwate_pref_Japan01s3.jpg",
     "author": "663highland",
@@ -12840,7 +12882,7 @@
     "rejected": []
   },
   "rail--local-kitakami-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kitakami-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Tenshochi_Park.jpg",
     "author": "Gribeco",
@@ -12851,7 +12893,7 @@
     "rejected": []
   },
   "rail--local-kitakami-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kitakami-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kitakami_sta08s3200.jpg",
     "author": "663highland",
@@ -12862,7 +12904,7 @@
     "rejected": []
   },
   "rail--local-hanamaki-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hanamaki-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Wild_Cat_House_-_%E5%AE%AE%E6%B2%A2%E8%B3%A2%E6%B2%BB%E8%A8%98%E5%BF%B5%E9%A4%A8%E3%81%AE%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E5%B1%B1%E7%8C%AB%E8%BB%92_-_panoramio.jpg",
     "author": "M.Hiraga",
@@ -12873,7 +12915,7 @@
     "rejected": []
   },
   "rail--local-hanamaki-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hanamaki-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_East_Hanamaki-K%C5%ABk%C5%8D_Station_building,_Iwate_Pref.jpg",
     "author": "Mister0124",
@@ -12884,7 +12926,7 @@
     "rejected": []
   },
   "rail--local-morioka-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-morioka-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E5%BF%97%E6%B3%A2%E5%9F%8E%E5%8F%A4%E4%BB%A3%E5%85%AC%E5%9C%92.JPG",
     "author": "小池 隆",
@@ -12895,7 +12937,7 @@
     "rejected": []
   },
   "rail--local-morioka-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-morioka-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Morioka_Station_20220525b.jpg",
     "author": "掬茶",
@@ -12906,7 +12948,7 @@
     "rejected": []
   },
   "rail--local-ninohe-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ninohe-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kunohejou001.jpg",
     "author": "Satoshin at Japanese Wikipedia",
@@ -12917,7 +12959,7 @@
     "rejected": []
   },
   "rail--local-ninohe-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-ninohe-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:IGR_Ninohe_Station_Platform,_Iwate_Pref.jpg",
     "author": "Mister0124",
@@ -12928,7 +12970,7 @@
     "rejected": []
   },
   "rail--local-hachinohe-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hachinohe-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kabushima,_-8_May_2010_a.jpg",
     "author": "張振",
@@ -12939,7 +12981,7 @@
     "rejected": []
   },
   "rail--local-hachinohe-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hachinohe-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hachinohe_station_Shinkansen_platform.JPG",
     "author": "Angaurits",
@@ -12950,7 +12992,7 @@
     "rejected": []
   },
   "rail--local-shinaomori-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shinaomori-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sannai-Maruyama._The_largest_Jomon_settlement_discovered_in_Japan.jpg",
     "author": "Riela Provi Drianda, Adiwan Fahlan Aritenang, Laila Zohrah, and Yuri Noda",
@@ -12961,7 +13003,7 @@
     "rejected": []
   },
   "rail--local-shinaomori-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shinaomori-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JRE_Shin-Aomori-STA_East.jpg",
     "author": "MaedaAkihiko",
@@ -12972,7 +13014,7 @@
     "rejected": []
   },
   "rail--local-aomori-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-aomori-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Aomori,_Nebuta-matsuri_42.jpg",
     "author": "Marie-Sophie Mejan",
@@ -12983,7 +13025,7 @@
     "rejected": []
   },
   "rail--local-aomori-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-aomori-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Aomori_Station_new_building_20240324.jpg",
     "author": "掬茶",
@@ -12994,7 +13036,7 @@
     "rejected": []
   },
   "rail--local-hirosaki-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hirosaki-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hirosaki_Castle_Keep_Tower_20220508.jpg",
     "author": "掬茶",
@@ -13005,7 +13047,7 @@
     "rejected": []
   },
   "rail--local-hirosaki-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-hirosaki-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hirosaki_station_entrance.jpg",
     "author": "ja:User:Angaurits",
@@ -13016,7 +13058,7 @@
     "rejected": []
   },
   "rail--local-odate-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-odate-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Akita_City_Hall_main_building_20190114.jpg",
     "author": "掬茶",
@@ -13027,7 +13069,7 @@
     "rejected": []
   },
   "rail--local-odate-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-odate-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Higashi-Odate_Station_20191124.jpg",
     "author": "掬茶",
@@ -13038,7 +13080,7 @@
     "rejected": []
   },
   "rail--local-noshiro-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-noshiro-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Higashi-Noshiro_Station_20210411.jpg",
     "author": "掬茶",
@@ -13049,7 +13091,7 @@
     "rejected": []
   },
   "rail--local-noshiro-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-noshiro-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Turnstile_at_Higashi-Noshiro_Station,_Akita_prefecture,_Japan.jpg",
     "author": "Sembei",
@@ -13060,7 +13102,7 @@
     "rejected": []
   },
   "rail--local-akita-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-akita-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sakura_Matsuri_in_Senshu_Park_20190421a.jpg",
     "author": "掬茶",
@@ -13071,7 +13113,7 @@
     "rejected": []
   },
   "rail--local-akita-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-akita-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Akita_Station_west_exit_20200823c.jpg",
     "author": "掬茶",
@@ -13082,7 +13124,7 @@
     "rejected": []
   },
   "rail--local-omagari-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-omagari-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Finale_of_the_All-Nippon_Fireworks_Competition_2018.jpg",
     "author": "掬茶",
@@ -13093,7 +13135,7 @@
     "rejected": []
   },
   "rail--local-omagari-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-omagari-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%9B%B2%E9%A7%85%EF%BC%88%E7%A7%8B%E7%94%B0%E6%96%B0%E5%B9%B9%E7%B7%9A%E3%83%BB%E5%A5%A5%E7%BE%BD%E6%9C%AC%E7%B7%9A%E3%83%BB%E7%94%B0%E6%B2%A2%E6%B9%96%E7%B7%9A%EF%BC%8920250118-P1063105.jpg",
     "author": "くろふね",
@@ -13104,7 +13146,7 @@
     "rejected": []
   },
   "rail--local-yokote-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-yokote-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Yokote_Yakisoba_Kuidoraku.jpg",
     "author": "Totti",
@@ -13115,7 +13157,7 @@
     "rejected": []
   },
   "rail--local-yokote-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-yokote-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Yokote_Station_east_entrance_20220910.jpg",
     "author": "掬茶",
@@ -13126,7 +13168,7 @@
     "rejected": []
   },
   "rail--local-shinjo-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shinjo-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:ShinjoMatsuriNight.jpg",
     "author": "克年 三沢",
@@ -13137,7 +13179,7 @@
     "rejected": []
   },
   "rail--local-shinjo-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shinjo-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_East_Shinj%C5%8D_Station_Platform_1%E3%83%BB2%E3%83%BB5,_Yamagata_Pref.jpg",
     "author": "Mister0124",
@@ -13148,7 +13190,7 @@
     "rejected": []
   },
   "rail--local-yamagata-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-yamagata-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Yamagata_Castle_20170401-2.jpg",
     "author": "Suicasmo",
@@ -13159,7 +13201,7 @@
     "rejected": []
   },
   "rail--local-yamagata-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-yamagata-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_East_Yamagata_Station_East_Exit,_Yamagata_Pref.jpg",
     "author": "Mister0124",
@@ -13170,7 +13212,7 @@
     "rejected": []
   },
   "rail--local-yonezawa-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-yonezawa-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Yonezawa_Beef_Steak.jpg",
     "author": "Totti",
@@ -13181,7 +13223,7 @@
     "rejected": []
   },
   "rail--local-yonezawa-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-yonezawa-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_%C5%8Cu_Line%E3%83%BBYonesaka_Line_Yonezawa_Station_Platform_4%E3%83%BB5_Passage.jpg",
     "author": "Mister0124",
@@ -13192,7 +13234,7 @@
     "rejected": []
   },
   "rail--local-sakata-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-sakata-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Sankyo_Warehouse_January_2022_A.jpg",
     "author": "さかおり",
@@ -13203,7 +13245,7 @@
     "rejected": []
   },
   "rail--local-sakata-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-sakata-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_East_Sakata_Station_building,_Yamagata_Pref.jpg",
     "author": "Mister0124",
@@ -13214,7 +13256,7 @@
     "rejected": []
   },
   "rail--local-tsuruoka-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-tsuruoka-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kamo_Aquarium_exterior.jpg",
     "author": "さかおり",
@@ -13225,7 +13267,7 @@
     "rejected": []
   },
   "rail--local-tsuruoka-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-tsuruoka-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_East_Tsuruoka_Station_building.jpg",
     "author": "Mister0124",
@@ -13236,7 +13278,7 @@
     "rejected": []
   },
   "rail--local-murakami-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-murakami-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Murakami_2-Aug-2020.jpg",
     "author": "皓月旗",
@@ -13247,7 +13289,7 @@
     "rejected": []
   },
   "rail--local-murakami-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-murakami-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Murakami_Station_-_%E6%9D%91%E4%B8%8A%E9%A7%85%EF%BC%88%E6%96%B0%E6%BD%9F%E7%9C%8C%EF%BC%89_-_panoramio.jpg",
     "author": "friendD",
@@ -13258,7 +13300,7 @@
     "rejected": []
   },
   "rail--local-shibata-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shibata-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shibata_Castle_001_May2020.jpg",
     "author": "Drph17",
@@ -13269,7 +13311,7 @@
     "rejected": []
   },
   "rail--local-shibata-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-shibata-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Shibata_Station_(2),_Niigata,_East_Japan_Railway_Company,_January_2024.jpg",
     "author": "Tail furry",
@@ -13280,7 +13322,7 @@
     "rejected": []
   },
   "rail--local-niigata-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-niigata-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Bandaibashi-Bridge_20130929.JPG",
     "author": "DAI-nk",
@@ -13291,7 +13333,7 @@
     "rejected": []
   },
   "rail--local-niigata-2": {
-    "status": "review",
+    "status": "missing",
     "path": "images/rail--local-niigata-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Old_Niigata_Station_and_the_Niigata_new_Station_under_construction_Aerial_photograph.jpg",
     "author": "国土地理院",
@@ -13299,10 +13341,12 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "title": "Old Niigata Station and the Niigata new Station under construction Aerial photograph.jpg",
     "sha256": "da978fbc139f5a5448e1f80507745a11fd99995d710aee3f1248d4955cf35370",
-    "rejected": []
+    "rejected": [
+      "Old Niigata Station and the Niigata new Station under construction Aerial photograph.jpg"
+    ]
   },
   "rail--local-niitsu-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-niitsu-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Niitsu_Railway_Museum_Satellite_Office_Teishaba_A_kiha_20200404.jpg",
     "author": "Rsa",
@@ -13313,7 +13357,7 @@
     "rejected": []
   },
   "rail--local-niitsu-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-niitsu-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_East_Niitsu_Station_Platform_2%E3%83%BB3,_Niigata_Pref_20230422.jpg",
     "author": "Mister0124",
@@ -13324,7 +13368,7 @@
     "rejected": []
   },
   "rail--local-nagaoka-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-nagaoka-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:2007_Nagaoka_Festival_004_Edit.jpg",
     "author": "Kropsoq",
@@ -13335,7 +13379,7 @@
     "rejected": []
   },
   "rail--local-nagaoka-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-nagaoka-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Nagaoka_Station_20101224.jpg",
     "author": "くろふね",
@@ -13346,7 +13390,7 @@
     "rejected": []
   },
   "rail--local-kashiwazaki-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kashiwazaki-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JR_Central_Ise-kashiwazaki_Station_Platform,_Mie_Pref.jpg",
     "author": "Mister0124",
@@ -13357,7 +13401,7 @@
     "rejected": []
   },
   "rail--local-kashiwazaki-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-kashiwazaki-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Kashiwazaki_Station_20100822.jpg",
     "author": "Fumihiko Ueno",
@@ -13368,7 +13412,7 @@
     "rejected": []
   },
   "rail--local-naoetsu-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-naoetsu-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Joetsu_Aquarium_Umigatari,_Niigata,_Japan,_August_2019.jpg",
     "author": "Tail furry",
@@ -13379,7 +13423,7 @@
     "rejected": []
   },
   "rail--local-naoetsu-2": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-naoetsu-2.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Naoetsu_20200320180433_(50290460336).jpg",
     "author": "inunami",
@@ -13390,7 +13434,7 @@
     "rejected": []
   },
   "rail--local-itoigawa-1": {
-    "status": "review",
+    "status": "approved",
     "path": "images/rail--local-itoigawa-1.webp",
     "source": "https://commons.wikimedia.org/wiki/File:JADE_keyboard_at_National_Cryptologic_Museum.agr.jpg",
     "author": "ArnoldReinhold",
