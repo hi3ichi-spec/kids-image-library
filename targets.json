@@ -55088,5 +55088,945 @@
     "category": "landmark",
     "country": "日本",
     "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-01",
+    "local_id": "pref-art-flag-01",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "北海道 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-01",
+    "local_id": "pref-art-shape-01",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "北海道 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-02",
+    "local_id": "pref-art-flag-02",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "青森県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-02",
+    "local_id": "pref-art-shape-02",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "青森県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-03",
+    "local_id": "pref-art-flag-03",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "岩手県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-03",
+    "local_id": "pref-art-shape-03",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "岩手県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-04",
+    "local_id": "pref-art-flag-04",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "宮城県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-04",
+    "local_id": "pref-art-shape-04",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "宮城県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-05",
+    "local_id": "pref-art-flag-05",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "秋田県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-05",
+    "local_id": "pref-art-shape-05",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "秋田県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-06",
+    "local_id": "pref-art-flag-06",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "山形県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-06",
+    "local_id": "pref-art-shape-06",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "山形県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-07",
+    "local_id": "pref-art-flag-07",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "福島県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-07",
+    "local_id": "pref-art-shape-07",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "福島県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-08",
+    "local_id": "pref-art-flag-08",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "茨城県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-08",
+    "local_id": "pref-art-shape-08",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "茨城県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-09",
+    "local_id": "pref-art-flag-09",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "栃木県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-09",
+    "local_id": "pref-art-shape-09",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "栃木県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-10",
+    "local_id": "pref-art-flag-10",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "群馬県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-10",
+    "local_id": "pref-art-shape-10",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "群馬県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-11",
+    "local_id": "pref-art-flag-11",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "埼玉県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-11",
+    "local_id": "pref-art-shape-11",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "埼玉県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-12",
+    "local_id": "pref-art-flag-12",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "千葉県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-12",
+    "local_id": "pref-art-shape-12",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "千葉県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-13",
+    "local_id": "pref-art-flag-13",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "東京都 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-13",
+    "local_id": "pref-art-shape-13",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "東京都 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-14",
+    "local_id": "pref-art-flag-14",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "神奈川県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-14",
+    "local_id": "pref-art-shape-14",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "神奈川県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-15",
+    "local_id": "pref-art-flag-15",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "新潟県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-15",
+    "local_id": "pref-art-shape-15",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "新潟県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-16",
+    "local_id": "pref-art-flag-16",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "富山県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-16",
+    "local_id": "pref-art-shape-16",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "富山県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-17",
+    "local_id": "pref-art-flag-17",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "石川県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-17",
+    "local_id": "pref-art-shape-17",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "石川県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-18",
+    "local_id": "pref-art-flag-18",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "福井県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-18",
+    "local_id": "pref-art-shape-18",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "福井県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-19",
+    "local_id": "pref-art-flag-19",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "山梨県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-19",
+    "local_id": "pref-art-shape-19",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "山梨県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-20",
+    "local_id": "pref-art-flag-20",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "長野県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-20",
+    "local_id": "pref-art-shape-20",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "長野県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-21",
+    "local_id": "pref-art-flag-21",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "岐阜県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-21",
+    "local_id": "pref-art-shape-21",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "岐阜県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-22",
+    "local_id": "pref-art-flag-22",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "静岡県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-22",
+    "local_id": "pref-art-shape-22",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "静岡県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-23",
+    "local_id": "pref-art-flag-23",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "愛知県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-23",
+    "local_id": "pref-art-shape-23",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "愛知県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-24",
+    "local_id": "pref-art-flag-24",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "三重県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-24",
+    "local_id": "pref-art-shape-24",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "三重県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-25",
+    "local_id": "pref-art-flag-25",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "滋賀県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-25",
+    "local_id": "pref-art-shape-25",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "滋賀県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-26",
+    "local_id": "pref-art-flag-26",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "京都府 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-26",
+    "local_id": "pref-art-shape-26",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "京都府 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-27",
+    "local_id": "pref-art-flag-27",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "大阪府 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-27",
+    "local_id": "pref-art-shape-27",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "大阪府 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-28",
+    "local_id": "pref-art-flag-28",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "兵庫県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-28",
+    "local_id": "pref-art-shape-28",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "兵庫県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-29",
+    "local_id": "pref-art-flag-29",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "奈良県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-29",
+    "local_id": "pref-art-shape-29",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "奈良県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-30",
+    "local_id": "pref-art-flag-30",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "和歌山県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-30",
+    "local_id": "pref-art-shape-30",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "和歌山県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-31",
+    "local_id": "pref-art-flag-31",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "鳥取県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-31",
+    "local_id": "pref-art-shape-31",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "鳥取県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-32",
+    "local_id": "pref-art-flag-32",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "島根県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-32",
+    "local_id": "pref-art-shape-32",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "島根県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-33",
+    "local_id": "pref-art-flag-33",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "岡山県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-33",
+    "local_id": "pref-art-shape-33",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "岡山県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-34",
+    "local_id": "pref-art-flag-34",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "広島県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-34",
+    "local_id": "pref-art-shape-34",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "広島県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-35",
+    "local_id": "pref-art-flag-35",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "山口県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-35",
+    "local_id": "pref-art-shape-35",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "山口県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-36",
+    "local_id": "pref-art-flag-36",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "徳島県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-36",
+    "local_id": "pref-art-shape-36",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "徳島県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-37",
+    "local_id": "pref-art-flag-37",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "香川県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-37",
+    "local_id": "pref-art-shape-37",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "香川県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-38",
+    "local_id": "pref-art-flag-38",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "愛媛県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-38",
+    "local_id": "pref-art-shape-38",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "愛媛県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-39",
+    "local_id": "pref-art-flag-39",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "高知県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-39",
+    "local_id": "pref-art-shape-39",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "高知県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-40",
+    "local_id": "pref-art-flag-40",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "福岡県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-40",
+    "local_id": "pref-art-shape-40",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "福岡県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-41",
+    "local_id": "pref-art-flag-41",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "佐賀県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-41",
+    "local_id": "pref-art-shape-41",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "佐賀県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-42",
+    "local_id": "pref-art-flag-42",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "長崎県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-42",
+    "local_id": "pref-art-shape-42",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "長崎県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-43",
+    "local_id": "pref-art-flag-43",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "熊本県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-43",
+    "local_id": "pref-art-shape-43",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "熊本県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-44",
+    "local_id": "pref-art-flag-44",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "大分県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-44",
+    "local_id": "pref-art-shape-44",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "大分県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-45",
+    "local_id": "pref-art-flag-45",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "宮崎県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-45",
+    "local_id": "pref-art-shape-45",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "宮崎県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-46",
+    "local_id": "pref-art-flag-46",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "鹿児島県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-46",
+    "local_id": "pref-art-shape-46",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "鹿児島県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-flag-47",
+    "local_id": "pref-art-flag-47",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "沖縄県 旗",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
+  },
+  {
+    "id": "pref-art-shape-47",
+    "local_id": "pref-art-shape-47",
+    "app_id": "rail",
+    "app_name": "にっぽん鉄道大冒険",
+    "name": "沖縄県 行政区域 地図 輪郭",
+    "category": "landmark",
+    "country": "日本",
+    "country_en": "Japan"
   }
 ]
