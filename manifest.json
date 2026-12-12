@@ -6436,7 +6436,7 @@
     "rejected": []
   },
   "uy-4": {
-    "status": "review",
+    "status": "approved",
     "path": "images/uy-4.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Desfile_de_Llamadas_en_Montevideo_-_Carnaval_de_Uruguay_2024_-_Berna_Gait%C3%A1n_Otar%C3%A1n_17.jpg",
     "author": "Berna Gaitán Otarán",
@@ -6690,7 +6690,7 @@
     "rejected": []
   },
   "hk-4": {
-    "status": "review",
+    "status": "approved",
     "path": "images/hk-4.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%BC%AA%E9%A3%9B%EF%BC%88%E5%89%8D%E9%A6%99%E6%B8%AF%E6%B2%B9%E9%BA%BB%E5%9C%B0%E5%B0%8F%E8%BC%AA%E8%88%B9%E6%B0%91%E9%A3%9B%EF%BC%89%E5%9C%A8%E9%95%B7%E6%B4%B2.jpg",
     "author": "Ferry tsang",
@@ -6728,7 +6728,7 @@
     "rejected": []
   },
   "mo-4": {
-    "status": "review",
+    "status": "approved",
     "path": "images/mo-4.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ralt_RT3_(Ayrton_Senna,_1983_Macau_GP)_front-left_2015_Grand_Prix_Museum.jpg",
     "author": "Morio",
@@ -6806,7 +6806,7 @@
     "rejected": []
   },
   "gb-wls-4": {
-    "status": "review",
+    "status": "approved",
     "path": "images/gb-wls-4.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Eisteddfod_Genedlaethol_Cymru_Ll%C5%B7n_ac_Eifionydd_2023_o%27r_awyr_01.jpg",
     "author": "Llywelyn2000",
@@ -6838,7 +6838,7 @@
     "rejected": []
   },
   "im-4": {
-    "status": "review",
+    "status": "missing",
     "path": "images/im-4.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Isle_of_Man_TT_triskelion.jpg",
     "author": "MartyIOM2",
@@ -6846,7 +6846,9 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "title": "Isle of Man TT triskelion.jpg",
     "sha256": "a5aeaba60bae44fad001535564d36738664c74fa0134d3f217466255dcc5da00",
-    "rejected": []
+    "rejected": [
+      "Isle of Man TT triskelion.jpg"
+    ]
   },
   "fo-1": {
     "status": "missing",
@@ -6870,7 +6872,7 @@
     "sha256": "ad176385eda7fb59a86bf4e6fdbaea01b14370b778365650e5be99512ded8ee2"
   },
   "fo-4": {
-    "status": "review",
+    "status": "approved",
     "path": "images/fo-4.webp",
     "source": "https://commons.wikimedia.org/wiki/File:%C3%93lavs%C3%B8ka_2015_(20691355128).jpg",
     "author": "Stefan Wisselink",
